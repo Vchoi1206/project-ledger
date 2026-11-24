@@ -1,0 +1,3 @@
+# AI 작성, 검토: 최다정 (2026-11-20)
+# 이 프로젝트에 필요한 라이브러리 목록. 설치: pip install -r requirements.txt
+pytest>=8
