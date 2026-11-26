@@ -7,7 +7,7 @@ from datetime import date, timedelta
 import pytest
 
 from data.generator import aliases as A
-from data.generator.generate import generate, write_db
+from data.generator.generate import generate, stats, write_db
 from data.generator.logs import WRAPUP_DAYS
 from data.generator.world import build_projects
 
@@ -102,3 +102,19 @@ def test_db_loads_with_foreign_keys(small, tmp_path):
 def test_typo_changes_text():
     rng = random.Random(0)
     assert all(A.typo("AI 컨퍼런스", rng) != "AI 컨퍼런스" for _ in range(50))
+
+
+@pytest.fixture(scope="module")
+def full():
+    return generate(seed=42)  # 3년 전체 (약 3초)
+
+
+@pytest.mark.parametrize("key, target, tol", [
+    ("kind:official", 0.10, 0.02), ("kind:alias", 0.35, 0.02),
+    ("kind:noname", 0.25, 0.02), ("kind:common", 0.30, 0.02),       # 명세 8장
+    ("mod:typo", 0.05, 0.015), ("mod:multi", 0.05, 0.015),
+    ("mod:wrapup", 0.05, 0.015), ("mod:relative", 0.03, 0.015),     # 명세 4장
+])
+def test_ratios_close_to_spec(full, key, target, tol):
+    _n, ratios = stats(full["answers"])
+    assert abs(ratios.get(key, 0) - target) <= tol

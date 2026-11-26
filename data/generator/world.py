@@ -69,8 +69,10 @@ def build_projects():
 
 
 MEMBER_RANGE = {  # (주관 과 인원, 협조 인원) — PM은 별도 1명
-    "event": ((4, 6), (2, 4)), "regular": ((3, 5), (1, 3)), "urgent": ((2, 4), (0, 2)),
+    "event": ((4, 6), (8, 12)), "regular": ((3, 5), (4, 8)), "urgent": ((2, 4), (3, 5)),
 }
+# 협조는 여러 프로젝트를 돕는 지원 과에서 뽑는다 → 같은 날 프로젝트가 둘 이상인 사람이 생김
+SUPPORT = {"홍보소통과", "디자인제작과", "행사지원과", "재무회계과"}
 
 
 def _routine_members(projects, dept_people, rng):
@@ -102,7 +104,9 @@ def assign_members(projects, dept_people, rng: random.Random):
         lead = rng.choice(list(dept_people))
         (lo, hi), (clo, chi) = MEMBER_RANGE[p["type"]]
         team = rng.sample(dept_people[lead], 1 + rng.randint(lo, hi))
-        others = [x for k, v in dept_people.items() if k != lead for x in v]
+        support = [i for i, (name, *_r) in enumerate(C.DEPARTMENTS) if name in SUPPORT]
+        depts = list(dept_people)
+        others = [x for i in support if depts[i] != lead for x in dept_people[depts[i]]]
         team += rng.sample(others, rng.randint(clo, chi))
         span = (p["end"] - p["start"]).days
         for i, pid in enumerate(team):

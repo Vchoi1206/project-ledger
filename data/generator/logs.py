@@ -10,8 +10,9 @@ from .aliases import make_alias, split_year, typo
 KIND_WEIGHTS = {"official": 10, "alias": 35, "noname": 25, "common": 30}  # 명세 8장
 WRAPUP_DAYS = 21          # 종료 뒤 1~3주까지 마무리 작업을 쓴다
 P_TYPO = 5 / 45           # 4장 "전체 줄의 5%"를 이름 있는 줄(정식+별칭 45%) 안의 확률로 바꿈
-P_RELATIVE = 3 / 45
-P_MULTI = 5 / 70          # 프로젝트 줄(70%) 안의 확률
+P_RELATIVE = 0.11       # 작년 같은 프로젝트가 있는 줄만 대상이라 3%보다 높게
+P_MULTI = 0.9            # 같은 날 다른 프로젝트도 진행 중일 때, 이름 있는 줄이 둘을 같이 쓸 확률
+P_PICK_WRAPUP = 1.0      # 마무리 중인 프로젝트가 있으면 그 줄을 고를 확률
 
 
 def active_projects(person_id, day, by_person, projects):
@@ -34,7 +35,8 @@ def make_line(rng, active, siblings):
         task, cat = rng.choice(C.COMMON_TASKS)
         return task, [], cat, kind, None, []
 
-    p, phase = rng.choice(active)
+    wraps = [a for a in active if a[1] == "wrapup"]
+    p, phase = rng.choice(wraps if wraps and rng.random() < P_PICK_WRAPUP else active)
     task, cat = rng.choice(C.WRAPUP_TASKS if phase == "wrapup" else C.PROJECT_TASKS[p["type"]])
     mods = ["wrapup"] if phase == "wrapup" else []
     if kind == "noname":
