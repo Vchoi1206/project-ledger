@@ -37,12 +37,19 @@ CREATE TABLE worklogs (
     created_at  TEXT NOT NULL DEFAULT (datetime('now'))  -- [수정] 끝의 마침표 삭제
 );
 
+-- [추가] 업무 분류 코드 (ADR 003): 모든 줄에 붙는 두 번째 축
+CREATE TABLE work_categories (
+    category_code  TEXT PRIMARY KEY,   -- 'meeting', 'report', 'study', ...
+    name           TEXT NOT NULL       -- '회의', '보고', '학습', ...
+);
+
 CREATE TABLE worklog_items (
     item_id       INTEGER PRIMARY KEY,
     log_id        INTEGER NOT NULL REFERENCES worklogs(log_id),
     line_no       INTEGER NOT NULL,
     line_text     TEXT NOT NULL,                    -- [수정] text → line_text (쪼갠 한 줄)
     split_method  TEXT NOT NULL CHECK (split_method IN ('rule', 'llm')),
+    category_code TEXT REFERENCES work_categories(category_code),  -- [추가] 비어 있으면 아직 분류 전
     UNIQUE (log_id, line_no)
 );
 
@@ -75,7 +82,7 @@ CREATE TABLE item_links (
     item_id     INTEGER NOT NULL REFERENCES worklog_items(item_id),  -- [수정] 쉼표 추가, worklogitem_id → item_id
     project_id  INTEGER REFERENCES projects(project_id),  -- 비어 있으면 '프로젝트 아닌 업무'
     -- [추가] ADR 002: 연결마다 근거를 남긴다
-    method        TEXT NOT NULL CHECK (method IN ('exact', 'alias', 'date', 'human')),
+    method        TEXT NOT NULL CHECK (method IN ('exact', 'alias', 'date', 'human', 'no_match')),  -- [추가] no_match: 프로젝트 없음으로 판단
     confidence    REAL NOT NULL CHECK (confidence BETWEEN 0 AND 1),
     status        TEXT NOT NULL CHECK (status IN ('auto', 'needs_check', 'ask', 'confirmed', 'rejected')),
     confirmed_by  INTEGER REFERENCES persons(person_id),  -- 사람이 확정/거절했을 때만
