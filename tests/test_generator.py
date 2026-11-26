@@ -73,6 +73,14 @@ def test_project_lines_only_by_members_on_that_day(small):
             assert any(s <= day <= e for s, e in windows[(pid, person)])
 
 
+def test_every_department_member_has_a_routine_each_year(small):
+    # 명세 7장 예외: 과 소속은 해마다 상시 업무 하나 (기관장·직속 3명만 제외)
+    routine_ids = {p["id"]: p["year"] for p in small["projects"] if p["type"] == "routine"}
+    has = {(person, routine_ids[pid]) for pid, person, *_ in small["members"] if pid in routine_ids}
+    for person, *_ in small["persons"][3:]:
+        assert all((person, y) in has for y in (2024, 2025, 2026))
+
+
 def test_common_lines_have_no_project(small):
     for a in small["answers"]:
         assert (a["line_kind"] == "common") == (a["project_ids"] == "")
