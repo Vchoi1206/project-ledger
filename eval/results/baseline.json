@@ -1,0 +1,102 @@
+{
+ "sample": 20000,
+ "stages": [
+  {
+   "n": 20000,
+   "coverage": 0.3832,
+   "accuracy": 0.3832,
+   "precision_decided": 1.0,
+   "stage": "exact",
+   "by_bucket": {
+    "common": 1.0,
+    "official": 1.0,
+    "alias": 0.0,
+    "noname": 0.0,
+    "multi": 0.0,
+    "wrapup": 0.01,
+    "relative": 0.0,
+    "typo": 0.018
+   }
+  },
+  {
+   "n": 20000,
+   "coverage": 0.4667,
+   "accuracy": 0.4667,
+   "precision_decided": 1.0,
+   "stage": "exact+normalize",
+   "by_bucket": {
+    "common": 1.0,
+    "official": 1.0,
+    "alias": 0.307,
+    "noname": 0.0,
+    "multi": 0.118,
+    "wrapup": 0.081,
+    "relative": 0.0,
+    "typo": 0.029
+   }
+  },
+  {
+   "n": 20000,
+   "coverage": 0.468,
+   "accuracy": 0.468,
+   "precision_decided": 1.0,
+   "stage": "exact+normalize+alias",
+   "by_bucket": {
+    "common": 1.0,
+    "official": 1.0,
+    "alias": 0.308,
+    "noname": 0.0,
+    "multi": 0.138,
+    "wrapup": 0.091,
+    "relative": 0.0,
+    "typo": 0.031
+   }
+  },
+  {
+   "n": 20000,
+   "coverage": 0.6896,
+   "accuracy": 0.6862,
+   "precision_decided": 0.9949,
+   "stage": "exact+normalize+alias+date",
+   "by_bucket": {
+    "common": 1.0,
+    "official": 1.0,
+    "alias": 0.938,
+    "noname": 0.0,
+    "multi": 0.54,
+    "wrapup": 0.275,
+    "relative": 0.897,
+    "typo": 0.338
+   }
+  },
+  {
+   "n": 20000,
+   "coverage": 0.9527,
+   "accuracy": 0.9473,
+   "precision_decided": 0.9943,
+   "stage": "exact+normalize+alias+date+member",
+   "by_bucket": {
+    "common": 1.0,
+    "official": 1.0,
+    "alias": 0.999,
+    "noname": 0.94,
+    "multi": 0.54,
+    "wrapup": 0.275,
+    "relative": 0.897,
+    "typo": 0.871
+   }
+  }
+ ],
+ "errors": {
+  "못 정함: 이름 없음 + 참여 프로젝트 여러 개": 588,
+  "못 정함: 한 줄 두 이름 중 일부만 앎": 338,
+  "오답: 연도 경계 (작년 마무리 vs 올해 프로젝트)": 51,
+  "오답: 상대 표현 + 오타": 43,
+  "오답: 상대 표현": 14,
+  "못 정함: 오타": 13,
+  "못 정함: 사전에 없는 별칭 (줄임말)": 5,
+  "못 정함: 기타 (이름 없음, 참여 2개)": 1,
+  "못 정함: 사전에 없는 별칭 (영어·한글)": 1
+ },
+ "category_accuracy": 1.0
+}
