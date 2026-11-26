@@ -1,0 +1,7 @@
+{
+ "_source": "https://developers.openai.com/api/docs/pricing.md (2026-11-27 확인, USD / 1M 토큰, 표준가. Batch는 절반)",
+ "_usd_krw": 1400,
+ "gpt-6-luna": {"input": 0.10, "output": 0.50},
+ "gpt-6.1-terra": {"input": 1.00, "output": 5.00},
+ "gpt-6.2-sol": {"input": 2.00, "output": 10.00}
+}
