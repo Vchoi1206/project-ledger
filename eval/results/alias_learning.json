@@ -2,212 +2,212 @@
  "weeks": [
   {
    "week": 1,
-   "lines": 1480,
-   "asked": 603,
-   "ask_rate": 0.4074,
-   "named_asks": 249,
-   "learned": 21
+   "lines": 1541,
+   "asked": 6,
+   "ask_rate": 0.0039,
+   "named_asks": 3,
+   "learned": 1
   },
   {
    "week": 2,
-   "lines": 3839,
-   "asked": 1522,
-   "ask_rate": 0.3965,
-   "named_asks": 566,
-   "learned": 19
+   "lines": 3901,
+   "asked": 8,
+   "ask_rate": 0.0021,
+   "named_asks": 3,
+   "learned": 0
   },
   {
    "week": 3,
-   "lines": 3841,
-   "asked": 1508,
-   "ask_rate": 0.3926,
-   "named_asks": 560,
-   "learned": 17
-  },
-  {
-   "week": 4,
-   "lines": 3862,
-   "asked": 958,
-   "ask_rate": 0.2481,
-   "named_asks": 361,
-   "learned": 12
-  },
-  {
-   "week": 5,
-   "lines": 3881,
-   "asked": 32,
-   "ask_rate": 0.0082,
-   "named_asks": 3,
-   "learned": 3
-  },
-  {
-   "week": 6,
-   "lines": 3818,
-   "asked": 28,
-   "ask_rate": 0.0073,
-   "named_asks": 2,
+   "lines": 3838,
+   "asked": 9,
+   "ask_rate": 0.0023,
+   "named_asks": 4,
    "learned": 2
   },
   {
-   "week": 7,
-   "lines": 3806,
-   "asked": 55,
-   "ask_rate": 0.0145,
+   "week": 4,
+   "lines": 3918,
+   "asked": 1,
+   "ask_rate": 0.0003,
    "named_asks": 1,
+   "learned": 0
+  },
+  {
+   "week": 5,
+   "lines": 3833,
+   "asked": 0,
+   "ask_rate": 0.0,
+   "named_asks": 0,
+   "learned": 0
+  },
+  {
+   "week": 6,
+   "lines": 3912,
+   "asked": 7,
+   "ask_rate": 0.0018,
+   "named_asks": 1,
+   "learned": 1
+  },
+  {
+   "week": 7,
+   "lines": 3804,
+   "asked": 2,
+   "ask_rate": 0.0005,
+   "named_asks": 2,
    "learned": 0
   },
   {
    "week": 8,
-   "lines": 3691,
-   "asked": 47,
-   "ask_rate": 0.0127,
-   "named_asks": 1,
+   "lines": 3795,
+   "asked": 1,
+   "ask_rate": 0.0003,
+   "named_asks": 0,
    "learned": 0
   },
   {
    "week": 9,
-   "lines": 3860,
-   "asked": 35,
-   "ask_rate": 0.0091,
-   "named_asks": 2,
-   "learned": 2
-  },
-  {
-   "week": 10,
-   "lines": 3907,
-   "asked": 100,
-   "ask_rate": 0.0256,
+   "lines": 3944,
+   "asked": 5,
+   "ask_rate": 0.0013,
    "named_asks": 3,
    "learned": 3
   },
   {
-   "week": 11,
-   "lines": 3859,
-   "asked": 87,
-   "ask_rate": 0.0225,
-   "named_asks": 5,
-   "learned": 4
-  },
-  {
-   "week": 12,
-   "lines": 3828,
-   "asked": 86,
-   "ask_rate": 0.0225,
-   "named_asks": 7,
-   "learned": 6
-  },
-  {
-   "week": 13,
-   "lines": 3881,
-   "asked": 84,
-   "ask_rate": 0.0216,
-   "named_asks": 8,
+   "week": 10,
+   "lines": 3815,
+   "asked": 30,
+   "ask_rate": 0.0079,
+   "named_asks": 10,
    "learned": 7
   },
   {
-   "week": 14,
-   "lines": 3869,
-   "asked": 77,
-   "ask_rate": 0.0199,
+   "week": 11,
+   "lines": 3890,
+   "asked": 15,
+   "ask_rate": 0.0039,
+   "named_asks": 3,
+   "learned": 2
+  },
+  {
+   "week": 12,
+   "lines": 3917,
+   "asked": 8,
+   "ask_rate": 0.002,
    "named_asks": 1,
    "learned": 1
   },
   {
+   "week": 13,
+   "lines": 3836,
+   "asked": 7,
+   "ask_rate": 0.0018,
+   "named_asks": 2,
+   "learned": 0
+  },
+  {
+   "week": 14,
+   "lines": 3985,
+   "asked": 12,
+   "ask_rate": 0.003,
+   "named_asks": 0,
+   "learned": 0
+  },
+  {
    "week": 15,
-   "lines": 3874,
-   "asked": 85,
-   "ask_rate": 0.0219,
-   "named_asks": 3,
-   "learned": 2
+   "lines": 3838,
+   "asked": 16,
+   "ask_rate": 0.0042,
+   "named_asks": 4,
+   "learned": 1
   },
   {
    "week": 16,
-   "lines": 3825,
-   "asked": 97,
-   "ask_rate": 0.0254,
+   "lines": 3752,
+   "asked": 8,
+   "ask_rate": 0.0021,
+   "named_asks": 1,
+   "learned": 1
+  },
+  {
+   "week": 17,
+   "lines": 3908,
+   "asked": 22,
+   "ask_rate": 0.0056,
    "named_asks": 6,
    "learned": 4
   },
   {
-   "week": 17,
-   "lines": 3892,
-   "asked": 75,
-   "ask_rate": 0.0193,
-   "named_asks": 3,
-   "learned": 2
+   "week": 18,
+   "lines": 3870,
+   "asked": 24,
+   "ask_rate": 0.0062,
+   "named_asks": 7,
+   "learned": 5
   },
   {
-   "week": 18,
-   "lines": 3920,
-   "asked": 64,
-   "ask_rate": 0.0163,
+   "week": 19,
+   "lines": 3867,
+   "asked": 35,
+   "ask_rate": 0.0091,
+   "named_asks": 8,
+   "learned": 6
+  },
+  {
+   "week": 20,
+   "lines": 3916,
+   "asked": 39,
+   "ask_rate": 0.01,
    "named_asks": 7,
    "learned": 6
   },
   {
-   "week": 19,
-   "lines": 3939,
-   "asked": 127,
-   "ask_rate": 0.0322,
-   "named_asks": 10,
-   "learned": 8
-  },
-  {
-   "week": 20,
-   "lines": 3882,
-   "asked": 97,
-   "ask_rate": 0.025,
-   "named_asks": 2,
-   "learned": 1
-  },
-  {
    "week": 21,
-   "lines": 3901,
-   "asked": 111,
-   "ask_rate": 0.0285,
-   "named_asks": 5,
+   "lines": 3888,
+   "asked": 36,
+   "ask_rate": 0.0093,
+   "named_asks": 6,
    "learned": 3
   },
   {
    "week": 22,
-   "lines": 3824,
-   "asked": 92,
-   "ask_rate": 0.0241,
-   "named_asks": 3,
-   "learned": 3
+   "lines": 3836,
+   "asked": 34,
+   "ask_rate": 0.0089,
+   "named_asks": 6,
+   "learned": 1
   },
   {
    "week": 23,
-   "lines": 3845,
-   "asked": 103,
-   "ask_rate": 0.0268,
-   "named_asks": 3,
-   "learned": 2
+   "lines": 3914,
+   "asked": 45,
+   "ask_rate": 0.0115,
+   "named_asks": 8,
+   "learned": 4
   },
   {
    "week": 24,
-   "lines": 3879,
-   "asked": 102,
-   "ask_rate": 0.0263,
-   "named_asks": 4,
+   "lines": 3898,
+   "asked": 25,
+   "ask_rate": 0.0064,
+   "named_asks": 3,
    "learned": 3
   },
   {
    "week": 25,
-   "lines": 3844,
-   "asked": 119,
-   "ask_rate": 0.031,
-   "named_asks": 5,
-   "learned": 4
+   "lines": 3832,
+   "asked": 28,
+   "ask_rate": 0.0073,
+   "named_asks": 0,
+   "learned": 0
   },
   {
    "week": 26,
-   "lines": 3797,
-   "asked": 90,
-   "ask_rate": 0.0237,
-   "named_asks": 7,
+   "lines": 3953,
+   "asked": 42,
+   "ask_rate": 0.0106,
+   "named_asks": 8,
    "learned": 4
   }
  ],
- "card_example": "이 줄은 어느 프로젝트인가요?\n  \"물품 관리·[물품 관리] 공통 명단 정리\"\n  [1] 2026 물품 관리  [0] 프로젝트 아님"
+ "card_example": "이 줄은 어느 프로젝트인가요?\n  \"202 공연 정기 12월·시리즈 25화 공통 결산\"\n  [1] 2026 다큐 시리즈 25화  [0] 프로젝트 아님"
 }
