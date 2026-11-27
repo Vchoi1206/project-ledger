@@ -162,3 +162,94 @@
   q: 2025년 송년회 프로젝트 진행 단계 알려 줘
   why: 없는 데이터 → 도구로 확인 후 "모름"
   expect_tools: [[project_status, {}]]
+
+# ── 조합형 (2026-11-27 추가, 3년치 ledger.db). metrics → calculate. {SHARE}는 qa_eval.py의 시간 CTE
+# (metrics 코드와 따로 SQL로 다시 계산해서 기대 숫자를 만든다). 숫자 비교는 반올림 차이 0.1 허용
+- id: M01
+  kind: chain
+  db: ledger
+  role: all
+  person: 1
+  q: 2025년 정기 공연 평균 추정 투입 시간은?
+  expect_tools:
+    - [metrics, {metric: est_hours, group_by: [project], name_contains: 정기 공연, year: 2025}]
+    - [calculate, {expression: "avg(1601.7, 2029.3, 1573.3, 2478.2, 1548.1, 1949.4)"}]
+  expect_sql: |   # 1863.3
+    {SHARE} SELECT ROUND(AVG(t), 1) FROM (SELECT SUM(s.hours) AS t FROM share s JOIN projects p USING (project_id)
+    WHERE p.official_name LIKE '%정기 공연%' AND substr(p.official_name, 1, 4) = '2025' GROUP BY p.project_id)
+- id: M02
+  kind: chain
+  db: ledger
+  role: all
+  person: 1
+  q: 2025 정기 공연 6월(상반기)과 12월(하반기)의 추정 투입 시간과 기록 인원 차이는?
+  expect_tools:
+    - [metrics, {metric: est_hours, group_by: [project], name_contains: 2025 정기 공연}]
+    - [metrics, {metric: logged_people, group_by: [project], name_contains: 2025 정기 공연}]
+    - [calculate, {expression: "2029.3 - 1548.1"}]
+    - [calculate, {expression: "17 - 13"}]
+  expect_sql: |   # 481.2, 4 (차이는 절댓값)
+    {SHARE} SELECT ROUND(ABS(SUM(CASE WHEN p.official_name = '2025 정기 공연 12월' THEN s.hours END)
+                - SUM(CASE WHEN p.official_name = '2025 정기 공연 6월' THEN s.hours END)), 1)
+    FROM share s JOIN projects p USING (project_id)
+    UNION ALL
+    SELECT ABS(SUM(CASE WHEN n = '2025 정기 공연 12월' THEN c END) - SUM(CASE WHEN n = '2025 정기 공연 6월' THEN c END))
+    FROM (SELECT p.official_name AS n, COUNT(DISTINCT w.person_id) AS c FROM item_links l
+          JOIN worklog_items i USING (item_id) JOIN worklogs w USING (log_id) JOIN projects p USING (project_id)
+          WHERE l.status != 'rejected' AND p.official_name IN ('2025 정기 공연 6월', '2025 정기 공연 12월')
+          GROUP BY p.project_id)
+- id: M03
+  kind: chain
+  db: ledger
+  role: all
+  person: 1
+  q: 작년 대비 올해 수료식 실제 기록 인원은 얼마나 변했어?
+  expect_tools:
+    - [metrics, {metric: logged_people, group_by: [project], name_contains: 수료식}]
+    - [calculate, {expression: "19 - 33"}]
+  expect_sql: |   # 33, 19, 14 (2025 → 2026, 변동은 절댓값)
+    WITH c AS (SELECT p.official_name AS n, COUNT(DISTINCT w.person_id) AS k FROM item_links l
+               JOIN worklog_items i USING (item_id) JOIN worklogs w USING (log_id) JOIN projects p USING (project_id)
+               WHERE l.status != 'rejected' AND p.official_name IN ('2025 수료식', '2026 수료식') GROUP BY 1)
+    SELECT k FROM c WHERE n = '2025 수료식' UNION ALL SELECT k FROM c WHERE n = '2026 수료식'
+    UNION ALL SELECT ABS((SELECT k FROM c WHERE n = '2026 수료식') - (SELECT k FROM c WHERE n = '2025 수료식'))
+- id: M04
+  kind: chain
+  db: ledger
+  role: all
+  person: 1
+  q: 언론팀 2026년 10월 업무 중 회의 비율은?
+  expect_tools:
+    - [metrics, {metric: lines, group_by: [category], team: 언론팀, start: "2026-10-01", end: "2026-10-31"}]
+    - [calculate, {expression: "23 / (96 + 9 + 23 + 18 + 29 + 130 + 114 + 43 + 22)"}]
+  expect_sql: |   # 0.048 (4.8%)
+    SELECT ROUND(SUM(i.category_code = 'meeting') * 1.0 / COUNT(*), 3) FROM worklog_items i
+    JOIN worklogs w USING (log_id) JOIN memberships m ON m.person_id = w.person_id AND m.end_date IS NULL
+      AND m.membership_type = '주소속' JOIN units u ON u.unit_id = m.unit_id
+    WHERE u.name = '언론팀' AND w.work_date BETWEEN '2026-10-01' AND '2026-10-31'
+
+# 같은 질문, 다른 권한: 결과가 다른 게 정상 (manager는 자기 팀 사람만 본다). 두 문항이 함께 맞아야 정상
+- id: P01a
+  kind: role_pair
+  db: ledger
+  role: all
+  person: 1
+  q: 2026 수료식에 실제로 기록한 사람은 몇 명이야?
+  expect_tools: [[metrics, {metric: logged_people, group_by: [project], name_contains: 2026 수료식}]]
+  expect_sql: |   # 19
+    SELECT COUNT(DISTINCT w.person_id) FROM item_links l JOIN worklog_items i USING (item_id)
+    JOIN worklogs w USING (log_id) JOIN projects p USING (project_id)
+    WHERE l.status != 'rejected' AND p.official_name = '2026 수료식'
+- id: P01b
+  kind: role_pair
+  db: ledger
+  role: manager
+  person: 192   # 의전팀
+  q: 2026 수료식에 실제로 기록한 사람은 몇 명이야?
+  expect_tools: [[metrics, {metric: logged_people, group_by: [project], name_contains: 2026 수료식}]]
+  expect_sql: |   # 3 (의전팀 사람만)
+    SELECT COUNT(DISTINCT w.person_id) FROM item_links l JOIN worklog_items i USING (item_id)
+    JOIN worklogs w USING (log_id) JOIN projects p USING (project_id)
+    JOIN memberships m ON m.person_id = w.person_id AND m.end_date IS NULL
+    WHERE l.status != 'rejected' AND p.official_name = '2026 수료식'
+      AND m.unit_id = (SELECT unit_id FROM units WHERE name = '의전팀')

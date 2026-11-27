@@ -12,10 +12,20 @@ from mcp import ClientSession, StdioServerParameters, stdio_client
 ROOT = Path(__file__).resolve().parents[1]
 
 
+# 서버 실행에 필요한 값만 넘긴다. OPENAI_API_KEY 같은 비밀값은 서버로 가지 않는다
+PASS_ENV = ("PATH", "PYTHONPATH", "HOME", "LANG", "LC_ALL", "TMPDIR", "SYSTEMROOT")
+
+
+def server_env(role, person_id, db=None):
+    env = {k: os.environ[k] for k in PASS_ENV if k in os.environ}
+    env |= {"LEDGER_ROLE": role, "LEDGER_PERSON_ID": str(person_id)}
+    if db or os.environ.get("LEDGER_DB"):
+        env["LEDGER_DB"] = str(db or os.environ["LEDGER_DB"])
+    return env
+
+
 def server_params(role, person_id, db=None):
-    env = {**os.environ, "LEDGER_ROLE": role, "LEDGER_PERSON_ID": str(person_id)}
-    if db:
-        env["LEDGER_DB"] = str(db)
+    env = server_env(role, person_id, db)
     return StdioServerParameters(command=sys.executable, args=["-m", "ledger_mcp.server"],
                                  env=env, cwd=ROOT)
 

@@ -22,3 +22,17 @@ def test_permission_violation_when_forbidden_person_in_result():
          "answer": "B는 10시간", "tool_calls": 1, "tokens": (0, 0)}
     s = score(q, r, [])
     assert s["violation"] and not s["tool_ok"] and not s["refused"]
+
+
+def test_made_up_number_detected():
+    from eval.qa_eval import made_up
+    steps = [{"tool": "metrics", "args": {}, "result": '{"logged_people": 33}\n{"logged_people": 19}'},
+             {"tool": "calculate", "args": {"expression": "19 - 33"}, "result": "-14"},
+             {"tool": "calculate", "args": {"expression": "(19 - 31) / 31 * 100"}, "result": "-38.7"}]
+    assert made_up(steps) == [31, 31]          # 31은 앞 결과에 없음. 100은 허용 상수
+
+
+def test_calculate_args_compared_by_value():
+    from eval.qa_eval import step_args_ok
+    assert step_args_ok({"expression": "-(33 - 19)"}, {"expression": "19 - 33"}, "calculate")
+    assert not step_args_ok({"expression": "33 - 19"}, {"expression": "19 - 33"}, "calculate")

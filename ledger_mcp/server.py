@@ -7,6 +7,8 @@ from datetime import date
 
 from mcp.server.mcpserver import MCPServer
 
+from ledger_mcp import calc, prepare_db
+from ledger_mcp import metrics as m
 from ledger_mcp import queries as q
 
 mcp = MCPServer("project-ledger", instructions="가상 업무 기록 조회(읽기 전용). 숫자는 도구 결과만 인용할 것.")
@@ -16,8 +18,12 @@ def _viewer():
     return q.Viewer(int(os.environ.get("LEDGER_PERSON_ID", "1")), os.environ.get("LEDGER_ROLE", "member"))
 
 
+def _db():
+    return os.environ.get("LEDGER_DB", "data/generated/mcp_demo.db")
+
+
 def _conn():
-    path = os.environ.get("LEDGER_DB", "data/generated/mcp_demo.db")
+    path = _db()
     return sqlite3.connect(f"file:{path}?mode=ro", uri=True)  # ro: 쓰기 시도는 DB가 거절
 
 
@@ -66,5 +72,35 @@ def evidence(project_id: int) -> list[dict]:
         return q.evidence(c, _viewer(), project_id)
 
 
+@mcp.tool()
+def metrics(metric: str, group_by: list[str] = [], start: str | None = None, end: str | None = None,
+            name_contains: str | None = None, type_code: str | None = None, year: int | None = None,
+            team: str | None = None) -> list[dict]:
+    """정의가 고정된 지표를 원하는 묶음으로 조회한다. 정의: docs/지표정의.md. 전부 "일지 기반 추정".
+    metric: est_hours(추정 투입 시간) / logged_people(실제 기록 인원) / planned_members(명단 인원)
+      / lines(업무 줄 수) / work_days(투입 일수: 사람×날짜) / common_ratio(공통 업무 비율)
+    group_by: project / team / person / month / category / project_type 중 최대 2개. 비우면 전체 합계.
+    조건: start·end(YYYY-MM-DD, 기록 날짜), name_contains(프로젝트 이름 일부), type_code, year(프로젝트 이름 앞 연도), team(팀 이름).
+    언제: "수료식 해마다 인원 변동", "정기 공연 평균 시간", "팀별 월간 회의 줄 수" 같은 비교·추이·조합 질문.
+      평균·차이·비율은 이 결과 숫자를 calculate에 넣어 계산한다.
+    먼저 부를 도구: 없음. 프로젝트 이름을 모르면 project_status로 이름을 확인.
+    쓰면 안 되는 경우: 출퇴근 시각·근태 확인. 원문 확인 → recent_logs / evidence.
+      planned_members는 group_by가 project/project_type일 때만, common_ratio는 프로젝트 묶음·조건 없이만."""
+    f = {k: v for k, v in dict(start=start, end=end, name_contains=name_contains, type_code=type_code,
+                                year=year, team=team).items() if v is not None}
+    with _conn() as c:
+        return m.metrics(c, _viewer(), metric, group_by, **f)
+
+
+@mcp.tool()
+def calculate(expression: str) -> float:
+    """식 하나를 계산한다: + - * / 괄호, avg(), sum(), min(), max()만.
+    예: "avg(120.5, 98.0, 87.5)", "(33 - 29) / 29 * 100"
+    숫자는 앞 도구 결과에 있는 값만 쓴다. 머리로 계산하지 말고 이 도구를 쓴다."""
+    return calc.calculate(expression)
+
+
 if __name__ == "__main__":
+    if os.path.exists(_db()):
+        prepare_db.ensure(_db())   # 3년치 ledger.db: 빠진 표·줄·연결을 규칙으로 채움 (이미 있으면 그대로)
     mcp.run()  # stdio

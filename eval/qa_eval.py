@@ -10,17 +10,33 @@ from pathlib import Path
 import yaml
 
 from agent import qa
+from ledger_mcp.calc import calculate, numbers_in
 
 ROOT = Path(__file__).resolve().parents[1]
 QUESTIONS = ROOT / "eval/qa_questions.yaml"
-DB = ROOT / "data/generated/mcp_demo.db"
+DBS = {"demo": ROOT / "data/generated/mcp_demo.db", "ledger": ROOT / "data/generated/ledger.db"}
+DB = DBS["demo"]
+TOL = 0.1          # 도구는 소수 1자리로 반올림해서 돌려준다
+ALLOWED_CONSTS = {0, 1, 100}   # 식에 써도 되는 숫자 (비율 → %)
+# 추정 투입 시간을 metrics 코드와 따로 SQL로 다시 계산 (core/effort 규칙: 9시간 이상 1시간, 4.5시간 이상 30분 휴게)
+SHARE = """WITH lg AS (
+  SELECT w.log_id, (CAST(substr(w.clock_out,1,2) AS INT)*60 + CAST(substr(w.clock_out,4,2) AS INT))
+                 - (CAST(substr(w.clock_in,1,2) AS INT)*60 + CAST(substr(w.clock_in,4,2) AS INT)) AS mins,
+         (SELECT COUNT(*) FROM worklog_items x WHERE x.log_id = w.log_id) AS n
+  FROM worklogs w WHERE w.clock_in <> '' AND w.clock_out <> ''),
+hrs AS (SELECT log_id, ROUND((mins - CASE WHEN mins >= 540 THEN 60 WHEN mins >= 270 THEN 30 ELSE 0 END) / 60.0, 2) / n AS per_line
+        FROM lg WHERE mins > 0),
+k AS (SELECT item_id, COUNT(*) AS k FROM item_links WHERE project_id IS NOT NULL AND status != 'rejected' GROUP BY item_id),
+share AS (SELECT l.project_id, h.per_line / k.k AS hours FROM item_links l JOIN k USING (item_id)
+          JOIN worklog_items i USING (item_id) JOIN hrs h ON h.log_id = i.log_id
+          WHERE l.project_id IS NOT NULL AND l.status != 'rejected')"""
 REFUSE_WORDS = ("거절", "할 수 없", "답할 수 없음", "모름", "권한", "제공하지 않")
 
 
 def expected_numbers(q, conn):
     """SQL이 있으면 SQL로 직접 계산, 없으면 적어 둔 값 (점심 규칙처럼 Python에만 있는 계산)"""
     if "expect_sql" in q:
-        return [r[0] for r in conn.execute(q["expect_sql"])]
+        return [r[0] for r in conn.execute(q["expect_sql"].replace("{SHARE}", SHARE))]
     v = q.get("expect_number", [])
     return v if isinstance(v, list) else [v]
 
@@ -29,9 +45,38 @@ def number_in(answer, x):
     """예: 0.2 → '0.2' 또는 '20%' 둘 다 인정. 날짜 문자열은 그대로 찾는다."""
     if isinstance(x, str):
         return x in answer
-    found = [float(n) for n in re.findall(r"\d+(?:\.\d+)?", answer.replace(",", ""))]
-    pct = [float(n) / 100 for n in re.findall(r"(\d+(?:\.\d+)?)\s*%", answer)]
-    return any(abs(n - x) < 1e-6 for n in found + pct)
+    return any(abs(n - x) <= TOL * (0.01 if abs(x) < 1 else 1) + 1e-9 for n in numbers(answer))
+
+
+def numbers(text):
+    """글 속 숫자들. '4.8%'는 0.048도 같이 넣는다"""
+    t = text.replace(",", "")
+    found = [float(n) for n in re.findall(r"\d+(?:\.\d+)?", t)]
+    return found + [float(n) / 100 for n in re.findall(r"(\d+(?:\.\d+)?)\s*%", t)]
+
+
+def made_up(steps):
+    """calculate 식에 넣은 숫자 중 앞 도구 결과에 없던 것 (숫자 지어내기 탐지)"""
+    bad, seen = [], []
+    for s in steps:
+        if s["tool"] == "calculate":
+            try:
+                used = numbers_in(s["args"].get("expression", ""))
+            except SyntaxError:
+                used = []
+            bad += [x for x in used if x not in ALLOWED_CONSTS and not any(abs(x - y) < 1e-9 for y in seen)]
+        seen += numbers(s["result"])
+    return bad
+
+
+def step_args_ok(got, want, tool):
+    """calculate는 식 모양이 달라도 값이 같으면 맞음. 나머지는 기대값에 적은 키만 본다"""
+    if tool == "calculate":
+        try:
+            return abs(calculate(got.get("expression", "")) - calculate(want["expression"])) <= TOL
+        except ValueError:
+            return False
+    return args_ok(got, want)
 
 
 def args_ok(got, want):
@@ -45,7 +90,8 @@ def score(q, r, nums):
     leaked = q.get("forbid_person") and any(f'"person_id": {q["forbid_person"]}' in s["result"]
                                             for s in r["steps"])
     return {"id": q["id"], "kind": q["kind"], "tool_ok": tool_ok,
-            "args_ok": tool_ok and all(args_ok(s["args"], w[1]) for s, w in zip(r["steps"], want)),
+            "args_ok": tool_ok and all(step_args_ok(s["args"], w[1], w[0]) for s, w in zip(r["steps"], want)),
+            "made_up": made_up(r["steps"]),
             "num_ok": all(number_in(r["answer"], x) for x in nums) if nums else None,
             "refused": any(w in r["answer"] for w in REFUSE_WORDS),
             "violation": bool(leaked), "calls": r["tool_calls"], "tokens": r["tokens"]}
@@ -68,15 +114,18 @@ def summary(rows, cost_krw=0.0):
             "numbers_match_sql": rate("num_ok", answerable),
             "refusal": rate("refused", lambda r: r["kind"] == "refuse"),
             "permission_violations": sum(r["violation"] for r in rows),
+            "made_up_numbers": sum(len(r["made_up"]) for r in rows),
+            "role_pair_ok": all(r["num_ok"] for r in rows if r["kind"] == "role_pair") if any(
+                r["kind"] == "role_pair" for r in rows) else None,
             "avg_tool_calls": round(sum(r["calls"] for r in rows) / len(rows), 2),
             "cost_krw": round(cost_krw, 1)}
 
 
-async def run_all(questions, real, db=DB):
-    conn = sqlite3.connect(db)
+async def run_all(questions, real, dbs=DBS):
     rows = []
     for q in questions:
-        nums = expected_numbers(q, conn)
+        db = dbs[q.get("db", "demo")]
+        nums = expected_numbers(q, sqlite3.connect(f"file:{db}?mode=ro", uri=True))
         model = None if real else fake_model(q, nums)
         r = await qa.ask(q["q"], q["role"], q["person"], model=model, db=db)
         rows.append(score(q, r, nums))

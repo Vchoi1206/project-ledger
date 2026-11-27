@@ -58,3 +58,13 @@ def test_no_tool_answer_for_refusal(db):
 def test_system_prompt_rules():
     for word in ("도구 결과", "근거:", "쓰기", "출퇴근", "모름", str(qa.MAX_TOOL_CALLS)):
         assert word in qa.SYSTEM
+
+
+def test_server_env_has_no_api_key(monkeypatch):
+    from agent.mcp_tools import server_env
+    monkeypatch.setenv("OPENAI_API_KEY", "sk-test-not-real")
+    monkeypatch.setenv("LEDGER_ROLE", "all")             # 부모 환경의 권한도 따라가면 안 됨
+    env = server_env("member", 1)
+    assert "OPENAI_API_KEY" not in env
+    assert env["LEDGER_ROLE"] == "member" and env["LEDGER_PERSON_ID"] == "1"
+    assert "PATH" in env
