@@ -1,0 +1,21 @@
+<!doctype html>
+<!-- AI 초안, 검토: 최다정 (2026-11-27) -->
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>프로젝트 현황판</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1d1d1b;--mute:#6b6b66;--line:#e2e2dc;--bar:#c9d6f7}
+@media (prefers-color-scheme:dark){:root{--bg:#161615;--card:#22221f;--ink:#ececE8;--mute:#a3a39b;--line:#3a3a35;--bar:#2c3d6b}}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 -apple-system,"Apple SD Gothic Neo",sans-serif}
+main{max-width:1000px;margin:0 auto;padding:16px}
+h1{font-size:20px;margin:8px 0 2px}.sum{color:var(--mute);margin-bottom:14px}
+.wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;min-width:720px}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th{font-size:12px;color:var(--mute);font-weight:600}
+td.n span{display:inline-block;min-width:34px;background:linear-gradient(90deg,var(--bar) var(--v),transparent var(--v));padding:0 4px;border-radius:3px}
+pre{white-space:pre-wrap;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+</style></head><body><main>
+<h1>프로젝트 현황판</h1><div class="sum">{{SUMMARY}}</div>
+<div class="wrap"><table><tr><th>프로젝트</th><th>유형</th>{{HEAD}}<th>많이 참여한 과</th><th>변화</th></tr>{{ROWS}}</table></div>
+<h2>이번 주 변화 보고</h2><pre>{{REPORT}}</pre>
+</main></body></html>

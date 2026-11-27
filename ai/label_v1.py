@@ -4,6 +4,7 @@
 import csv
 import json
 import random
+import sys
 from datetime import date
 from pathlib import Path
 
@@ -16,7 +17,23 @@ MODEL = "gpt-6.1-terra"
 LABELS = Path(__file__).resolve().parents[1] / "data/labels"
 
 
+def write_html(review, out=LABELS / "review_v1.html", key="review_v1"):
+    html = (Path(__file__).parent / "review_template.html").read_text(encoding="utf-8")
+    html = html.replace('const KEY = "review_v1"', f'const KEY = "{key}"')
+    out.write_text(html.replace("/*DATA*/[]", json.dumps(review, ensure_ascii=False)), encoding="utf-8")
+
+
+def rebuild_html():
+    """LLM을 다시 부르지 않고 저장해 둔 ai_v1.json으로 검수 화면만 다시 만든다"""
+    rows = json.loads((LABELS / "ai_v1.json").read_text())
+    differ = [r for r in rows if r["differs"]]
+    same = [r for r in rows if not r["differs"]]
+    write_html(differ + random.Random(42).sample(same, min(30, len(same))))
+
+
 def main():
+    if "--html-only" in sys.argv:
+        return rebuild_html()
     rows = list(csv.DictReader(open(LABELS / "v1.csv", encoding="utf-8-sig")))
     w = World(generate(42))
     persons = {v: k for k, v in w.persons.items()}  # 이름 → ID (표에는 이름만 있음)
@@ -49,9 +66,7 @@ def main():
         for k in ("ai_project_ids", "suggested_project_ids"):
             r[k + "_names"] = " | ".join(names[int(i)] for i in r[k].split(";") if i) or "프로젝트 없음"
     (LABELS / "ai_v1.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1))
-    html = (Path(__file__).parent / "review_template.html").read_text(encoding="utf-8")
-    (LABELS / "review_v1.html").write_text(
-        html.replace("/*DATA*/[]", json.dumps(review, ensure_ascii=False)), encoding="utf-8")
+    write_html(review)
     print(f"다름 {len(differ)}줄 + 무작위 {len(review) - len(differ)}줄 = 검수 {len(review)}줄")
 
 
