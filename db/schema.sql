@@ -54,9 +54,9 @@ CREATE TABLE worklog_items (
 );
 
 CREATE TABLE project_types (
-    type_code  TEXT PRIMARY KEY,     -- 'event', 'regular', 'routine', 'urgent'
-    name       TEXT NOT NULL,        -- '대규모 행사', '정기 사업', '상시 업무', '긴급 업무'
-    has_stage  INTEGER NOT NULL DEFAULT 1 CHECK (has_stage IN (0, 1))  -- 상시 업무만 0
+    type_code  TEXT PRIMARY KEY,     -- 'event', 'regular', 'special', 'urgent' (ADR 006: routine 삭제)
+    name       TEXT NOT NULL,        -- '특별·기념 행사', '정기 사업', '대규모 콘텐츠·기록 사업', '긴급 업무'
+    has_stage  INTEGER NOT NULL DEFAULT 1 CHECK (has_stage IN (0, 1))  -- 단계가 없는 유형이면 0
 );
 
 CREATE TABLE projects (
