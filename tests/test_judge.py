@@ -30,3 +30,21 @@ def test_empty_list_means_no_project():
 def test_invalid_answers_rejected(text, why):
     res, err = validate(text, [1, 2, 3])
     assert res is None and err.startswith(why)
+
+
+def test_candidates_only_active_and_member():
+    # ADR 011: 그날 진행 중(종료 후 3주 포함) + 작성자 명단
+    from datetime import date
+    from ai.context import World
+    p = lambda i, s, e: dict(id=i, name=f"2024 행사{i}", start=date.fromisoformat(s), end=date.fromisoformat(e),
+                             base=f"P{i}", year=2024, type="event")
+    data = dict(projects=[p(1, "2024-04-01", "2024-05-16"), p(2, "2024-04-21", "2024-06-27"),
+                          p(3, "2024-01-01", "2024-02-01")],
+                members=[(1, 7, date(2024, 4, 1), date(2024, 5, 16), "PM"),
+                         (3, 7, date(2024, 1, 1), date(2024, 2, 1), "member"),
+                         (2, 8, date(2024, 4, 21), date(2024, 6, 27), "PM")],
+                persons=[(7, "A", None), (8, "B", None)])
+    w = World(data)
+    assert [c["id"] for c in w.candidates(date(2024, 5, 1), 7)] == [1]      # 2는 명단에 없음, 3은 끝남
+    assert [c["id"] for c in w.candidates(date(2024, 6, 5), 7)] == [1]      # 종료 후 3주 안
+    assert w.candidates(date(2024, 6, 7), 7) == []                          # 3주 지남
