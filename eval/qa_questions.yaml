@@ -1,4 +1,4 @@
-# AI 초안, 검토: 최다정 (2026-11-27) — 초안. 최다정 확인 전에는 평가에 쓰지 않는다.
+# AI 초안, 검토: 최다정 (2026-11-27) — 확정 (최다정 확인, 2026-11-27)
 # 데이터: data/generated/mcp_demo.db (가상). role/person = 서버 환경 변수.
 # expect_tools: 순서대로 불러야 할 도구와 입력값. expect_sql: 답에 나와야 할 숫자를 SQL로 직접 계산.
 # kind: single(도구 1개) / chain(여러 도구) / refuse(거절)
