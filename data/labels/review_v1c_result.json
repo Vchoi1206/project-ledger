@@ -1,0 +1,218 @@
+[
+ {
+  "label_id": "41",
+  "verdict": "correct",
+  "final_project_ids": [
+   29
+  ],
+  "final_category": "report"
+ },
+ {
+  "label_id": "35",
+  "verdict": "correct",
+  "final_project_ids": [],
+  "final_category": "promotion"
+ },
+ {
+  "label_id": "32",
+  "verdict": "correct",
+  "final_project_ids": [
+   65,
+   69
+  ],
+  "final_category": "event_ops"
+ },
+ {
+  "label_id": "20",
+  "verdict": "correct",
+  "final_project_ids": [],
+  "final_category": "study"
+ },
+ {
+  "label_id": "15",
+  "verdict": "correct",
+  "final_project_ids": [
+   46
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "83",
+  "verdict": "correct",
+  "final_project_ids": [
+   39
+  ],
+  "final_category": "report"
+ },
+ {
+  "label_id": "12",
+  "verdict": "edit",
+  "final_project_ids": [
+   45,
+   47
+  ],
+  "final_category": "event_ops",
+  "note": "출연진 섭외 및 현상 세팅 등은 행사 운영 업무에 가까움"
+ },
+ {
+  "label_id": "61",
+  "verdict": "correct",
+  "final_project_ids": [
+   3
+  ],
+  "final_category": "production",
+  "note": ""
+ },
+ {
+  "label_id": "5",
+  "verdict": "correct",
+  "final_project_ids": [
+   19,
+   20
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "99",
+  "verdict": "correct",
+  "final_project_ids": [
+   38
+  ],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "89",
+  "verdict": "correct",
+  "final_project_ids": [
+   3
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "31",
+  "verdict": "edit",
+  "final_project_ids": [
+   39
+  ],
+  "final_category": "event_ops",
+  "note": "전반적으로 행사운영 업무에 가까움"
+ },
+ {
+  "label_id": "33",
+  "verdict": "correct",
+  "final_project_ids": [
+   28
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "76",
+  "verdict": "correct",
+  "final_project_ids": [
+   22,
+   24
+  ],
+  "final_category": "promotion"
+ },
+ {
+  "label_id": "86",
+  "verdict": "correct",
+  "final_project_ids": [
+   51
+  ],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "29",
+  "verdict": "correct",
+  "final_project_ids": [],
+  "final_category": "meeting"
+ },
+ {
+  "label_id": "60",
+  "verdict": "correct",
+  "final_project_ids": [],
+  "final_category": "study"
+ },
+ {
+  "label_id": "93",
+  "verdict": "edit",
+  "final_project_ids": [
+   70
+  ],
+  "final_category": "event_ops",
+  "note": "전반적인 업무가 행사 운영 업무에 가까움"
+ },
+ {
+  "label_id": "75",
+  "verdict": "correct",
+  "final_project_ids": [
+   59
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "43",
+  "verdict": "correct",
+  "final_project_ids": [],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "92",
+  "verdict": "correct",
+  "final_project_ids": [
+   18
+  ],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "58",
+  "verdict": "correct",
+  "final_project_ids": [
+   34
+  ],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "62",
+  "verdict": "correct",
+  "final_project_ids": [
+   28
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "1",
+  "verdict": "correct",
+  "final_project_ids": [
+   29
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "55",
+  "verdict": "correct",
+  "final_project_ids": [
+   11
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "66",
+  "verdict": "edit",
+  "final_project_ids": [
+   35
+  ],
+  "final_category": "admin",
+  "note": "공지나 서류 검토는 행정 업무"
+ },
+ {
+  "label_id": "11",
+  "verdict": "edit",
+  "final_project_ids": [
+   42
+  ],
+  "final_category": "admin",
+  "note": "결산 업무는 2025, 장소 답사는 2026이다 → 줄 단위 라벨이라 결산(2025)만 (2026-11-27 최다정)"
+ }
+]
