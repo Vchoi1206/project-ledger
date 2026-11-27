@@ -79,7 +79,7 @@ STAGE_TASKS = {
               [("결과 보고서 작성", "report"), ("정산 서류 정리", "admin")]],
     "regular": [[("대본 작성", "planning"), ("출연진 섭외", "admin"), ("기획 회의", "meeting")],
                 [("촬영", "production"), ("편집본 검토", "production"), ("연습 진행", "event_ops")],
-                [("본편 업로드", "promotion"), ("공연 진행", "event_ops"), ("개막 행사 운영", "event_ops")],
+                [("본편 업로드", "production"), ("공연 진행", "event_ops"), ("개막 행사 운영", "event_ops")],
                 [("정산 서류 정리", "admin"), ("결과 공유", "report")]],
     "special": [[("구성안 작성", "planning")],
                 [("인터뷰 진행", "production"), ("자료 수집", "study"), ("아카이브 목록 정리", "admin")],
@@ -99,7 +99,7 @@ REGULAR_SERIES_TASKS = {
               [("개막 행사 운영", "event_ops")], [("정산 서류 정리", "admin"), ("결과 공유", "report")]],
     "다큐 시리즈": [[("대본 작성", "planning"), ("출연진 섭외", "admin")],
                [("촬영", "production"), ("편집본 검토", "production")],
-               [("본편 업로드", "promotion")], [("결과 공유", "report"), ("정산 서류 정리", "admin")]],
+               [("본편 업로드", "production")], [("결과 공유", "report"), ("정산 서류 정리", "admin")]],
 }
 
 
