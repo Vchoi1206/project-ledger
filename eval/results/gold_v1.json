@@ -1,40 +1,40 @@
 {
  "n_reviewed": 46,
- "ai_label_correct": 0.6957,
- "generator_matches_gold": 0.8913,
- "rules_accuracy": 0.8478,
+ "ai_label_correct": 0.913,
+ "generator_matches_gold": 0.9348,
+ "rules_accuracy": 0.8696,
  "rules_coverage": 0.913,
- "category_rules": 0.7391,
+ "category_rules": 0.8261,
  "rules_by_gold_size": {
   "all": {
    "n": 46,
-   "exact": 0.8478,
-   "overlap": 0.8587
+   "exact": 0.8696,
+   "overlap": 0.8696
   },
   "single": {
-   "n": 40,
-   "exact": 0.85,
-   "overlap": 0.8625
+   "n": 39,
+   "exact": 0.8718,
+   "overlap": 0.8718
   },
   "multi": {
-   "n": 6,
-   "exact": 0.8333,
-   "overlap": 0.8333
+   "n": 7,
+   "exact": 0.8571,
+   "overlap": 0.8571
   }
  },
  "ai_by_gold_size": {
   "all": {
    "n": 46,
-   "exact": 0.9783,
-   "overlap": 0.9891
+   "exact": 1.0,
+   "overlap": 1.0
   },
   "single": {
-   "n": 40,
-   "exact": 0.975,
-   "overlap": 0.9875
+   "n": 39,
+   "exact": 1.0,
+   "overlap": 1.0
   },
   "multi": {
-   "n": 6,
+   "n": 7,
    "exact": 1.0,
    "overlap": 1.0
   }

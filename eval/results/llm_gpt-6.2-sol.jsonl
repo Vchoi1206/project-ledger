@@ -1,300 +1,300 @@
-{"i": 0, "line": "작년도 전직원 상반기 워크숍숍 명단 정리", "date": "2025-12-17", "gold": [24], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.99, "ok": false, "modifiers": "relative;typo", "kind": "alias"}
-{"i": 1, "line": "지출 결의", "date": "2025-03-03", "gold": [31], "gold_cat": "admin", "pred": [31], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 2, "line": "계약 서류 정리", "date": "2025-08-11", "gold": [32], "gold_cat": "admin", "pred": [32], "cat": "admin", "conf": 0.97, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 3, "line": "결과보고 작성", "date": "2026-01-07", "gold": [31], "gold_cat": "report", "pred": [31], "cat": "report", "conf": 0.76, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 4, "line": "보도자료 배포", "date": "2026-07-15", "gold": [72], "gold_cat": "promotion", "pred": [72], "cat": "promotion", "conf": 0.76, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 5, "line": "결산", "date": "2025-01-17", "gold": [3], "gold_cat": "admin", "pred": [3], "cat": "admin", "conf": 0.68, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 6, "line": "결과보고 작성", "date": "2026-01-08", "gold": [31], "gold_cat": "report", "pred": [31], "cat": "report", "conf": 0.68, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 7, "line": "시안 수정", "date": "2024-08-09", "gold": [18], "gold_cat": "production", "pred": [18], "cat": "production", "conf": 0.76, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 8, "line": "결산", "date": "2026-07-08", "gold": [71], "gold_cat": "admin", "pred": [71], "cat": "admin", "conf": 0.85, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 9, "line": "2025 AI 콘퍼런스·장비 관리 공통 장소 답사", "date": "2025-07-21", "gold": [30, 46], "gold_cat": "event_ops", "pred": [30, 46], "cat": "event_ops", "conf": 0.97, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 10, "line": "2026 교류 국제 포럼·회계 처리 공통 명단 정리", "date": "2026-07-10", "gold": [58, 71], "gold_cat": "admin", "pred": [58, 71], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 11, "line": "민원 응대·2025 전직원 하반기 연수 공통 민원 접수", "date": "2025-11-07", "gold": [41, 50], "gold_cat": "admin", "pred": [41, 50], "cat": "admin", "conf": 0.92, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 12, "line": "대응 계획 수립", "date": "2025-02-17", "gold": [42], "gold_cat": "planning", "pred": [42], "cat": "planning", "conf": 0.89, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 13, "line": "결산", "date": "2025-01-10", "gold": [1], "gold_cat": "admin", "pred": [1], "cat": "admin", "conf": 0.8, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 14, "line": "하반기워크·2026회계 처리 공통 준비 회의", "date": "2026-12-08", "gold": [58, 77], "gold_cat": "meeting", "pred": [58, 77], "cat": "meeting", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 15, "line": "AI컨·[장비 관리] 공통 준비 회의", "date": "2024-07-30", "gold": [6, 18], "gold_cat": "meeting", "pred": [6, 18], "cat": "meeting", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 16, "line": "복구 지원·2024 강사 교육 관리 공통 긴급 회의", "date": "2024-08-07", "gold": [9, 19], "gold_cat": "meeting", "pred": [9, 19], "cat": "meeting", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 17, "line": "[뉴스레터 발행]·2025보도자료 발ㅎ 공통 결과보고 작성", "date": "2025-01-13", "gold": [16, 28], "gold_cat": "report", "pred": [16, 28], "cat": "report", "conf": 0.96, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "alias"}
-{"i": 18, "line": "4기 시민 교육 과정·2025 예산 추경 처리 공통 이벤트 공지", "date": "2025-06-02", "gold": [43, 45], "gold_cat": "promotion", "pred": [43, 45], "cat": "promotion", "conf": 0.94, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 19, "line": "결과보고 작성", "date": "2025-01-10", "gold": [10], "gold_cat": "report", "pred": [10], "cat": "report", "conf": 0.8, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 20, "line": "포스터 디자인", "date": "2024-10-24", "gold": [22], "gold_cat": "production", "pred": [22], "cat": "production", "conf": 0.85, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 21, "line": "[객석 서비스 운영]·2026객석 서비스 운영 공통 결과보고 작성", "date": "2026-01-21", "gold": [36, 63], "gold_cat": "report", "pred": [36, 63], "cat": "report", "conf": 0.91, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 22, "line": "[계약 관리]·2025계약 관ㄹ 공통 결산", "date": "2025-01-07", "gold": [8, 32], "gold_cat": "admin", "pred": [8, 32], "cat": "admin", "conf": 0.78, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "alias"}
-{"i": 23, "line": "관객 안내", "date": "2024-09-05", "gold": [12], "gold_cat": "event_ops", "pred": [12], "cat": "event_ops", "conf": 0.78, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 24, "line": "결과보고 작성", "date": "2026-11-09", "gold": [74], "gold_cat": "report", "pred": [74], "cat": "report", "conf": 0.94, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 25, "line": "명단 확정", "date": "2024-04-17", "gold": [17], "gold_cat": "admin", "pred": [17], "cat": "admin", "conf": 0.78, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 26, "line": "장소 답사", "date": "2025-02-03", "gold": [24], "gold_cat": "event_ops", "pred": [24], "cat": "event_ops", "conf": 0.94, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 27, "line": "장비 대여 처리", "date": "2024-12-04", "gold": [6], "gold_cat": "admin", "pred": [6], "cat": "admin", "conf": 0.97, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 28, "line": "상반기워크·장비 관리 공통 예산안 짜기", "date": "2026-02-19", "gold": [51, 57], "gold_cat": "planning", "pred": [51, 57], "cat": "planning", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 29, "line": "명단 정리", "date": "2026-09-03", "gold": [73], "gold_cat": "admin", "pred": [73], "cat": "admin", "conf": 0.88, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 30, "line": "시설 점검·2025 전직원 상반기 워크샵 공통 정기 점검", "date": "2025-02-20", "gold": [24, 29], "gold_cat": "admin", "pred": [24, 29], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 31, "line": "물품 구매 요청", "date": "2026-06-08", "gold": [64], "gold_cat": "admin", "pred": [64], "cat": "admin", "conf": 0.87, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 32, "line": "계약 관리·2026시민 교육 과ㅈ 공통 업체 협의", "date": "2026-05-13", "gold": [59, 69], "gold_cat": "meeting", "pred": [59, 69], "cat": "meeting", "conf": 0.98, "ok": true, "modifiers": "multi;typo", "kind": "alias"}
-{"i": 33, "line": "수리 접수", "date": "2025-07-30", "gold": [30], "gold_cat": "admin", "pred": [30], "cat": "admin", "conf": 0.94, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 34, "line": "디자인 지원·디자인 지원 공통 결산", "date": "2025-01-03", "gold": [2, 26], "gold_cat": "admin", "pred": [2, 26], "cat": "admin", "conf": 0.91, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 35, "line": "결산", "date": "2026-01-01", "gold": [40], "gold_cat": "admin", "pred": [40], "cat": "admin", "conf": 0.88, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 36, "line": "요청 건 처리", "date": "2024-12-03", "gold": [2], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.55, "ok": false, "modifiers": "", "kind": "noname"}
-{"i": 37, "line": "디자인 지원·[디자인 지원] 공통 결산", "date": "2025-01-21", "gold": [2, 26], "gold_cat": "admin", "pred": [2, 26], "cat": "admin", "conf": 0.86, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 38, "line": "시민교육·[회계 처리] 공통 현장 세팅", "date": "2026-04-07", "gold": [58, 69], "gold_cat": "event_ops", "pred": [58, 69], "cat": "event_ops", "conf": 0.93, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 39, "line": "계약 검토", "date": "2026-06-18", "gold": [59], "gold_cat": "admin", "pred": [59], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 40, "line": "결산", "date": "2024-09-09", "gold": [19], "gold_cat": "admin", "pred": [19], "cat": "admin", "conf": 0.96, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 41, "line": "기획안 작성", "date": "2026-12-23", "gold": [78], "gold_cat": "planning", "pred": [78], "cat": "planning", "conf": 0.76, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 42, "line": "전직원 상반기 워크숍·장비 관ㄹ 공통 명단 정리", "date": "2026-02-25", "gold": [51, 57], "gold_cat": "admin", "pred": [51, 57], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "alias"}
-{"i": 43, "line": "업체 협의", "date": "2025-10-14", "gold": [32], "gold_cat": "meeting", "pred": [32], "cat": "meeting", "conf": 0.62, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 44, "line": "AI컨·시설 점검 공통 식순 확정", "date": "2026-09-28", "gold": [56, 72], "gold_cat": "planning", "pred": [56, 72], "cat": "planning", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 45, "line": "결산", "date": "2026-01-06", "gold": [39], "gold_cat": "admin", "pred": [39], "cat": "admin", "conf": 0.86, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 46, "line": "2025 40주년 기념 행사·[디자자인 지원] 공통 포스터 디자인", "date": "2025-05-19", "gold": [26, 44], "gold_cat": "production", "pred": [26, 44], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi;typo", "kind": "alias"}
-{"i": 47, "line": "결과보고 작성", "date": "2026-01-12", "gold": [39], "gold_cat": "report", "pred": [39], "cat": "report", "conf": 0.74, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 48, "line": "시설 점검·[시설 점검] 공통 결산", "date": "2025-01-13", "gold": [5, 29], "gold_cat": "admin", "pred": [5, 29], "cat": "admin", "conf": 0.91, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 49, "line": "결과보고 작성", "date": "2025-12-30", "gold": [49], "gold_cat": "report", "pred": [49], "cat": "report", "conf": 0.91, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 50, "line": "2024 수료 행사·설 점검 공통 장소 답사", "date": "2024-12-03", "gold": [5, 22], "gold_cat": "event_ops", "pred": [5, 22], "cat": "event_ops", "conf": 0.96, "ok": true, "modifiers": "multi;typo", "kind": "alias"}
-{"i": 51, "line": "지출 결의", "date": "2026-11-18", "gold": [58], "gold_cat": "admin", "pred": [58], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 52, "line": "리허설 진행", "date": "2024-10-02", "gold": [18], "gold_cat": "event_ops", "pred": [18], "cat": "event_ops", "conf": 0.9, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 53, "line": "점검표 작성", "date": "2024-09-18", "gold": [5], "gold_cat": "admin", "pred": [5], "cat": "admin", "conf": 0.85, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 54, "line": "강사 교육 관ㄹ 강사료 정산", "date": "2026-12-23", "gold": [60], "gold_cat": "admin", "pred": [60], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "typo", "kind": "alias"}
-{"i": 55, "line": "[민원 응대]·민원 응대 공통 명단 정리", "date": "2026-01-15", "gold": [41, 68], "gold_cat": "admin", "pred": [41], "cat": "admin", "conf": 0.95, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 56, "line": "페이지 수정", "date": "2026-07-21", "gold": [54], "gold_cat": "production", "pred": [54], "cat": "production", "conf": 0.8, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 57, "line": "명단 정리", "date": "2026-01-01", "gold": [33], "gold_cat": "admin", "pred": [33], "cat": "admin", "conf": 0.66, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 58, "line": "수리 접수", "date": "2025-10-08", "gold": [30], "gold_cat": "admin", "pred": [30], "cat": "admin", "conf": 0.96, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 59, "line": "명단 정리", "date": "2025-01-02", "gold": [9], "gold_cat": "admin", "pred": [9], "cat": "admin", "conf": 0.77, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 60, "line": "대외 협력 관리·[대외 협력 관리] 공통 결과보고 작성", "date": "2026-01-05", "gold": [39, 66], "gold_cat": "report", "pred": [39], "cat": "report", "conf": 0.96, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 61, "line": "결과보고 작성", "date": "2026-01-19", "gold": [27], "gold_cat": "report", "pred": [27], "cat": "report", "conf": 0.76, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 62, "line": "2025 전직원 상반기 연수·장비 관리 공통 결산", "date": "2025-03-04", "gold": [24, 30], "gold_cat": "admin", "pred": [24, 30], "cat": "admin", "conf": 0.94, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 63, "line": "개인정보 검·2026소장품 관리 공통 명단 정리", "date": "2026-04-14", "gold": [61, 70], "gold_cat": "admin", "pred": [61, 70], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "alias"}
-{"i": 64, "line": "예산안 짜기", "date": "2025-05-23", "gold": [43], "gold_cat": "planning", "pred": [43], "cat": "planning", "conf": 0.45, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 65, "line": "[소장품 관리]·[소장품 관리] 공통 결과보고 작성", "date": "2025-01-02", "gold": [10, 34], "gold_cat": "report", "pred": [10], "cat": "report", "conf": 0.88, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 66, "line": "2025 전직원 하반기 연수·2025 수료 행사 공통 예산안 짜기", "date": "2025-11-19", "gold": [49, 50], "gold_cat": "planning", "pred": [49, 50], "cat": "planning", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 67, "line": "현장 세팅", "date": "2024-12-20", "gold": [24], "gold_cat": "event_ops", "pred": [24], "cat": "event_ops", "conf": 0.68, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 68, "line": "물품 배부", "date": "2026-06-04", "gold": [64], "gold_cat": "admin", "pred": [64], "cat": "admin", "conf": 0.72, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 69, "line": "증빙 정리", "date": "2026-08-05", "gold": [58], "gold_cat": "admin", "pred": [58], "cat": "admin", "conf": 0.91, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 70, "line": "명단 정리", "date": "2026-01-07", "gold": [37], "gold_cat": "admin", "pred": [37], "cat": "admin", "conf": 0.57, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 71, "line": "결산", "date": "2024-12-18", "gold": [22], "gold_cat": "admin", "pred": [22], "cat": "admin", "conf": 0.91, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 72, "line": "지표 점검", "date": "2025-05-02", "gold": [38], "gold_cat": "admin", "pred": [38], "cat": "admin", "conf": 0.94, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 73, "line": "결과보고 작성", "date": "2024-10-23", "gold": [20], "gold_cat": "report", "pred": [20], "cat": "report", "conf": 0.58, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 74, "line": "결산", "date": "2025-01-08", "gold": [7], "gold_cat": "admin", "pred": [7], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 75, "line": "[디자인 지원]·[디자인 지원] 공통 결산", "date": "2026-01-19", "gold": [26, 53], "gold_cat": "admin", "pred": [26, 53], "cat": "admin", "conf": 0.72, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 76, "line": "객석 점검", "date": "2024-09-18", "gold": [12], "gold_cat": "admin", "pred": [12], "cat": "event_ops", "conf": 0.72, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 77, "line": "결과보고 작성", "date": "2026-01-01", "gold": [28], "gold_cat": "report", "pred": [28], "cat": "report", "conf": 0.78, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 78, "line": "명단 확정", "date": "2025-11-27", "gold": [50], "gold_cat": "admin", "pred": [49], "cat": "admin", "conf": 0.55, "ok": false, "modifiers": "", "kind": "noname"}
-{"i": 79, "line": "2026 전직원 하반기 연수·2026교육 강사 관리 공통 결산", "date": "2026-12-31", "gold": [60, 77], "gold_cat": "admin", "pred": [60, 77], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 80, "line": "정기 점검", "date": "2026-09-21", "gold": [56], "gold_cat": "admin", "pred": [56], "cat": "admin", "conf": 0.89, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 81, "line": "명단 정리", "date": "2024-10-29", "gold": [18], "gold_cat": "admin", "pred": [18], "cat": "admin", "conf": 0.94, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 82, "line": "명단 정리", "date": "2026-01-06", "gold": [29], "gold_cat": "admin", "pred": [29], "cat": "admin", "conf": 0.72, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 83, "line": "2024 협력 대외 관리·2025홈페이지 관리 공통 명단 정리", "date": "2025-01-07", "gold": [15, 27], "gold_cat": "admin", "pred": [15, 27], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 84, "line": "결산", "date": "2025-01-13", "gold": [5], "gold_cat": "admin", "pred": [5], "cat": "admin", "conf": 0.82, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 85, "line": "[AI 컨퍼런스]·2026 협력 대외 관리 공통 시안 수정", "date": "2026-09-21", "gold": [66, 72], "gold_cat": "production", "pred": [66, 72], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 86, "line": "장비 관리·2024 수료 행사 공통 수리 접수", "date": "2024-11-04", "gold": [6, 22], "gold_cat": "admin", "pred": [6, 22], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 87, "line": "현장 세팅", "date": "2024-06-06", "gold": [17], "gold_cat": "event_ops", "pred": [17], "cat": "event_ops", "conf": 0.89, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 88, "line": "명단 정리", "date": "2026-07-09", "gold": [69], "gold_cat": "admin", "pred": [69], "cat": "admin", "conf": 0.87, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 89, "line": "2025 에이아이 컨퍼런스·2025계약 관리 공통 명단 정리", "date": "2025-10-21", "gold": [32, 46], "gold_cat": "admin", "pred": [32, 46], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 90, "line": "민원 응대·2026 수료 행사 공통 민원 답변", "date": "2026-11-18", "gold": [68, 76], "gold_cat": "admin", "pred": [68, 76], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 91, "line": "결산", "date": "2026-01-21", "gold": [38], "gold_cat": "admin", "pred": [38], "cat": "admin", "conf": 0.92, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 92, "line": "시안 수정", "date": "2025-12-04", "gold": [49], "gold_cat": "production", "pred": [49], "cat": "production", "conf": 0.76, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 93, "line": "현장 세팅", "date": "2026-09-09", "gold": [72], "gold_cat": "event_ops", "pred": [72], "cat": "event_ops", "conf": 0.94, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 94, "line": "2025 40주년 기념 행사·[디자인 지원 공통 시안 수정", "date": "2025-06-05", "gold": [26, 44], "gold_cat": "production", "pred": [26, 44], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "multi;typo", "kind": "alias"}
-{"i": 95, "line": "결산", "date": "2026-01-02", "gold": [30], "gold_cat": "admin", "pred": [30], "cat": "admin", "conf": 0.79, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 96, "line": "장소 답사", "date": "2024-11-20", "gold": [23], "gold_cat": "event_ops", "pred": [23], "cat": "planning", "conf": 0.93, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 97, "line": "장비 관리·2024 에이아이 컨퍼런스 공통 수리 접수", "date": "2024-09-03", "gold": [6, 18], "gold_cat": "admin", "pred": [6, 18], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 98, "line": "증빙 정리", "date": "2024-10-29", "gold": [7], "gold_cat": "admin", "pred": [7], "cat": "admin", "conf": 0.84, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 99, "line": "2024 AI 콘퍼런스·[장비 관리] 공통 결산", "date": "2024-10-16", "gold": [6, 18], "gold_cat": "admin", "pred": [6, 18], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 100, "line": "2025 AI 콘퍼런스·계약 관리 공통 결산", "date": "2025-10-31", "gold": [32, 46], "gold_cat": "admin", "pred": [32, 46], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 101, "line": "명단 정리", "date": "2025-01-17", "gold": [14], "gold_cat": "admin", "pred": [14], "cat": "admin", "conf": 0.79, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 102, "line": "2024 정기 공연·서비스 운ㅇ 공통 명단 확정", "date": "2024-09-23", "gold": [12, 20], "gold_cat": "admin", "pred": [12, 20], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "multi;typo", "kind": "official"}
-{"i": 103, "line": "2026 정기 음악회·보도료 발행 공통 식순지 출력", "date": "2026-10-07", "gold": [55, 74], "gold_cat": "production", "pred": [55, 74], "cat": "production", "conf": 0.95, "ok": true, "modifiers": "multi;typo", "kind": "alias"}
-{"i": 104, "line": "결과보고 작성", "date": "2026-01-08", "gold": [25], "gold_cat": "report", "pred": [25], "cat": "report", "conf": 0.83, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 105, "line": "포스터 디자인", "date": "2024-10-24", "gold": [22], "gold_cat": "production", "pred": [22], "cat": "production", "conf": 0.84, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 106, "line": "관객 불편 접수", "date": "2025-03-03", "gold": [36], "gold_cat": "admin", "pred": [36], "cat": "event_ops", "conf": 0.97, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 107, "line": "결과보고 작성", "date": "2026-01-08", "gold": [37], "gold_cat": "report", "pred": [37], "cat": "report", "conf": 0.77, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 108, "line": "2024 정기 음악회·[시설 점검] 공통 명단 정리", "date": "2024-10-25", "gold": [5, 20], "gold_cat": "admin", "pred": [5, 20], "cat": "admin", "conf": 0.91, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 109, "line": "전직원 하반기 워크숍·2026 강사 교육 관리 공통 식순지 출력", "date": "2026-11-30", "gold": [60, 77], "gold_cat": "production", "pred": [60, 77], "cat": "event_ops", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 110, "line": "기획안 작성", "date": "2025-11-06", "gold": [50], "gold_cat": "planning", "pred": [50], "cat": "planning", "conf": 0.82, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 111, "line": "2024 정기 음악회·[시설 점검] 공통 결과보고 작성", "date": "2024-10-28", "gold": [5, 20], "gold_cat": "report", "pred": [5, 20], "cat": "report", "conf": 0.94, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 112, "line": "명단 정리", "date": "2026-01-08", "gold": [31], "gold_cat": "admin", "pred": [31], "cat": "admin", "conf": 0.63, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 113, "line": "2025수료식·2025 강사 교육 관리 공통 결과보고 작성", "date": "2025-12-11", "gold": [33, 49], "gold_cat": "report", "pred": [33, 49], "cat": "report", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 114, "line": "2026 전직원 하반기 워크샵·민원 응대 공통 명단 확정", "date": "2026-11-30", "gold": [68, 77], "gold_cat": "admin", "pred": [68, 77], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 115, "line": "2025 홈페이지 관ㄹ 결과보고 작성", "date": "2026-01-16", "gold": [27], "gold_cat": "report", "pred": [27], "cat": "report", "conf": 0.99, "ok": true, "modifiers": "wrapup;typo", "kind": "official"}
-{"i": 116, "line": "결과보고 작성", "date": "2025-01-16", "gold": [9], "gold_cat": "report", "pred": [9], "cat": "report", "conf": 0.84, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 117, "line": "결과보고 작성", "date": "2026-01-20", "gold": [35], "gold_cat": "report", "pred": [35], "cat": "report", "conf": 0.82, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 118, "line": "계약 서류 정리", "date": "2026-05-25", "gold": [59], "gold_cat": "admin", "pred": [59], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 119, "line": "예산안 짜기", "date": "2025-04-30", "gold": [43], "gold_cat": "planning", "pred": [43], "cat": "planning", "conf": 0.56, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 120, "line": "2024 교육 시민 과정·2024계약 관리 공통 이벤트 공지", "date": "2024-06-28", "gold": [8, 17], "gold_cat": "promotion", "pred": [8, 17], "cat": "promotion", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 121, "line": "명단 정리", "date": "2026-01-16", "gold": [32], "gold_cat": "admin", "pred": [32], "cat": "admin", "conf": 0.78, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 122, "line": "명단 정리", "date": "2026-01-09", "gold": [40], "gold_cat": "admin", "pred": [40], "cat": "admin", "conf": 0.74, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 123, "line": "물품 관리·2026 교류 국제 포럼 공통 물품 배부", "date": "2026-05-26", "gold": [64, 71], "gold_cat": "admin", "pred": [64, 71], "cat": "event_ops", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 124, "line": "계약 검토", "date": "2026-04-23", "gold": [59], "gold_cat": "admin", "pred": [59], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 125, "line": "명단 정리", "date": "2026-07-14", "gold": [69], "gold_cat": "admin", "pred": [69], "cat": "admin", "conf": 0.94, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 126, "line": "결과보고 작성", "date": "2025-01-06", "gold": [9], "gold_cat": "report", "pred": [9], "cat": "report", "conf": 0.76, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 127, "line": "업체 협의", "date": "2025-10-16", "gold": [32], "gold_cat": "meeting", "pred": [32], "cat": "meeting", "conf": 0.65, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 128, "line": "2026 AI 콘퍼런스·홈페이지 관리 공통 견적 요청", "date": "2026-09-25", "gold": [54, 72], "gold_cat": "admin", "pred": [54, 72], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 129, "line": "2024 정기 음악회·회계 처리 공통 명단 확정", "date": "2024-09-11", "gold": [7, 20], "gold_cat": "admin", "pred": [7, 20], "cat": "admin", "conf": 0.95, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 130, "line": "2024 AI 콘퍼런스·2024 강사 교육 관리 공통 보도자료 배포", "date": "2024-10-02", "gold": [9, 18], "gold_cat": "promotion", "pred": [9, 18], "cat": "promotion", "conf": 0.97, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 131, "line": "[회계 처리]·시민교육 공통 전표 처리", "date": "2024-05-03", "gold": [7, 17], "gold_cat": "admin", "pred": [7, 17], "cat": "admin", "conf": 0.96, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 132, "line": "결과보고 작성", "date": "2026-11-04", "gold": [74], "gold_cat": "report", "pred": [74], "cat": "report", "conf": 0.91, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 133, "line": "[계약 관리]·계약 관리 공통 명단 정리", "date": "2025-01-21", "gold": [8, 32], "gold_cat": "admin", "pred": [8], "cat": "admin", "conf": 0.88, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 134, "line": "결과보고 작성", "date": "2025-01-02", "gold": [6], "gold_cat": "report", "pred": [6], "cat": "report", "conf": 0.75, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 135, "line": "뉴스레터 발행·[뉴스레터 발행] 공통 결산", "date": "2026-01-02", "gold": [40, 67], "gold_cat": "admin", "pred": [40, 67], "cat": "admin", "conf": 0.91, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 136, "line": "명단 정리", "date": "2025-01-15", "gold": [13], "gold_cat": "admin", "pred": [13], "cat": "admin", "conf": 0.62, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 137, "line": "예산안 짜기", "date": "2024-03-08", "gold": [17], "gold_cat": "planning", "pred": [17], "cat": "planning", "conf": 0.62, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 138, "line": "2024 대외 협력 관리·2025 협력 대외 관리 공통 결산", "date": "2025-01-03", "gold": [15, 39], "gold_cat": "admin", "pred": [15, 39], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup;multi", "kind": "official"}
-{"i": 139, "line": "명단 정리", "date": "2024-12-13", "gold": [22], "gold_cat": "admin", "pred": [22], "cat": "admin", "conf": 0.95, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 140, "line": "증빙 정리", "date": "2025-12-02", "gold": [31], "gold_cat": "admin", "pred": [31], "cat": "admin", "conf": 0.87, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 141, "line": "2024 복구 수해 지원·2024 협력 대외 관리 공통 결과보고 작성", "date": "2024-08-29", "gold": [15, 19], "gold_cat": "report", "pred": [15, 19], "cat": "report", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 142, "line": "2026 폭염 처리·2026민원 응대 공통 결과보고 작성", "date": "2026-09-09", "gold": [68, 73], "gold_cat": "report", "pred": [68, 73], "cat": "report", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 143, "line": "리허설 진행", "date": "2024-07-31", "gold": [18], "gold_cat": "event_ops", "pred": [18], "cat": "event_ops", "conf": 0.91, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 144, "line": "공지 게시", "date": "2026-09-17", "gold": [54], "gold_cat": "promotion", "pred": [54], "cat": "admin", "conf": 0.69, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 145, "line": "장비 대여 처리", "date": "2025-10-13", "gold": [30], "gold_cat": "admin", "pred": [30], "cat": "admin", "conf": 0.93, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 146, "line": "[물품 관리]·2026물품 관리 공통 결과보고 작성", "date": "2026-01-14", "gold": [37, 64], "gold_cat": "report", "pred": [64], "cat": "report", "conf": 0.93, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 147, "line": "결산", "date": "2025-12-23", "gold": [50], "gold_cat": "admin", "pred": [50], "cat": "admin", "conf": 0.88, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 148, "line": "결산", "date": "2025-01-10", "gold": [8], "gold_cat": "admin", "pred": [8], "cat": "admin", "conf": 0.7, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 149, "line": "장비 관리·2026 교육 시민 과정 공통 재고 확인", "date": "2026-03-17", "gold": [57, 69], "gold_cat": "admin", "pred": [57, 69], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 150, "line": "2024 협력 대외 관리·2025대외 협력 관리 공통 결과보고 작성", "date": "2025-01-02", "gold": [15, 39], "gold_cat": "report", "pred": [15, 39], "cat": "report", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 151, "line": "2026 상반기 전직원 워크숍 결산", "date": "2026-03-16", "gold": [51], "gold_cat": "admin", "pred": [51], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "wrapup", "kind": "alias"}
-{"i": 152, "line": "식순지 출력", "date": "2026-12-14", "gold": [78], "gold_cat": "production", "pred": [78], "cat": "event_ops", "conf": 0.87, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 153, "line": "현장 세팅", "date": "2024-11-06", "gold": [22], "gold_cat": "event_ops", "pred": [22], "cat": "event_ops", "conf": 0.87, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 154, "line": "[물품 관리]·[물품 관리] 공통 결과보고 작성", "date": "2026-01-19", "gold": [37, 64], "gold_cat": "report", "pred": [37], "cat": "report", "conf": 0.92, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 155, "line": "결산", "date": "2026-12-29", "gold": [76], "gold_cat": "admin", "pred": [76], "cat": "admin", "conf": 0.82, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 156, "line": "2025소장품 관리·2026소장품 관ㄹ 공통 결과보고 작성", "date": "2026-01-20", "gold": [34, 61], "gold_cat": "report", "pred": [34, 61], "cat": "report", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "alias"}
-{"i": 157, "line": "결과보고 작성", "date": "2026-11-02", "gold": [74], "gold_cat": "report", "pred": [74], "cat": "report", "conf": 0.91, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 158, "line": "리허설 진행", "date": "2025-10-01", "gold": [46], "gold_cat": "event_ops", "pred": [47], "cat": "event_ops", "conf": 0.72, "ok": false, "modifiers": "", "kind": "noname"}
-{"i": 159, "line": "전표 처리", "date": "2025-04-16", "gold": [31], "gold_cat": "admin", "pred": [31], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 160, "line": "명단 정리", "date": "2026-03-11", "gold": [51], "gold_cat": "admin", "pred": [51], "cat": "admin", "conf": 0.93, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 161, "line": "지출 결의", "date": "2024-10-28", "gold": [7], "gold_cat": "admin", "pred": [7], "cat": "admin", "conf": 0.96, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 162, "line": "[회계 처리]·2025회계 처리 공통 결과보고 작성", "date": "2025-01-13", "gold": [7, 31], "gold_cat": "report", "pred": [31], "cat": "report", "conf": 0.94, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 163, "line": "2024 시설 점검··민원 응대 공통 명단 정리", "date": "2025-01-16", "gold": [5, 41], "gold_cat": "admin", "pred": [5, 41], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "official"}
-{"i": 164, "line": "[보도자료 발행]·2026보도자료 발행 공통 결과보고 작성", "date": "2026-01-15", "gold": [28, 55], "gold_cat": "report", "pred": [28, 55], "cat": "report", "conf": 0.94, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 165, "line": "회계 처리·국교포럼 공통 전표 처리", "date": "2026-05-18", "gold": [58, 71], "gold_cat": "admin", "pred": [58, 71], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 166, "line": "교육 강사 관리·국교포럼 공통 강사료 정산", "date": "2026-06-08", "gold": [60, 71], "gold_cat": "admin", "pred": [60, 71], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 167, "line": "결과보고 작성", "date": "2025-01-07", "gold": [2], "gold_cat": "report", "pred": [2], "cat": "report", "conf": 0.86, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 168, "line": "대외 협력 관리·2026 에이아이 컨퍼런스 공통 협력 요청 처리", "date": "2026-08-13", "gold": [66, 72], "gold_cat": "admin", "pred": [66, 72], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 169, "line": "결산", "date": "2026-01-20", "gold": [35], "gold_cat": "admin", "pred": [35], "cat": "admin", "conf": 0.86, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 170, "line": "[계약 관리]·2025계약 관리 공통 결산", "date": "2025-01-16", "gold": [8, 32], "gold_cat": "admin", "pred": [32], "cat": "admin", "conf": 0.94, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 171, "line": "시민교육·[회계 처리]] 공통 예산안 짜기", "date": "2025-03-04", "gold": [31, 43], "gold_cat": "planning", "pred": [31, 43], "cat": "planning", "conf": 0.99, "ok": true, "modifiers": "multi;typo", "kind": "alias"}
-{"i": 172, "line": "명단 정리", "date": "2025-01-15", "gold": [7], "gold_cat": "admin", "pred": [7], "cat": "admin", "conf": 0.63, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 173, "line": "[시설 점검]·2025 시스템 장애 처리 공통 정기 점검", "date": "2025-02-12", "gold": [29, 42], "gold_cat": "admin", "pred": [29, 42], "cat": "admin", "conf": 0.91, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 174, "line": "견적 요청", "date": "2025-12-01", "gold": [49], "gold_cat": "admin", "pred": [49], "cat": "admin", "conf": 0.72, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 175, "line": "증빙 정리", "date": "2026-01-23", "gold": [58], "gold_cat": "admin", "pred": [58], "cat": "admin", "conf": 0.89, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 176, "line": "명단 정리", "date": "2025-01-14", "gold": [3], "gold_cat": "admin", "pred": [39], "cat": "admin", "conf": 0.62, "ok": false, "modifiers": "wrapup", "kind": "noname"}
-{"i": 177, "line": "20024 소장품 관리·2025소장품 관리 공통 결산", "date": "2025-01-07", "gold": [10, 34], "gold_cat": "admin", "pred": [10, 34], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "official"}
-{"i": 178, "line": "지출 결의", "date": "2025-10-01", "gold": [31], "gold_cat": "admin", "pred": [31], "cat": "admin", "conf": 0.96, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 179, "line": "[뉴스레터 발행]·2026보도자료 발ㅎ 공통 결과보고 작성", "date": "2026-01-21", "gold": [40, 55], "gold_cat": "report", "pred": [40, 55], "cat": "report", "conf": 0.97, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "alias"}
-{"i": 180, "line": "명단 정리", "date": "2026-01-09", "gold": [36], "gold_cat": "admin", "pred": [36], "cat": "admin", "conf": 0.79, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 181, "line": "지출 결의", "date": "2025-12-17", "gold": [31], "gold_cat": "admin", "pred": [31], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 182, "line": "준비 회의", "date": "2024-12-09", "gold": [23], "gold_cat": "meeting", "pred": [23], "cat": "meeting", "conf": 0.76, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 183, "line": "결과보고 작성", "date": "2025-01-21", "gold": [14], "gold_cat": "report", "pred": [14], "cat": "report", "conf": 0.86, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 184, "line": "현장 세팅", "date": "2024-11-07", "gold": [23], "gold_cat": "event_ops", "pred": [23], "cat": "event_ops", "conf": 0.96, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 185, "line": "2025 AI 컨퍼런스·장비 관ㄹ 공통 포스터 디자인", "date": "2025-10-02", "gold": [30, 46], "gold_cat": "production", "pred": [30, 46], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "multi;typo", "kind": "official"}
-{"i": 186, "line": "이벤트 공지", "date": "2025-05-16", "gold": [43], "gold_cat": "promotion", "pred": [43], "cat": "promotion", "conf": 0.62, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 187, "line": "[회계 처리]·2026회계 처리 공통 결산", "date": "2026-01-20", "gold": [31, 58], "gold_cat": "admin", "pred": [31, 58], "cat": "admin", "conf": 0.84, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 188, "line": "2026 시민 교육 과정·계약 관ㄹ 공통 기획안 작성", "date": "2026-06-03", "gold": [59, 69], "gold_cat": "planning", "pred": [59, 69], "cat": "planning", "conf": 0.99, "ok": true, "modifiers": "multi;typo", "kind": "official"}
-{"i": 189, "line": "참가자 안내", "date": "2026-09-15", "gold": [72], "gold_cat": "event_ops", "pred": [73], "cat": "event_ops", "conf": 0.97, "ok": false, "modifiers": "", "kind": "noname"}
-{"i": 190, "line": "결과보고 작성", "date": "2025-10-31", "gold": [48], "gold_cat": "report", "pred": [48], "cat": "report", "conf": 0.89, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 191, "line": "결과보고 작성", "date": "2025-01-15", "gold": [16], "gold_cat": "report", "pred": [16], "cat": "report", "conf": 0.8, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 192, "line": "[민원원 응대]·[민원 응대] 공통 결과보고 작성", "date": "2026-01-05", "gold": [41, 68], "gold_cat": "report", "pred": [41], "cat": "report", "conf": 0.93, "ok": false, "modifiers": "wrapup;multi;typo", "kind": "alias"}
-{"i": 193, "line": "명단 정리", "date": "2025-03-21", "gold": [42], "gold_cat": "admin", "pred": [42], "cat": "admin", "conf": 0.63, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 194, "line": "명단 정리", "date": "2026-01-06", "gold": [30], "gold_cat": "admin", "pred": [30], "cat": "admin", "conf": 0.74, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 195, "line": "결산", "date": "2026-07-14", "gold": [71], "gold_cat": "admin", "pred": [71], "cat": "admin", "conf": 0.96, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 196, "line": "장소 답사", "date": "2025-03-24", "gold": [43], "gold_cat": "event_ops", "pred": [43], "cat": "planning", "conf": 0.82, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 197, "line": "성과 관리·성과 관리 공통 결산", "date": "2025-01-17", "gold": [14, 38], "gold_cat": "admin", "pred": [14, 38], "cat": "admin", "conf": 0.91, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 198, "line": "식순 확정", "date": "2026-06-16", "gold": [71], "gold_cat": "planning", "pred": [71], "cat": "event_ops", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 199, "line": "강사 섭외", "date": "2024-10-21", "gold": [9], "gold_cat": "admin", "pred": [9], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 200, "line": "견적 요청", "date": "2024-09-12", "gold": [18], "gold_cat": "admin", "pred": [7], "cat": "admin", "conf": 0.55, "ok": false, "modifiers": "", "kind": "noname"}
-{"i": 201, "line": "[회계 처리]·2025회계 처리 공통 결산", "date": "2025-01-01", "gold": [7, 31], "gold_cat": "admin", "pred": [31], "cat": "admin", "conf": 0.74, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 202, "line": "명단 확정", "date": "2025-12-25", "gold": [51], "gold_cat": "admin", "pred": [51], "cat": "admin", "conf": 0.57, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 203, "line": "2025회계 처리·2026 전직원 상반기 연수 공통 명단 정리", "date": "2026-01-15", "gold": [31, 51], "gold_cat": "admin", "pred": [31, 51], "cat": "admin", "conf": 0.95, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 204, "line": "재고 확인", "date": "2025-09-29", "gold": [30], "gold_cat": "admin", "pred": [30], "cat": "admin", "conf": 0.83, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 205, "line": "결산", "date": "2025-12-23", "gold": [50], "gold_cat": "admin", "pred": [50], "cat": "admin", "conf": 0.78, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 206, "line": "결산", "date": "2025-01-21", "gold": [6], "gold_cat": "admin", "pred": [6], "cat": "admin", "conf": 0.83, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 207, "line": "재고 확인", "date": "2026-04-09", "gold": [57], "gold_cat": "admin", "pred": [57], "cat": "admin", "conf": 0.87, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 208, "line": "처리 결과 보고", "date": "2025-12-11", "gold": [41], "gold_cat": "report", "pred": [41], "cat": "report", "conf": 0.74, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 209, "line": "장비 대여 처리", "date": "2026-10-02", "gold": [57], "gold_cat": "admin", "pred": [57], "cat": "admin", "conf": 0.97, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 210, "line": "협약 서류 정리", "date": "2026-08-20", "gold": [66], "gold_cat": "admin", "pred": [66], "cat": "admin", "conf": 0.9, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 211, "line": "결산", "date": "2025-01-17", "gold": [6], "gold_cat": "admin", "pred": [6], "cat": "admin", "conf": 0.78, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 212, "line": "기획안 작성", "date": "2026-11-13", "gold": [77], "gold_cat": "planning", "pred": [77], "cat": "planning", "conf": 0.72, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 213, "line": "2024 장비 관리·2025 상반기 전직원 워크숍 공통 명단 정리", "date": "2025-01-10", "gold": [6, 24], "gold_cat": "admin", "pred": [6, 24], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "official"}
-{"i": 214, "line": "결과보고 작성", "date": "2026-04-16", "gold": [70], "gold_cat": "report", "pred": [70], "cat": "report", "conf": 0.91, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 215, "line": "회계 처리·2025 에이아이 컨퍼런스 공통 증빙 정리", "date": "2025-08-01", "gold": [31, 46], "gold_cat": "admin", "pred": [31, 46], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 216, "line": "2024 SNS 운영·2025 에스엔에스 운영 공통 결과보고 작성", "date": "2025-01-10", "gold": [1, 25], "gold_cat": "report", "pred": [1, 25], "cat": "report", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "official"}
-{"i": 217, "line": "결산", "date": "2026-01-08", "gold": [27], "gold_cat": "admin", "pred": [27], "cat": "admin", "conf": 0.79, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 218, "line": "수해 복구 지지원·[대외 협력 관리] 공통 결산", "date": "2024-08-30", "gold": [15, 19], "gold_cat": "admin", "pred": [15, 19], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "alias"}
-{"i": 219, "line": "2024 디자인 지원·2025디자인 원 공통 명단 정리", "date": "2025-01-13", "gold": [2, 26], "gold_cat": "admin", "pred": [2, 26], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "official"}
-{"i": 220, "line": "결산", "date": "2025-01-13", "gold": [8], "gold_cat": "admin", "pred": [8], "cat": "admin", "conf": 0.77, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 221, "line": "명단 정리", "date": "2025-01-09", "gold": [6], "gold_cat": "admin", "pred": [6], "cat": "admin", "conf": 0.64, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 222, "line": "결산", "date": "2026-01-16", "gold": [31], "gold_cat": "admin", "pred": [31], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 223, "line": "결산", "date": "2026-01-14", "gold": [38], "gold_cat": "admin", "pred": [38], "cat": "admin", "conf": 0.84, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 224, "line": "결산", "date": "2025-01-13", "gold": [7], "gold_cat": "admin", "pred": [7], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 225, "line": "결산", "date": "2025-01-10", "gold": [2], "gold_cat": "admin", "pred": [2], "cat": "admin", "conf": 0.69, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 226, "line": "회계 처리·2026회계 처리 공통 결산", "date": "2026-01-19", "gold": [31, 58], "gold_cat": "admin", "pred": [31, 58], "cat": "admin", "conf": 0.93, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 227, "line": "현장 세팅", "date": "2025-05-23", "gold": [44], "gold_cat": "event_ops", "pred": [44], "cat": "event_ops", "conf": 0.9, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 228, "line": "하반기워크·회계 처리 공통 결과보고 작성", "date": "2025-01-02", "gold": [23, 31], "gold_cat": "report", "pred": [7, 23], "cat": "report", "conf": 0.94, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 229, "line": "기획안 작성", "date": "2026-03-31", "gold": [69], "gold_cat": "planning", "pred": [69], "cat": "planning", "conf": 0.74, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 230, "line": "시민교육·[회계 처리] 공통 현장 세팅", "date": "2024-06-27", "gold": [7, 17], "gold_cat": "event_ops", "pred": [7, 17], "cat": "event_ops", "conf": 0.93, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 231, "line": "결과보고 작성", "date": "2026-01-21", "gold": [36], "gold_cat": "report", "pred": [36], "cat": "report", "conf": 0.87, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 232, "line": "[대외 협력 관리]·AI컨 공통 협력 요청 처리", "date": "2026-09-03", "gold": [66, 72], "gold_cat": "admin", "pred": [66, 72], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 233, "line": "강사 섭외", "date": "2026-11-27", "gold": [60], "gold_cat": "admin", "pred": [60], "cat": "admin", "conf": 0.94, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 234, "line": "결과보고 작성", "date": "2026-07-01", "gold": [69], "gold_cat": "report", "pred": [69], "cat": "report", "conf": 0.94, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 235, "line": "명단 정리", "date": "2024-11-11", "gold": [20], "gold_cat": "admin", "pred": [20], "cat": "admin", "conf": 0.87, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 236, "line": "결산", "date": "2025-01-10", "gold": [12], "gold_cat": "admin", "pred": [12], "cat": "admin", "conf": 0.86, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 237, "line": "결산", "date": "2026-01-12", "gold": [41], "gold_cat": "admin", "pred": [41], "cat": "admin", "conf": 0.58, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 238, "line": "결산", "date": "2026-01-14", "gold": [28], "gold_cat": "admin", "pred": [28], "cat": "admin", "conf": 0.76, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 239, "line": "결과보고 작성", "date": "2026-01-21", "gold": [33], "gold_cat": "report", "pred": [33], "cat": "report", "conf": 0.83, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 240, "line": "202 수료 행사·[시설 점검] 공통 결산", "date": "2025-12-17", "gold": [29, 49], "gold_cat": "admin", "pred": [29, 49], "cat": "admin", "conf": 0.94, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "alias"}
-{"i": 241, "line": "2025 40주년 기념 행사·시설 점검 공통 견적 요청", "date": "2025-04-08", "gold": [29, 44], "gold_cat": "admin", "pred": [29, 44], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 242, "line": "증빙 정리", "date": "2024-10-25", "gold": [7], "gold_cat": "admin", "pred": [7], "cat": "admin", "conf": 0.65, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 243, "line": "2024 정기 공연·2024 강사 교육 관리 공통 명단 정리", "date": "2024-11-04", "gold": [9, 20], "gold_cat": "admin", "pred": [9, 20], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup;multi", "kind": "official"}
-{"i": 244, "line": "소장품 점검", "date": "2025-11-06", "gold": [34], "gold_cat": "admin", "pred": [34], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 245, "line": "결산", "date": "2025-01-01", "gold": [13], "gold_cat": "admin", "pred": [13], "cat": "admin", "conf": 0.72, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 246, "line": "페이지 수정", "date": "2026-10-13", "gold": [54], "gold_cat": "production", "pred": [54], "cat": "production", "conf": 0.78, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 247, "line": "[장비 관리]·장비 관ㄹ 공통 명단 정리", "date": "2026-01-12", "gold": [30, 57], "gold_cat": "admin", "pred": [30], "cat": "admin", "conf": 0.85, "ok": false, "modifiers": "wrapup;multi;typo", "kind": "alias"}
-{"i": 248, "line": "증빙 정리", "date": "2024-11-07", "gold": [7], "gold_cat": "admin", "pred": [7], "cat": "admin", "conf": 0.86, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 249, "line": "요청 건 처리", "date": "2024-12-05", "gold": [2], "gold_cat": "admin", "pred": [2], "cat": "admin", "conf": 0.48, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 250, "line": "장비 관리·[장비 관리] 공통 결산", "date": "2025-01-08", "gold": [6, 30], "gold_cat": "admin", "pred": [6], "cat": "admin", "conf": 0.98, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 251, "line": "장비 관리·2025장비 관리 공통 명단 정리", "date": "2025-01-17", "gold": [6, 30], "gold_cat": "admin", "pred": [6, 30], "cat": "admin", "conf": 0.95, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 252, "line": "포스터 디자인", "date": "2025-09-26", "gold": [46], "gold_cat": "production", "pred": [46], "cat": "production", "conf": 0.92, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 253, "line": "지출 결의", "date": "2025-12-02", "gold": [31], "gold_cat": "admin", "pred": [31], "cat": "admin", "conf": 0.95, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 254, "line": "결산", "date": "2025-01-02", "gold": [1], "gold_cat": "admin", "pred": [1], "cat": "admin", "conf": 0.76, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 255, "line": "증빙 정리", "date": "2025-05-14", "gold": [31], "gold_cat": "admin", "pred": [31], "cat": "admin", "conf": 0.84, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 256, "line": "결과보고 작성", "date": "2026-01-05", "gold": [40], "gold_cat": "report", "pred": [40], "cat": "report", "conf": 0.84, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 257, "line": "결과보고 작성", "date": "2026-01-01", "gold": [29], "gold_cat": "report", "pred": [29], "cat": "report", "conf": 0.83, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 258, "line": "2025수료식·2025장비 관ㄹ 공통 포스터 디자인", "date": "2025-12-02", "gold": [30, 49], "gold_cat": "production", "pred": [30, 49], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi;typo", "kind": "alias"}
-{"i": 259, "line": "업체 미팅", "date": "2026-11-09", "gold": [76], "gold_cat": "meeting", "pred": [77], "cat": "meeting", "conf": 0.52, "ok": false, "modifiers": "", "kind": "noname"}
-{"i": 260, "line": "전표 처리", "date": "2024-11-01", "gold": [7], "gold_cat": "admin", "pred": [7], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 261, "line": "전시 해설 운영·2025 전시 해설 관리 공통 명단 정리", "date": "2025-01-06", "gold": [11, 35], "gold_cat": "admin", "pred": [11, 35], "cat": "admin", "conf": 0.94, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 262, "line": "결산", "date": "2025-01-10", "gold": [4], "gold_cat": "admin", "pred": [4], "cat": "admin", "conf": 0.74, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 263, "line": "장비 관리·2025장비 관리 공통 명단 정리", "date": "2025-01-02", "gold": [6, 30], "gold_cat": "admin", "pred": [6, 30], "cat": "admin", "conf": 0.94, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 264, "line": "결과보고 작성", "date": "2024-12-13", "gold": [22], "gold_cat": "report", "pred": [22], "cat": "report", "conf": 0.92, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 265, "line": "결과보고 작성", "date": "2025-01-15", "gold": [13], "gold_cat": "report", "pred": [13], "cat": "report", "conf": 0.8, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 266, "line": "현장 세팅", "date": "2026-06-17", "gold": [71], "gold_cat": "event_ops", "pred": [71], "cat": "event_ops", "conf": 0.97, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 267, "line": "결과보고 작성", "date": "2026-01-06", "gold": [27], "gold_cat": "report", "pred": [27], "cat": "report", "conf": 0.83, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 268, "line": "2025 전직원 하반기 workshop·소장품 관리 공통 예산안 짜기", "date": "2025-11-05", "gold": [34, 50], "gold_cat": "planning", "pred": [34, 50], "cat": "planning", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 269, "line": "준비 회의", "date": "2024-12-11", "gold": [24], "gold_cat": "meeting", "pred": [24], "cat": "meeting", "conf": 0.82, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 270, "line": "결과보고 작성", "date": "2026-01-09", "gold": [25], "gold_cat": "report", "pred": [25], "cat": "report", "conf": 0.72, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 271, "line": "포스터 디자인", "date": "2024-07-19", "gold": [18], "gold_cat": "production", "pred": [18], "cat": "production", "conf": 0.87, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 272, "line": "결과보고 작성", "date": "2026-12-10", "gold": [76], "gold_cat": "report", "pred": [76], "cat": "report", "conf": 0.94, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 273, "line": "결과보고 작성", "date": "2025-01-10", "gold": [3], "gold_cat": "report", "pred": [3], "cat": "report", "conf": 0.73, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 274, "line": "AI컨·[회계 처리] 공통 명단 정리", "date": "2024-10-14", "gold": [7, 18], "gold_cat": "admin", "pred": [7, 18], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 275, "line": "시민교육·2026계약 관리 공통 명단 확정", "date": "2026-04-29", "gold": [59, 69], "gold_cat": "admin", "pred": [59, 69], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 276, "line": "결과보고 작성", "date": "2025-01-16", "gold": [9], "gold_cat": "report", "pred": [9], "cat": "report", "conf": 0.85, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 277, "line": "재고 확인", "date": "2024-09-30", "gold": [6], "gold_cat": "admin", "pred": [6], "cat": "admin", "conf": 0.78, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 278, "line": "강사 교육 관리·정기 공연 공통 강사료 정산", "date": "2024-09-20", "gold": [9, 20], "gold_cat": "admin", "pred": [9, 20], "cat": "admin", "conf": 0.95, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 279, "line": "콘텐츠 제작", "date": "2024-10-24", "gold": [1], "gold_cat": "production", "pred": [1], "cat": "production", "conf": 0.78, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 280, "line": "2026 수료 행사·2026회계 처리 공통 현장 세팅", "date": "2026-11-20", "gold": [58, 76], "gold_cat": "event_ops", "pred": [58, 76], "cat": "event_ops", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 281, "line": "현장 세팅", "date": "2024-10-14", "gold": [20], "gold_cat": "event_ops", "pred": [20], "cat": "event_ops", "conf": 0.88, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 282, "line": "계약 검토", "date": "2025-08-15", "gold": [32], "gold_cat": "admin", "pred": [32], "cat": "admin", "conf": 0.95, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 283, "line": "결산", "date": "2025-01-02", "gold": [4], "gold_cat": "admin", "pred": [4], "cat": "admin", "conf": 0.7, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 284, "line": "계약 서류 정리", "date": "2025-08-20", "gold": [32], "gold_cat": "admin", "pred": [32], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 285, "line": "명단 정리", "date": "2025-11-04", "gold": [48], "gold_cat": "admin", "pred": [48], "cat": "admin", "conf": 0.85, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 286, "line": "결과보고 작성", "date": "2026-01-20", "gold": [32], "gold_cat": "report", "pred": [32], "cat": "report", "conf": 0.79, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 287, "line": "2026 시민 교육 과정·2026계약 관ㄹ 공통 명단 확정", "date": "2026-04-13", "gold": [59, 69], "gold_cat": "admin", "pred": [59, 69], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi;typo", "kind": "official"}
-{"i": 288, "line": "명단 정리", "date": "2026-01-19", "gold": [29], "gold_cat": "admin", "pred": [29], "cat": "admin", "conf": 0.72, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 289, "line": "회계 처리·2026 교류 국제 포럼 공통 지출 결의", "date": "2026-06-12", "gold": [58, 71], "gold_cat": "admin", "pred": [58, 71], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 290, "line": "2026 교류 국제 포럼·[교육 강사 관리] 공통 참가자 안내", "date": "2026-05-29", "gold": [60, 71], "gold_cat": "event_ops", "pred": [60, 71], "cat": "event_ops", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
-{"i": 291, "line": "결과보고 작성", "date": "2025-01-17", "gold": [11], "gold_cat": "report", "pred": [11], "cat": "report", "conf": 0.87, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 292, "line": "결산", "date": "2026-01-20", "gold": [32], "gold_cat": "admin", "pred": [32], "cat": "admin", "conf": 0.85, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 293, "line": "[뉴스레터 발행]·2025뉴스레터 발행 공통 명단 정리", "date": "2025-01-13", "gold": [16, 40], "gold_cat": "admin", "pred": [40], "cat": "admin", "conf": 0.96, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
-{"i": 294, "line": "장비 대여 처리", "date": "2025-06-25", "gold": [30], "gold_cat": "admin", "pred": [30], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 295, "line": "명단 정리", "date": "2024-08-26", "gold": [19], "gold_cat": "admin", "pred": [19], "cat": "admin", "conf": 0.9, "ok": true, "modifiers": "wrapup", "kind": "noname"}
-{"i": 296, "line": "자료 취합", "date": "2025-10-15", "gold": [48], "gold_cat": "admin", "pred": [48], "cat": "admin", "conf": 0.85, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 297, "line": "보수 요청", "date": "2025-05-20", "gold": [29], "gold_cat": "admin", "pred": [29], "cat": "admin", "conf": 0.89, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 298, "line": "전표 처리", "date": "2024-09-03", "gold": [7], "gold_cat": "admin", "pred": [7], "cat": "admin", "conf": 0.97, "ok": true, "modifiers": "", "kind": "noname"}
-{"i": 299, "line": "물품 구매 요청", "date": "2024-12-02", "gold": [13], "gold_cat": "admin", "pred": [13], "cat": "admin", "conf": 0.91, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 0, "line": "2024다큐 시리즈 11화·2025 시리즈 다큐 13화 공통 명단 정리", "date": "2025-01-02", "gold": [24, 27], "gold_cat": "admin", "pred": [24, 27], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 1, "line": "AI컨 리허설 진행", "date": "2024-09-05", "gold": [15], "gold_cat": "event_ops", "pred": [15], "cat": "event_ops", "conf": 0.99, "ok": true, "modifiers": "", "kind": "alias"}
+{"i": 2, "line": "[기획 전시 '숲의 소리']·2026 교류 국제 포럼 공통 결과보고 작성", "date": "2026-06-10", "gold": [57, 62], "gold_cat": "report", "pred": [57, 62], "cat": "report", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 3, "line": "결과보고 작성", "date": "2025-10-27", "gold": [47], "gold_cat": "report", "pred": [47], "cat": "report", "conf": 0.68, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 4, "line": "2026 국제 교류 포ㄹ 본행사 진행", "date": "2026-06-18", "gold": [62], "gold_cat": "event_ops", "pred": [62], "cat": "event_ops", "conf": 0.99, "ok": true, "modifiers": "typo", "kind": "official"}
+{"i": 5, "line": "정산 서류 정리", "date": "2024-04-11", "gold": [7], "gold_cat": "admin", "pred": [7], "cat": "admin", "conf": 0.67, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 6, "line": "초청장 발송", "date": "2025-08-11", "gold": [42], "gold_cat": "admin", "pred": [42], "cat": "event_ops", "conf": 0.97, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 7, "line": "자료 수집", "date": "2024-03-25", "gold": [3], "gold_cat": "study", "pred": [3], "cat": "production", "conf": 0.78, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 8, "line": "제작물 시안 수정", "date": "2024-08-16", "gold": [15], "gold_cat": "production", "pred": [3], "cat": "production", "conf": 0.68, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 9, "line": "특별 다큐멘터리 '무대 뒤의 사람들' 제작·'사라진 시장 공통 명단 정리", "date": "2025-12-09", "gold": [38, 46], "gold_cat": "admin", "pred": [38, 46], "cat": "admin", "conf": 0.96, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "alias"}
+{"i": 10, "line": "[정기 공연 6월]·2025 역사기록 40주년 작업 공통 연습 진행", "date": "2025-05-23", "gold": [28, 36], "gold_cat": "event_ops", "pred": [28, 36], "cat": "event_ops", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 11, "line": "[다큐 시리즈 19화]·2025 다큐멘터리 특별 '무대 뒤의 사람람들' 제작 공통 결과 공유", "date": "2025-08-06", "gold": [38, 41], "gold_cat": "report", "pred": [38, 41], "cat": "report", "conf": 0.99, "ok": true, "modifiers": "multi;typo", "kind": "alias"}
+{"i": 12, "line": "출연진 섭외", "date": "2026-11-03", "gold": [76], "gold_cat": "admin", "pred": [76], "cat": "planning", "conf": 0.91, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 13, "line": "2025 AI 콘퍼런스·[정기 공연 8월] 공통 제작물 시안 수정", "date": "2025-08-06", "gold": [40, 42], "gold_cat": "production", "pred": [40, 42], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 14, "line": "정산 서류 정리", "date": "2026-08-12", "gold": [65], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.58, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 15, "line": "최종본 검수", "date": "2025-07-23", "gold": [28], "gold_cat": "production", "pred": [28], "cat": "production", "conf": 0.64, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 16, "line": "2024 수료 행사·'오래된 골목' 공통 본행사 진행", "date": "2024-11-20", "gold": [19, 22], "gold_cat": "event_ops", "pred": [19, 22], "cat": "event_ops", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 17, "line": "2024 공연 정기 6월·[신관 개관 기념식 공통 출연진 섭외", "date": "2024-04-24", "gold": [8, 10], "gold_cat": "admin", "pred": [8, 10], "cat": "event_ops", "conf": 0.99, "ok": true, "modifiers": "multi;typo", "kind": "alias"}
+{"i": 18, "line": "연사 섭외", "date": "2026-07-20", "gold": [67], "gold_cat": "admin", "pred": [67], "cat": "planning", "conf": 0.99, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 19, "line": "2024기념 화보집 제ㅈ 인터뷰 진행", "date": "2024-04-25", "gold": [3], "gold_cat": "production", "pred": [3], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "typo", "kind": "alias"}
+{"i": 20, "line": "공연 진행", "date": "2026-06-09", "gold": [61], "gold_cat": "event_ops", "pred": [61], "cat": "event_ops", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 21, "line": "결과보고 작성", "date": "2025-10-03", "gold": [43], "gold_cat": "report", "pred": [43], "cat": "report", "conf": 0.92, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 22, "line": "공연 진행", "date": "2026-06-02", "gold": [61], "gold_cat": "event_ops", "pred": [61], "cat": "event_ops", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 23, "line": "정산 서류 정리", "date": "2025-12-04", "gold": [46], "gold_cat": "admin", "pred": [38], "cat": "admin", "conf": 0.84, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 24, "line": "기념 화보집 제작·2024 정기 음악회 6월 공통 인터뷰 진행", "date": "2024-04-22", "gold": [3, 10], "gold_cat": "production", "pred": [3, 10], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 25, "line": "2026 국제 교류 forum·2026 시리즈 다큐 29화 공통 준비 회의", "date": "2026-05-25", "gold": [62, 63], "gold_cat": "meeting", "pred": [62, 63], "cat": "meeting", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 26, "line": "정산 서류 정리", "date": "2024-02-15", "gold": [2], "gold_cat": "admin", "pred": [2], "cat": "admin", "conf": 0.77, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 27, "line": "2024AI 컨퍼런ㅅ 리허설 진행", "date": "2024-09-05", "gold": [15], "gold_cat": "event_ops", "pred": [15], "cat": "event_ops", "conf": 0.99, "ok": true, "modifiers": "typo", "kind": "alias"}
+{"i": 28, "line": "연습 진행", "date": "2025-03-20", "gold": [30], "gold_cat": "event_ops", "pred": [30], "cat": "event_ops", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 29, "line": "결산", "date": "2025-08-25", "gold": [41], "gold_cat": "admin", "pred": [41], "cat": "admin", "conf": 0.96, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 30, "line": "본편 업로드", "date": "2025-04-03", "gold": [32], "gold_cat": "promotion", "pred": [32], "cat": "production", "conf": 0.97, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 31, "line": "2025 40주년 역사기록 작업·2025 공연 정기 6월 공통 영상 편집", "date": "2025-05-14", "gold": [28, 36], "gold_cat": "production", "pred": [28, 36], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "official"}
+{"i": 32, "line": "기획 회의", "date": "2025-09-01", "gold": [45], "gold_cat": "meeting", "pred": [45], "cat": "meeting", "conf": 0.55, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 33, "line": "[다큐 시리즈 4화]·2024 정기 음악회 6월 공통 정산 서류 정리", "date": "2024-05-13", "gold": [9, 10], "gold_cat": "admin", "pred": [9, 10], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 34, "line": "현장 촬영", "date": "2025-07-29", "gold": [38], "gold_cat": "production", "pred": [38], "cat": "production", "conf": 0.92, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 35, "line": "출연진 섭외", "date": "2025-02-19", "gold": [30], "gold_cat": "admin", "pred": [30], "cat": "planning", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 36, "line": "편집본 검토", "date": "2024-11-14", "gold": [24], "gold_cat": "production", "pred": [24], "cat": "production", "conf": 0.94, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 37, "line": "결과 공유", "date": "2024-06-12", "gold": [10], "gold_cat": "report", "pred": [6], "cat": "report", "conf": 0.56, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 38, "line": "2025 다큐 시리즈 13화·2025 정기 음악회 2월 공통 촬영", "date": "2025-01-15", "gold": [26, 27], "gold_cat": "production", "pred": [26, 27], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "official"}
+{"i": 39, "line": "연습 진행", "date": "2025-01-09", "gold": [26], "gold_cat": "event_ops", "pred": [26], "cat": "event_ops", "conf": 0.96, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 40, "line": "시리즈 3화·2024 화보집 기념 제작 공통 정산 서류 정리", "date": "2024-04-08", "gold": [3, 7], "gold_cat": "admin", "pred": [3, 7], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 41, "line": "리허설 진행", "date": "2025-08-27", "gold": [42], "gold_cat": "event_ops", "pred": [42], "cat": "event_ops", "conf": 0.7, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 42, "line": "결과 보고서 작성", "date": "2025-05-28", "gold": [34], "gold_cat": "report", "pred": [35], "cat": "report", "conf": 0.94, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 43, "line": "2024다큐 시리즈 3화·2024 시리즈 다큐 4화 공통 명단 정리", "date": "2024-05-01", "gold": [7, 9], "gold_cat": "admin", "pred": [7, 9], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 44, "line": "기획 회의", "date": "2024-03-19", "gold": [6], "gold_cat": "meeting", "pred": [6], "cat": "meeting", "conf": 0.52, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 45, "line": "행사 당일 현장 운영", "date": "2026-06-10", "gold": [62], "gold_cat": "event_ops", "pred": [62], "cat": "event_ops", "conf": 0.99, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 46, "line": "결산", "date": "2025-08-21", "gold": [41], "gold_cat": "admin", "pred": [41], "cat": "admin", "conf": 0.95, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 47, "line": "본편 업로드", "date": "2024-07-31", "gold": [14], "gold_cat": "promotion", "pred": [14], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 48, "line": "연습 진행", "date": "2025-11-20", "gold": [50], "gold_cat": "event_ops", "pred": [50], "cat": "event_ops", "conf": 0.7, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 49, "line": "명단 정리", "date": "2024-08-16", "gold": [14], "gold_cat": "admin", "pred": [14], "cat": "admin", "conf": 0.75, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 50, "line": "편집본 검토", "date": "2025-09-18", "gold": [47], "gold_cat": "production", "pred": [47], "cat": "production", "conf": 0.91, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 51, "line": "리허설 진행", "date": "2025-08-25", "gold": [42], "gold_cat": "event_ops", "pred": [42], "cat": "event_ops", "conf": 0.8, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 52, "line": "대본 작성", "date": "2024-05-06", "gold": [11], "gold_cat": "planning", "pred": [11], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 53, "line": "명단 정리", "date": "2024-08-16", "gold": [14], "gold_cat": "admin", "pred": [14], "cat": "admin", "conf": 0.72, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 54, "line": "원고 집필", "date": "2025-06-17", "gold": [28], "gold_cat": "production", "pred": [28], "cat": "production", "conf": 0.97, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 55, "line": "원고 집필", "date": "2025-06-18", "gold": [28], "gold_cat": "production", "pred": [28], "cat": "production", "conf": 0.87, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 56, "line": "2026 에이아이 컨퍼런스·2026 공연 정기 10월 공통 정산 서류 정리", "date": "2026-10-08", "gold": [67, 70], "gold_cat": "admin", "pred": [67, 70], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 57, "line": "초청장 발송", "date": "2025-04-16", "gold": [34], "gold_cat": "admin", "pred": [34], "cat": "event_ops", "conf": 0.97, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 58, "line": "본편 업로드", "date": "2026-06-01", "gold": [63], "gold_cat": "promotion", "pred": [63], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 59, "line": "본편 업로드", "date": "2026-09-30", "gold": [73], "gold_cat": "promotion", "pred": [73], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 60, "line": "기획안 작성", "date": "2024-10-28", "gold": [22], "gold_cat": "planning", "pred": [22], "cat": "planning", "conf": 0.9, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 61, "line": "편집본 검토", "date": "2024-05-17", "gold": [11], "gold_cat": "production", "pred": [11], "cat": "production", "conf": 0.94, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 62, "line": "다큐 시리즈 13화·2025 정기 음악회 2월 공통 출연진 섭외", "date": "2025-01-10", "gold": [26, 27], "gold_cat": "admin", "pred": [26, 27], "cat": "planning", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 63, "line": "자료 수집", "date": "2024-04-23", "gold": [3], "gold_cat": "study", "pred": [3], "cat": "production", "conf": 0.76, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 64, "line": "본편 업로드", "date": "2026-10-01", "gold": [73], "gold_cat": "promotion", "pred": [73], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 65, "line": "원고 교정", "date": "2024-07-05", "gold": [3], "gold_cat": "production", "pred": [3], "cat": "production", "conf": 0.96, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 66, "line": "본행사 진행", "date": "2026-11-25", "gold": [75], "gold_cat": "event_ops", "pred": [75], "cat": "event_ops", "conf": 0.82, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 67, "line": "리허설 진행", "date": "2024-09-02", "gold": [15], "gold_cat": "event_ops", "pred": [15], "cat": "event_ops", "conf": 0.94, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 68, "line": "리허설 진행", "date": "2026-09-01", "gold": [67], "gold_cat": "event_ops", "pred": [67], "cat": "event_ops", "conf": 0.87, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 69, "line": "본편 업로드", "date": "2026-08-31", "gold": [69], "gold_cat": "promotion", "pred": [69], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 70, "line": "기획안 작성", "date": "2026-07-23", "gold": [67], "gold_cat": "planning", "pred": [67], "cat": "planning", "conf": 0.62, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 71, "line": "구성안 작성", "date": "2024-03-15", "gold": [3], "gold_cat": "planning", "pred": [7], "cat": "planning", "conf": 0.65, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 72, "line": "2025 시리즈 다큐 20화·[특별 다큐멘터리 '무대 뒤의 사람들' 제작 공통 본편 업로드", "date": "2025-09-04", "gold": [38, 43], "gold_cat": "promotion", "pred": [38, 43], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi;typo", "kind": "alias"}
+{"i": 73, "line": "영상 편집", "date": "2026-07-02", "gold": [59], "gold_cat": "production", "pred": [59], "cat": "production", "conf": 0.58, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 74, "line": "명단 정리", "date": "2025-11-03", "gold": [45], "gold_cat": "admin", "pred": [45], "cat": "admin", "conf": 0.86, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 75, "line": "결과보고 작성", "date": "2025-07-01", "gold": [36], "gold_cat": "report", "pred": [36], "cat": "report", "conf": 0.96, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 76, "line": "작품 촬영", "date": "2025-04-10", "gold": [31], "gold_cat": "production", "pred": [31], "cat": "production", "conf": 0.78, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 77, "line": "출연진 섭외", "date": "2026-09-10", "gold": [73], "gold_cat": "admin", "pred": [73], "cat": "production", "conf": 0.58, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 78, "line": "결과 공유", "date": "2026-05-15", "gold": [60], "gold_cat": "report", "pred": [60], "cat": "report", "conf": 0.62, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 79, "line": "결과 공유", "date": "2025-12-24", "gold": [50], "gold_cat": "report", "pred": [], "cat": "report", "conf": 0.55, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 80, "line": "최종본 검수", "date": "2025-07-11", "gold": [28], "gold_cat": "production", "pred": [28], "cat": "production", "conf": 0.76, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 81, "line": "2025 시리즈 다큐 18화 대본 작성", "date": "2025-06-10", "gold": [39], "gold_cat": "planning", "pred": [39], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "", "kind": "alias"}
+{"i": 82, "line": "2026AI 컨퍼런스·2026 아카이브 기관 구ㅊ 공통 명단 정리", "date": "2026-10-26", "gold": [59, 67], "gold_cat": "admin", "pred": [59, 67], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "alias"}
+{"i": 83, "line": "결과보고 작성", "date": "2024-10-14", "gold": [3], "gold_cat": "report", "pred": [3], "cat": "report", "conf": 0.94, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 84, "line": "사람들' 제작·2025 AI 콘퍼런스 공통 최종본 검수", "date": "2025-09-29", "gold": [38, 42], "gold_cat": "production", "pred": [38, 42], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 85, "line": "출연진 섭외", "date": "2026-11-04", "gold": [76], "gold_cat": "admin", "pred": [76], "cat": "planning", "conf": 0.92, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 86, "line": "[다큐 시리즈 33화]·[기념 화보집 제작] 공통 본편 업로드", "date": "2024-04-02", "gold": [3, 7], "gold_cat": "promotion", "pred": [3], "cat": "production", "conf": 0.93, "ok": false, "modifiers": "multi;typo", "kind": "alias"}
+{"i": 87, "line": "개막 행사 운영", "date": "2025-04-21", "gold": [31], "gold_cat": "event_ops", "pred": [31], "cat": "event_ops", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 88, "line": "2025 다큐멘터리 특별 '무대 뒤의 사람들' 제작·AI컨 공통 원고 집필", "date": "2025-08-12", "gold": [38, 42], "gold_cat": "production", "pred": [38, 42], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 89, "line": "원고 집필", "date": "2024-06-07", "gold": [3], "gold_cat": "production", "pred": [3], "cat": "production", "conf": 0.77, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 90, "line": "결과 공유", "date": "2024-03-13", "gold": [4], "gold_cat": "report", "pred": [4], "cat": "report", "conf": 0.58, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 91, "line": "명단 정리", "date": "2025-07-11", "gold": [36], "gold_cat": "admin", "pred": [36], "cat": "admin", "conf": 0.86, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 92, "line": "2025 공연 정기 2월·[다큐 시리즈 13화] 공통 공연 진행", "date": "2025-01-28", "gold": [26, 27], "gold_cat": "event_ops", "pred": [26, 27], "cat": "event_ops", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 93, "line": "개막 행사 운영", "date": "2024-11-05", "gold": [19], "gold_cat": "event_ops", "pred": [19], "cat": "event_ops", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 94, "line": "다큐 시리즈 21화·2025 공연 정기 10월 공통 대본 작성", "date": "2025-09-04", "gold": [45, 47], "gold_cat": "planning", "pred": [45, 47], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 95, "line": "결과보고 작성", "date": "2026-12-01", "gold": [59], "gold_cat": "report", "pred": [59], "cat": "report", "conf": 0.96, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 96, "line": "[기획 전시 '첫 번째 기록']·2026 시리즈 다큐 36화 공통 결과 공유", "date": "2026-12-08", "gold": [72, 78], "gold_cat": "report", "pred": [72, 78], "cat": "report", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 97, "line": "본편 업로드", "date": "2025-12-26", "gold": [52], "gold_cat": "promotion", "pred": [52], "cat": "production", "conf": 0.97, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 98, "line": "2025 기획 전시 '사라진 시장'·다큐 시리즈 21ㅎ 공통 작품 촬영", "date": "2025-10-02", "gold": [46, 47], "gold_cat": "production", "pred": [46, 47], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi;typo", "kind": "official"}
+{"i": 99, "line": "결산", "date": "2025-09-04", "gold": [40], "gold_cat": "admin", "pred": [40], "cat": "admin", "conf": 0.65, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 100, "line": "현장 촬영", "date": "2025-08-20", "gold": [38], "gold_cat": "production", "pred": [38], "cat": "production", "conf": 0.9, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 101, "line": "2024 에이아이 컨퍼런스 리허설 진행", "date": "2024-09-05", "gold": [15], "gold_cat": "event_ops", "pred": [15], "cat": "event_ops", "conf": 0.99, "ok": true, "modifiers": "", "kind": "alias"}
+{"i": 102, "line": "2025 역사기록 40주년 작업 온라인 공개", "date": "2025-10-24", "gold": [28], "gold_cat": "promotion", "pred": [28], "cat": "promotion", "conf": 0.99, "ok": true, "modifiers": "", "kind": "alias"}
+{"i": 103, "line": "명단 정리", "date": "2025-10-21", "gold": [42], "gold_cat": "admin", "pred": [42], "cat": "admin", "conf": 0.88, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 104, "line": "2024 기획 전시 '바다의 기억'·2024 신관 개관 기념 행사 공통 작가 섭외", "date": "2024-03-05", "gold": [6, 8], "gold_cat": "admin", "pred": [6, 8], "cat": "planning", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "official"}
+{"i": 105, "line": "출연진 섭외", "date": "2025-03-07", "gold": [32], "gold_cat": "admin", "pred": [32], "cat": "production", "conf": 0.94, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 106, "line": "2025 수료 행사·[정기 공연 12월] 공통 본행사 진행", "date": "2025-11-20", "gold": [49, 50], "gold_cat": "event_ops", "pred": [49, 50], "cat": "event_ops", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 107, "line": "리허설 진행", "date": "2024-08-22", "gold": [15], "gold_cat": "event_ops", "pred": [15], "cat": "event_ops", "conf": 0.86, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 108, "line": "편집본 검토", "date": "2026-09-16", "gold": [73], "gold_cat": "production", "pred": [73], "cat": "production", "conf": 0.94, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 109, "line": "출연진 섭외", "date": "2024-05-03", "gold": [11], "gold_cat": "admin", "pred": [11], "cat": "planning", "conf": 0.67, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 110, "line": "대본 작성", "date": "2024-10-08", "gold": [21], "gold_cat": "planning", "pred": [21], "cat": "production", "conf": 0.65, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 111, "line": "2026 AI 콘퍼런스·2026 아카이브 기관 구축 공통 명단 정리", "date": "2026-10-22", "gold": [59, 67], "gold_cat": "admin", "pred": [59, 67], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 112, "line": "출연진 섭외", "date": "2025-11-04", "gold": [50], "gold_cat": "admin", "pred": [50], "cat": "planning", "conf": 0.94, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 113, "line": "원고 교정", "date": "2025-10-13", "gold": [38], "gold_cat": "production", "pred": [38], "cat": "production", "conf": 0.78, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 114, "line": "2026 AI 콘퍼런스·2026정기 공연 10월 공통 명단 정리", "date": "2026-10-14", "gold": [67, 70], "gold_cat": "admin", "pred": [67, 70], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 115, "line": "2024 시리즈 다큐 7화·2024 화보집 기념 제ㅈ 공통 출연진 섭외", "date": "2024-07-11", "gold": [3, 14], "gold_cat": "admin", "pred": [3, 14], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi;typo", "kind": "alias"}
+{"i": 116, "line": "준비 회의", "date": "2026-08-11", "gold": [67], "gold_cat": "meeting", "pred": [67], "cat": "meeting", "conf": 0.55, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 117, "line": "정산 서류 정리", "date": "2024-04-30", "gold": [8], "gold_cat": "admin", "pred": [5], "cat": "admin", "conf": 0.57, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 118, "line": "2025 AI 콘퍼런스·2025기획 전시 '사라진 시장' 공통 명단 정리", "date": "2025-10-21", "gold": [42, 46], "gold_cat": "admin", "pred": [42, 46], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 119, "line": "리허설 진행", "date": "2024-11-15", "gold": [22], "gold_cat": "event_ops", "pred": [22], "cat": "event_ops", "conf": 0.93, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 120, "line": "다큐 시리즈 15화·40주년 역사기록 작ㅇ 공통 대본 작성", "date": "2025-03-07", "gold": [28, 32], "gold_cat": "planning", "pred": [28, 32], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi;typo", "kind": "alias"}
+{"i": 121, "line": "특별 다큐멘터리 '무대 뒤의 사람들' 제작·2025 AI 콘퍼런스 공통 원고 집필", "date": "2025-08-25", "gold": [38, 42], "gold_cat": "production", "pred": [38, 42], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 122, "line": "온라인 공개", "date": "2024-09-23", "gold": [3], "gold_cat": "promotion", "pred": [3], "cat": "promotion", "conf": 0.7, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 123, "line": "본편 업로드", "date": "2026-09-25", "gold": [73], "gold_cat": "promotion", "pred": [73], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 124, "line": "2025 에이아이 컨퍼런스 결산", "date": "2025-10-23", "gold": [42], "gold_cat": "admin", "pred": [42], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "wrapup", "kind": "alias"}
+{"i": 125, "line": "2025 공연 정기 4월·2025특별 다큐멘터리 '무대 뒤의 사람들' 제작 공통 결과보고 작성", "date": "2025-05-06", "gold": [30, 38], "gold_cat": "report", "pred": [30, 38], "cat": "report", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 126, "line": "자료 수집", "date": "2024-03-28", "gold": [3], "gold_cat": "study", "pred": [3], "cat": "production", "conf": 0.74, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 127, "line": "리허설 진행", "date": "2024-09-02", "gold": [15], "gold_cat": "event_ops", "pred": [15], "cat": "event_ops", "conf": 0.89, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 128, "line": "정산 서류 정리", "date": "2026-09-11", "gold": [69], "gold_cat": "admin", "pred": [69], "cat": "admin", "conf": 0.62, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 129, "line": "자료 수집", "date": "2025-07-08", "gold": [38], "gold_cat": "study", "pred": [41], "cat": "production", "conf": 0.53, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 130, "line": "제작물 시안 수정", "date": "2026-08-20", "gold": [67], "gold_cat": "production", "pred": [67], "cat": "production", "conf": 0.86, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 131, "line": "정산 서류 정리", "date": "2024-09-27", "gold": [15], "gold_cat": "admin", "pred": [3], "cat": "admin", "conf": 0.7, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 132, "line": "결과보고 작성", "date": "2025-07-17", "gold": [39], "gold_cat": "report", "pred": [39], "cat": "report", "conf": 0.97, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 133, "line": "연사 섭외", "date": "2026-10-29", "gold": [75], "gold_cat": "admin", "pred": [75], "cat": "event_ops", "conf": 0.8, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 134, "line": "본편 업로드", "date": "2025-03-28", "gold": [32], "gold_cat": "promotion", "pred": [32], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 135, "line": "2024 기획 전시 '오래된 골목'·2024 시리즈 다큐 9화 공통 도록 편집", "date": "2024-10-11", "gold": [19, 20], "gold_cat": "production", "pred": [19, 20], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "official"}
+{"i": 136, "line": "2026 AI 컨퍼런스 긴급 홍보 영상·2026 시리즈 다큐 33화 공통 명단 정리", "date": "2026-10-02", "gold": [71, 73], "gold_cat": "admin", "pred": [71, 73], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "official"}
+{"i": 137, "line": "AI컨 제작물 시안 수정", "date": "2024-08-16", "gold": [15], "gold_cat": "production", "pred": [15], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "", "kind": "alias"}
+{"i": 138, "line": "결과보고 작성", "date": "2026-05-20", "gold": [60], "gold_cat": "report", "pred": [60], "cat": "report", "conf": 0.96, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 139, "line": "도록 편집", "date": "2025-09-29", "gold": [46], "gold_cat": "production", "pred": [46], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 140, "line": "명단 정리", "date": "2026-09-07", "gold": [65], "gold_cat": "admin", "pred": [65], "cat": "admin", "conf": 0.88, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 141, "line": "촬영", "date": "2024-04-17", "gold": [9], "gold_cat": "production", "pred": [9], "cat": "production", "conf": 0.94, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 142, "line": "업무 착수 보고", "date": "2026-07-29", "gold": [68], "gold_cat": "report", "pred": [68], "cat": "report", "conf": 0.76, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 143, "line": "초청장 발송", "date": "2024-03-18", "gold": [8], "gold_cat": "admin", "pred": [8], "cat": "event_ops", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 144, "line": "화보집 제작·AI컨 공통 온라인 공개", "date": "2024-09-26", "gold": [3, 15], "gold_cat": "promotion", "pred": [3, 15], "cat": "promotion", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 145, "line": "2024 화보집 기념 제작·2024다큐 시리즈 8화 공통 원고 교정", "date": "2024-08-08", "gold": [3, 17], "gold_cat": "production", "pred": [3, 17], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 146, "line": "[다큐 시리즈 7화]·2024 AI 콘퍼런스 공통 정산 서류 정리", "date": "2024-08-15", "gold": [14, 15], "gold_cat": "admin", "pred": [14, 15], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 147, "line": "편집본 검토", "date": "2026-09-14", "gold": [73], "gold_cat": "production", "pred": [73], "cat": "production", "conf": 0.88, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 148, "line": "정산 서류 정리", "date": "2026-12-02", "gold": [75], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.58, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 149, "line": "결과 공유", "date": "2026-06-05", "gold": [63], "gold_cat": "report", "pred": [63], "cat": "report", "conf": 0.6, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 150, "line": "촬영", "date": "2025-03-14", "gold": [32], "gold_cat": "production", "pred": [32], "cat": "production", "conf": 0.84, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 151, "line": "촬영", "date": "2024-07-18", "gold": [14], "gold_cat": "production", "pred": [14], "cat": "production", "conf": 0.88, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 152, "line": "2025 공연 정기 2월·[다큐 시리즈 13화] 공통 기획 회의", "date": "2025-01-03", "gold": [26, 27], "gold_cat": "meeting", "pred": [26, 27], "cat": "meeting", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 153, "line": "작품 촬영", "date": "2025-04-16", "gold": [31], "gold_cat": "production", "pred": [31], "cat": "production", "conf": 0.96, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 154, "line": "작가 섭외", "date": "2024-03-21", "gold": [6], "gold_cat": "admin", "pred": [6], "cat": "planning", "conf": 0.85, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 155, "line": "2024 화보집 기념 제작 인터뷰 진행", "date": "2024-04-16", "gold": [3], "gold_cat": "production", "pred": [3], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "", "kind": "alias"}
+{"i": 156, "line": "본편 업로드", "date": "2026-12-29", "gold": [78], "gold_cat": "promotion", "pred": [78], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 157, "line": "2024 신관 개관 기념 행사 초청장 발송", "date": "2024-03-21", "gold": [8], "gold_cat": "admin", "pred": [8], "cat": "event_ops", "conf": 0.99, "ok": true, "modifiers": "", "kind": "alias"}
+{"i": 158, "line": "2026 다큐 시리즈 29화·국교포럼 공통 본편 업로드", "date": "2026-05-29", "gold": [62, 63], "gold_cat": "promotion", "pred": [62, 63], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "official"}
+{"i": 159, "line": "시리즈 3화·기획 전시 '첫 번째 기록' 공통 결산", "date": "2026-09-01", "gold": [66, 72], "gold_cat": "admin", "pred": [66, 72], "cat": "admin", "conf": 0.77, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "alias"}
+{"i": 160, "line": "[AI 컨퍼런스]·2024 시리즈 다큐 7화 공통 초청장 발송", "date": "2024-08-07", "gold": [14, 15], "gold_cat": "admin", "pred": [14, 15], "cat": "event_ops", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 161, "line": "출연진 섭외", "date": "2025-11-04", "gold": [50], "gold_cat": "admin", "pred": [50], "cat": "planning", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 162, "line": "기획 회의", "date": "2025-08-22", "gold": [45], "gold_cat": "meeting", "pred": [45], "cat": "meeting", "conf": 0.58, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 163, "line": "출연진 섭외", "date": "2025-06-30", "gold": [40], "gold_cat": "admin", "pred": [40], "cat": "planning", "conf": 0.72, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 164, "line": "행사 당일 현장 운영", "date": "2025-09-19", "gold": [42], "gold_cat": "event_ops", "pred": [42], "cat": "event_ops", "conf": 0.97, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 165, "line": "2026 시리즈 다큐 27화·'숲의 소리' 공통 출연진 섭외", "date": "2026-03-03", "gold": [57, 58], "gold_cat": "admin", "pred": [57, 58], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 166, "line": "2024 기념 화보집 제작·2024 시리즈 다큐 7화 공통 원고 교정", "date": "2024-07-10", "gold": [3, 14], "gold_cat": "production", "pred": [3, 14], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "official"}
+{"i": 167, "line": "준비 회의", "date": "2024-11-08", "gold": [22], "gold_cat": "meeting", "pred": [22], "cat": "meeting", "conf": 0.94, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 168, "line": "도록 편집", "date": "2025-10-06", "gold": [46], "gold_cat": "production", "pred": [46], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 169, "line": "2024 화보집 기념 제작 원고 집필", "date": "2024-06-17", "gold": [3], "gold_cat": "production", "pred": [3], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "", "kind": "alias"}
+{"i": 170, "line": "촬영", "date": "2025-06-18", "gold": [39], "gold_cat": "production", "pred": [39], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 171, "line": "'숲의 소리'·2026 국제 교류 forum 공통 개막 행사 운영", "date": "2026-05-15", "gold": [57, 62], "gold_cat": "event_ops", "pred": [57, 62], "cat": "event_ops", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 172, "line": "사람들' 제작·2025 에이아이 컨퍼런스 공통 영상 편집", "date": "2025-08-29", "gold": [38, 42], "gold_cat": "production", "pred": [38, 42], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 173, "line": "아카이브 목록 정리", "date": "2024-04-18", "gold": [3], "gold_cat": "admin", "pred": [7], "cat": "admin", "conf": 0.73, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 174, "line": "기획 회의", "date": "2024-05-07", "gold": [10], "gold_cat": "meeting", "pred": [10], "cat": "meeting", "conf": 0.61, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 175, "line": "2026 시리즈 다큐 33화 출연진 섭외", "date": "2026-09-02", "gold": [73], "gold_cat": "admin", "pred": [73], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "", "kind": "alias"}
+{"i": 176, "line": "명단 정리", "date": "2025-11-03", "gold": [42], "gold_cat": "admin", "pred": [42], "cat": "admin", "conf": 0.84, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 177, "line": "구성안 작성", "date": "2025-02-10", "gold": [28], "gold_cat": "planning", "pred": [28], "cat": "planning", "conf": 0.57, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 178, "line": "원고 교정", "date": "2026-09-24", "gold": [59], "gold_cat": "production", "pred": [73], "cat": "production", "conf": 0.56, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 179, "line": "출연진 섭외", "date": "2025-03-03", "gold": [30], "gold_cat": "admin", "pred": [30], "cat": "planning", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 180, "line": "2024 시리즈 다큐 7화·AI 컨퍼런스 공통 결산", "date": "2024-08-28", "gold": [14, 15], "gold_cat": "admin", "pred": [14, 15], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 181, "line": "2025 정기 음악회 4월 기획 회의", "date": "2025-03-06", "gold": [30], "gold_cat": "meeting", "pred": [30], "cat": "meeting", "conf": 0.99, "ok": true, "modifiers": "", "kind": "alias"}
+{"i": 182, "line": "명단 정리", "date": "2026-03-02", "gold": [54], "gold_cat": "admin", "pred": [54], "cat": "admin", "conf": 0.66, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 183, "line": "본편 업로드", "date": "2024-08-02", "gold": [14], "gold_cat": "promotion", "pred": [14], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 184, "line": "공연 진행", "date": "2024-05-27", "gold": [10], "gold_cat": "event_ops", "pred": [10], "cat": "event_ops", "conf": 0.99, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 185, "line": "리허설 진행", "date": "2026-11-19", "gold": [75], "gold_cat": "event_ops", "pred": [75], "cat": "event_ops", "conf": 0.94, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 186, "line": "다큐 시리즈 29화·2026 시리즈 다큐 30화 공통 본편 업로드", "date": "2026-06-01", "gold": [63, 64], "gold_cat": "promotion", "pred": [63, 64], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 187, "line": "기획 회의", "date": "2026-04-24", "gold": [61], "gold_cat": "meeting", "pred": [61], "cat": "meeting", "conf": 0.6, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 188, "line": "행사 당일 현장 운영", "date": "2025-09-23", "gold": [42], "gold_cat": "event_ops", "pred": [42], "cat": "event_ops", "conf": 0.97, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 189, "line": "인터뷰 진행", "date": "2025-04-07", "gold": [28], "gold_cat": "production", "pred": [32], "cat": "production", "conf": 0.55, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 190, "line": "결산", "date": "2025-05-02", "gold": [30], "gold_cat": "admin", "pred": [30], "cat": "admin", "conf": 0.97, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 191, "line": "2025 시리즈 다큐 15화 본편 업로드", "date": "2025-03-28", "gold": [32], "gold_cat": "promotion", "pred": [32], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "", "kind": "alias"}
+{"i": 192, "line": "개막 행사 운영", "date": "2025-05-14", "gold": [31], "gold_cat": "event_ops", "pred": [31], "cat": "event_ops", "conf": 0.97, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 193, "line": "결과물 발간", "date": "2025-10-24", "gold": [28], "gold_cat": "promotion", "pred": [28], "cat": "production", "conf": 0.74, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 194, "line": "2026다큐 시리즈 2화 본편 업로드", "date": "2026-06-04", "gold": [63], "gold_cat": "promotion", "pred": [], "cat": "production", "conf": 0.98, "ok": false, "modifiers": "typo", "kind": "alias"}
+{"i": 195, "line": "2024 시리즈 다큐 5화 촬영", "date": "2024-05-14", "gold": [11], "gold_cat": "production", "pred": [11], "cat": "production", "conf": 0.999, "ok": true, "modifiers": "", "kind": "alias"}
+{"i": 196, "line": "영상 편집", "date": "2026-06-23", "gold": [59], "gold_cat": "production", "pred": [59], "cat": "production", "conf": 0.58, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 197, "line": "결과보고 작성", "date": "2024-03-18", "gold": [1], "gold_cat": "report", "pred": [1], "cat": "report", "conf": 0.96, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 198, "line": "본편 업로드", "date": "2026-06-01", "gold": [63], "gold_cat": "promotion", "pred": [63], "cat": "production", "conf": 0.96, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 199, "line": "작년도 정기 공연 2월 결과보고 작성", "date": "2024-12-25", "gold": [1], "gold_cat": "report", "pred": [], "cat": "report", "conf": 0.99, "ok": false, "modifiers": "relative", "kind": "alias"}
+{"i": 200, "line": "명단 정리", "date": "2026-12-14", "gold": [75], "gold_cat": "admin", "pred": [75], "cat": "admin", "conf": 0.83, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 201, "line": "2024 화보집 기념 제작·2024 공연 정기 6월 공통 원고 집필", "date": "2024-06-21", "gold": [3, 10], "gold_cat": "production", "pred": [3, 10], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 202, "line": "결과 공유", "date": "2025-02-12", "gold": [26], "gold_cat": "report", "pred": [27], "cat": "report", "conf": 0.55, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 203, "line": "화보집 제작·2024 에이아이 컨퍼런스 공통 시사회 상영", "date": "2024-08-22", "gold": [3, 15], "gold_cat": "event_ops", "pred": [3, 15], "cat": "event_ops", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 204, "line": "연습 진행", "date": "2024-05-24", "gold": [10], "gold_cat": "event_ops", "pred": [10], "cat": "event_ops", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 205, "line": "2025 시리즈 다큐 22화 정산 서류 정리", "date": "2025-11-13", "gold": [48], "gold_cat": "admin", "pred": [48], "cat": "admin", "conf": 1.0, "ok": true, "modifiers": "", "kind": "alias"}
+{"i": 206, "line": "본편 업로드", "date": "2026-10-26", "gold": [74], "gold_cat": "promotion", "pred": [74], "cat": "production", "conf": 0.97, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 207, "line": "정산 서류 정리", "date": "2025-12-08", "gold": [46], "gold_cat": "admin", "pred": [38], "cat": "admin", "conf": 0.76, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 208, "line": "2024 정기 음악회 2월·공연 4월 공통 정산 서류 정리", "date": "2024-02-20", "gold": [1, 5], "gold_cat": "admin", "pred": [1, 5], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 209, "line": "개막 행사 운영", "date": "2025-10-29", "gold": [46], "gold_cat": "event_ops", "pred": [46], "cat": "event_ops", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 210, "line": "2024 기획 전시 '바다의 기억'·2024 공연 정기 4월 공통 작가 섭외", "date": "2024-03-01", "gold": [5, 6], "gold_cat": "admin", "pred": [5, 6], "cat": "planning", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "official"}
+{"i": 211, "line": "원고 교정", "date": "2026-09-04", "gold": [59], "gold_cat": "production", "pred": [59], "cat": "production", "conf": 0.85, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 212, "line": "결과보고 작성", "date": "2026-09-17", "gold": [69], "gold_cat": "report", "pred": [69], "cat": "report", "conf": 0.6, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 213, "line": "리허설 진행", "date": "2024-09-02", "gold": [15], "gold_cat": "event_ops", "pred": [15], "cat": "event_ops", "conf": 0.93, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 214, "line": "다큐 시리즈 7화·2024 AI 콘퍼런스 공통 결과보고 작성", "date": "2024-08-20", "gold": [14, 15], "gold_cat": "report", "pred": [14, 15], "cat": "report", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 215, "line": "작가 섭외", "date": "2026-03-03", "gold": [57], "gold_cat": "admin", "pred": [57], "cat": "planning", "conf": 0.96, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 216, "line": "리허설 진행", "date": "2024-09-02", "gold": [15], "gold_cat": "event_ops", "pred": [15], "cat": "event_ops", "conf": 0.89, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 217, "line": "작년도 AI 퍼런스 명단 정리", "date": "2026-09-04", "gold": [42], "gold_cat": "admin", "pred": [42], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "relative;typo", "kind": "alias"}
+{"i": 218, "line": "구성안 작성", "date": "2025-01-24", "gold": [28], "gold_cat": "planning", "pred": [27], "cat": "planning", "conf": 0.55, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 219, "line": "공연 월 결과보고 작성", "date": "2025-09-04", "gold": [40], "gold_cat": "report", "pred": [40], "cat": "report", "conf": 0.98, "ok": true, "modifiers": "wrapup;typo", "kind": "alias"}
+{"i": 220, "line": "아카이브 목록 정리", "date": "2025-05-06", "gold": [28], "gold_cat": "admin", "pred": [28], "cat": "admin", "conf": 0.9, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 221, "line": "결산", "date": "2024-07-11", "gold": [10], "gold_cat": "admin", "pred": [10], "cat": "admin", "conf": 0.95, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 222, "line": "[기념 화보집 제작]·2024 시리즈 다큐 2화 공통 구성안 작성", "date": "2024-02-23", "gold": [3, 4], "gold_cat": "planning", "pred": [3, 4], "cat": "planning", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 223, "line": "영상 편집", "date": "2025-08-05", "gold": [38], "gold_cat": "production", "pred": [41], "cat": "production", "conf": 0.5, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 224, "line": "2026 기획 전시 '숲의 소리'·2026 공연 정기 6월 공통 개막 행사 운영", "date": "2026-05-04", "gold": [57, 61], "gold_cat": "event_ops", "pred": [57, 61], "cat": "event_ops", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "official"}
+{"i": 225, "line": "작가 섭외", "date": "2025-09-26", "gold": [46], "gold_cat": "admin", "pred": [46], "cat": "planning", "conf": 0.59, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 226, "line": "결과보고 작성", "date": "2026-06-15", "gold": [57], "gold_cat": "report", "pred": [57], "cat": "report", "conf": 0.9, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 227, "line": "출연진 섭외", "date": "2025-06-10", "gold": [39], "gold_cat": "admin", "pred": [39], "cat": "production", "conf": 0.53, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 228, "line": "최종본 검수", "date": "2025-09-22", "gold": [38], "gold_cat": "production", "pred": [38], "cat": "production", "conf": 0.72, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 229, "line": "2025 시리즈 다큐 15화 결산", "date": "2025-05-05", "gold": [32], "gold_cat": "admin", "pred": [32], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "wrapup", "kind": "alias"}
+{"i": 230, "line": "2026다큐 시리즈 33화·2026 AI 콘퍼런스 공통 대본 작성", "date": "2026-09-04", "gold": [67, 73], "gold_cat": "planning", "pred": [67, 73], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 231, "line": "출연진 섭외", "date": "2025-02-26", "gold": [30], "gold_cat": "admin", "pred": [30], "cat": "planning", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 232, "line": "출연진 섭외", "date": "2026-05-06", "gold": [61], "gold_cat": "admin", "pred": [61], "cat": "planning", "conf": 0.78, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 233, "line": "2025 AI 콘퍼런스 제작물 시안 수정", "date": "2025-08-05", "gold": [42], "gold_cat": "production", "pred": [42], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "", "kind": "alias"}
+{"i": 234, "line": "연습 진행", "date": "2025-07-23", "gold": [40], "gold_cat": "event_ops", "pred": [40], "cat": "event_ops", "conf": 0.94, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 235, "line": "다큐 시리즈 7화·2024 에이아이 컨퍼런스 공통 결산", "date": "2024-08-20", "gold": [14, 15], "gold_cat": "admin", "pred": [14, 15], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 236, "line": "최종본 검수", "date": "2026-08-20", "gold": [59], "gold_cat": "production", "pred": [59], "cat": "production", "conf": 0.56, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 237, "line": "구성안 작성", "date": "2025-06-02", "gold": [38], "gold_cat": "planning", "pred": [38], "cat": "planning", "conf": 0.78, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 238, "line": "2026 국제 교교류 forum·2026 AI 콘퍼런스 공통 결산", "date": "2026-07-20", "gold": [62, 67], "gold_cat": "admin", "pred": [62, 67], "cat": "admin", "conf": 0.97, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "alias"}
+{"i": 239, "line": "2024 정기 공연 2ㅇ 결산", "date": "2024-03-11", "gold": [1], "gold_cat": "admin", "pred": [1], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "wrapup;typo", "kind": "official"}
+{"i": 240, "line": "2025 다큐 시리즈 18화·2025 AI 콘퍼런스 공통 결산", "date": "2025-07-28", "gold": [39, 42], "gold_cat": "admin", "pred": [39, 42], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup;multi", "kind": "official"}
+{"i": 241, "line": "본편 업로드", "date": "2024-04-04", "gold": [7], "gold_cat": "promotion", "pred": [7], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 242, "line": "종료 보고 작성", "date": "2026-09-15", "gold": [71], "gold_cat": "report", "pred": [69], "cat": "report", "conf": 0.92, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 243, "line": "촬영", "date": "2025-04-14", "gold": [35], "gold_cat": "production", "pred": [35], "cat": "production", "conf": 0.58, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 244, "line": "명단 정리", "date": "2026-10-23", "gold": [73], "gold_cat": "admin", "pred": [73], "cat": "admin", "conf": 0.78, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 245, "line": "최종본 검수", "date": "2025-10-03", "gold": [38], "gold_cat": "production", "pred": [38], "cat": "production", "conf": 0.72, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 246, "line": "연사 섭외", "date": "2025-07-18", "gold": [42], "gold_cat": "admin", "pred": [42], "cat": "event_ops", "conf": 0.99, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 247, "line": "국교포럼·다큐 시즈 28화 공통 연사 섭외", "date": "2026-05-08", "gold": [60, 62], "gold_cat": "admin", "pred": [60, 62], "cat": "planning", "conf": 0.99, "ok": true, "modifiers": "multi;typo", "kind": "alias"}
+{"i": 248, "line": "결과보고 작성", "date": "2025-12-12", "gold": [38], "gold_cat": "report", "pred": [46], "cat": "report", "conf": 0.7, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 249, "line": "작품 촬영", "date": "2026-10-21", "gold": [72], "gold_cat": "production", "pred": [72], "cat": "production", "conf": 0.97, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 250, "line": "자료 수집", "date": "2025-07-24", "gold": [38], "gold_cat": "study", "pred": [38], "cat": "production", "conf": 0.57, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 251, "line": "정산 서류 정리", "date": "2026-12-08", "gold": [75], "gold_cat": "admin", "pred": [75], "cat": "admin", "conf": 0.61, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 252, "line": "2025 정기 음악회 8월·시리즈 19화 공통 공연 진행", "date": "2025-07-30", "gold": [40, 41], "gold_cat": "event_ops", "pred": [40, 41], "cat": "event_ops", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 253, "line": "정산 서류 정리", "date": "2026-05-21", "gold": [57], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.72, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 254, "line": "결과 공유", "date": "2025-06-19", "gold": [36], "gold_cat": "report", "pred": [31], "cat": "report", "conf": 0.76, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 255, "line": "2025 시리즈 다큐 23화 본편 업로드", "date": "2025-12-03", "gold": [51], "gold_cat": "promotion", "pred": [51], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "", "kind": "alias"}
+{"i": 256, "line": "2025다큐 시즈 24화 정산 서류 정리", "date": "2026-01-06", "gold": [52], "gold_cat": "admin", "pred": [52], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "typo", "kind": "alias"}
+{"i": 257, "line": "편집본 검토", "date": "2026-11-19", "gold": [77], "gold_cat": "production", "pred": [77], "cat": "production", "conf": 0.96, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 258, "line": "개막 행사 운영", "date": "2025-10-27", "gold": [46], "gold_cat": "event_ops", "pred": [46], "cat": "event_ops", "conf": 0.94, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 259, "line": "정산 서류 정리", "date": "2025-12-19", "gold": [50], "gold_cat": "admin", "pred": [49], "cat": "admin", "conf": 0.84, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 260, "line": "원고 집필", "date": "2025-08-04", "gold": [38], "gold_cat": "production", "pred": [38], "cat": "production", "conf": 0.97, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 261, "line": "수료식·2026 공연 정기 12월 공통 명단 정리", "date": "2026-12-23", "gold": [75, 76], "gold_cat": "admin", "pred": [75, 76], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 262, "line": "시리즈 20화·2025기획 전시 '사라진진 시장' 공통 본편 업로드", "date": "2025-09-03", "gold": [43, 46], "gold_cat": "promotion", "pred": [43, 46], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi;typo", "kind": "alias"}
+{"i": 263, "line": "2026 아카이브 기관 구축·2026정기 공연 8월 공통 원고 집필", "date": "2026-07-15", "gold": [59, 65], "gold_cat": "production", "pred": [59, 65], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 264, "line": "아카이이브 구축 영상 편집", "date": "2026-07-15", "gold": [59], "gold_cat": "production", "pred": [59], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "typo", "kind": "alias"}
+{"i": 265, "line": "2025 시리즈 다큐 15화·[다큐 시리즈 14화] 공통 촬영", "date": "2025-03-17", "gold": [29, 32], "gold_cat": "production", "pred": [29, 32], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 266, "line": "행사 당일 현장 운영", "date": "2025-09-23", "gold": [42], "gold_cat": "event_ops", "pred": [42], "cat": "event_ops", "conf": 0.75, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 267, "line": "결산", "date": "2024-10-15", "gold": [3], "gold_cat": "admin", "pred": [15], "cat": "admin", "conf": 0.65, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 268, "line": "2026정기 공연 6월·2026 국제 교류 포롬 공통 공연 진행", "date": "2026-06-02", "gold": [61, 62], "gold_cat": "event_ops", "pred": [61, 62], "cat": "event_ops", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 269, "line": "명단 정리", "date": "2025-06-13", "gold": [31], "gold_cat": "admin", "pred": [31], "cat": "admin", "conf": 0.76, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 270, "line": "본편 업로드", "date": "2024-07-25", "gold": [14], "gold_cat": "promotion", "pred": [14], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 271, "line": "명단 정리", "date": "2026-07-07", "gold": [62], "gold_cat": "admin", "pred": [62], "cat": "admin", "conf": 0.78, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 272, "line": "본편 업로드", "date": "2026-04-24", "gold": [60], "gold_cat": "promotion", "pred": [60], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 273, "line": "기념 화보집 제작·2024 에이아이 컨퍼런스 공통 원고 교정", "date": "2024-08-08", "gold": [3, 15], "gold_cat": "production", "pred": [3, 15], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 274, "line": "2024 공연 정기 10월·[기념 화보집 제작] 공통 연습 진행", "date": "2024-09-11", "gold": [3, 18], "gold_cat": "event_ops", "pred": [3, 18], "cat": "event_ops", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 275, "line": "편집본 검토", "date": "2025-04-16", "gold": [35], "gold_cat": "production", "pred": [35], "cat": "production", "conf": 0.93, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 276, "line": "결과보고 작성", "date": "2025-04-23", "gold": [32], "gold_cat": "report", "pred": [32], "cat": "report", "conf": 0.92, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 277, "line": "결과 공유", "date": "2025-09-09", "gold": [43], "gold_cat": "report", "pred": [43], "cat": "report", "conf": 0.62, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 278, "line": "AI컨 결과 보고서 작성", "date": "2024-10-07", "gold": [15], "gold_cat": "report", "pred": [15], "cat": "report", "conf": 0.99, "ok": true, "modifiers": "", "kind": "alias"}
+{"i": 279, "line": "2024다큐 시리즈 7화·2024 AI 콘퍼런스 공통 결산", "date": "2024-08-16", "gold": [14, 15], "gold_cat": "admin", "pred": [14, 15], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 280, "line": "40주년 기념식·202540주년 역사기록 작ㅇ 공통 행사 당일 현장 운영", "date": "2025-05-27", "gold": [28, 34], "gold_cat": "event_ops", "pred": [28, 34], "cat": "event_ops", "conf": 0.99, "ok": true, "modifiers": "multi;typo", "kind": "alias"}
+{"i": 281, "line": "결과 보고서 작성", "date": "2026-10-08", "gold": [67], "gold_cat": "report", "pred": [67], "cat": "report", "conf": 0.66, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 282, "line": "출연진 섭외", "date": "2025-07-01", "gold": [40], "gold_cat": "admin", "pred": [40], "cat": "planning", "conf": 0.72, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 283, "line": "연사 섭외", "date": "2024-07-23", "gold": [15], "gold_cat": "admin", "pred": [15], "cat": "event_ops", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 284, "line": "리허설 진행", "date": "2026-11-16", "gold": [75], "gold_cat": "event_ops", "pred": [75], "cat": "event_ops", "conf": 0.93, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 285, "line": "2025 시리즈 다큐 20화·2025기획 전시 '사라진 시장' 공통 명단 정리", "date": "2025-10-06", "gold": [43, 46], "gold_cat": "admin", "pred": [43, 46], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 286, "line": "공연 진행", "date": "2025-02-04", "gold": [26], "gold_cat": "event_ops", "pred": [26], "cat": "event_ops", "conf": 0.99, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 287, "line": "리허설 진행", "date": "2025-09-01", "gold": [42], "gold_cat": "event_ops", "pred": [42], "cat": "event_ops", "conf": 0.72, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 288, "line": "리허설 진행", "date": "2025-09-03", "gold": [42], "gold_cat": "event_ops", "pred": [42], "cat": "event_ops", "conf": 0.77, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 289, "line": "개막 행사 운영", "date": "2025-05-08", "gold": [31], "gold_cat": "event_ops", "pred": [31], "cat": "event_ops", "conf": 0.99, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 290, "line": "아카이브 목록 정리", "date": "2024-03-26", "gold": [3], "gold_cat": "admin", "pred": [4], "cat": "admin", "conf": 0.63, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 291, "line": "AI컨·2025 다큐멘터리 특별 '무대 뒤의 사람들' 제작 공통 리허설 진행", "date": "2025-08-29", "gold": [38, 42], "gold_cat": "event_ops", "pred": [38, 42], "cat": "event_ops", "conf": 0.97, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 292, "line": "구성안 작성", "date": "2025-01-13", "gold": [28], "gold_cat": "planning", "pred": [27], "cat": "planning", "conf": 0.58, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 293, "line": "구성안 작성", "date": "2025-05-09", "gold": [38], "gold_cat": "planning", "pred": [38], "cat": "planning", "conf": 0.96, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 294, "line": "원고 집필", "date": "2025-08-06", "gold": [38], "gold_cat": "production", "pred": [43], "cat": "production", "conf": 0.5, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 295, "line": "AI컨·4기 수료식 공통 결과보고 작성", "date": "2025-10-28", "gold": [42, 49], "gold_cat": "report", "pred": [42, 49], "cat": "report", "conf": 0.98, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 296, "line": "AI컨·2025특별 다큐멘터리 '무대 뒤의 사람들' 제작 공통 명단 정리", "date": "2025-10-21", "gold": [38, 42], "gold_cat": "admin", "pred": [38, 42], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 297, "line": "대본 작성", "date": "2024-11-12", "gold": [24], "gold_cat": "planning", "pred": [24], "cat": "production", "conf": 0.68, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 298, "line": "2024다큐 시리즈 1화·2024 공연 정기 2월 공통 편집본 검토", "date": "2024-01-15", "gold": [1, 2], "gold_cat": "production", "pred": [1, 2], "cat": "production", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 299, "line": "온라인 공개", "date": "2025-11-18", "gold": [38], "gold_cat": "promotion", "pred": [38], "cat": "promotion", "conf": 0.64, "ok": true, "modifiers": "", "kind": "noname"}

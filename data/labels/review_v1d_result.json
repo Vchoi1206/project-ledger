@@ -1,0 +1,206 @@
+[
+ {
+  "label_id": "5",
+  "verdict": "correct",
+  "final_project_ids": [
+   19,
+   20
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "12",
+  "verdict": "correct",
+  "final_project_ids": [
+   45,
+   47
+  ],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "14",
+  "verdict": "correct",
+  "final_project_ids": [
+   14
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "15",
+  "verdict": "correct",
+  "final_project_ids": [
+   46
+  ],
+  "final_category": "event_ops"
+ },
+ {
+  "label_id": "24",
+  "verdict": "correct",
+  "final_project_ids": [],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "31",
+  "verdict": "correct",
+  "final_project_ids": [
+   39
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "32",
+  "verdict": "correct",
+  "final_project_ids": [
+   65,
+   69
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "33",
+  "verdict": "correct",
+  "final_project_ids": [
+   28
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "39",
+  "verdict": "correct",
+  "final_project_ids": [
+   21
+  ],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "40",
+  "verdict": "correct",
+  "final_project_ids": [
+   18
+  ],
+  "final_category": "event_ops"
+ },
+ {
+  "label_id": "55",
+  "verdict": "correct",
+  "final_project_ids": [
+   11
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "61",
+  "verdict": "correct",
+  "final_project_ids": [
+   3
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "62",
+  "verdict": "correct",
+  "final_project_ids": [
+   28
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "66",
+  "verdict": "correct",
+  "final_project_ids": [
+   35
+  ],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "67",
+  "verdict": "correct",
+  "final_project_ids": [
+   70
+  ],
+  "final_category": "report"
+ },
+ {
+  "label_id": "75",
+  "verdict": "correct",
+  "final_project_ids": [
+   59
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "76",
+  "verdict": "correct",
+  "final_project_ids": [
+   22,
+   24
+  ],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "78",
+  "verdict": "correct",
+  "final_project_ids": [
+   37
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "82",
+  "verdict": "correct",
+  "final_project_ids": [
+   9
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "85",
+  "verdict": "correct",
+  "final_project_ids": [
+   59,
+   65
+  ],
+  "final_category": "event_ops"
+ },
+ {
+  "label_id": "89",
+  "verdict": "correct",
+  "final_project_ids": [
+   3
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "93",
+  "verdict": "correct",
+  "final_project_ids": [
+   70
+  ],
+  "final_category": "event_ops"
+ },
+ {
+  "label_id": "94",
+  "verdict": "correct",
+  "final_project_ids": [
+   9,
+   10
+  ],
+  "final_category": "meeting"
+ },
+ {
+  "label_id": "97",
+  "verdict": "correct",
+  "final_project_ids": [
+   31
+  ],
+  "final_category": "meeting"
+ },
+ {
+  "label_id": "100",
+  "verdict": "correct",
+  "final_project_ids": [
+   47
+  ],
+  "final_category": "production"
+ }
+]
