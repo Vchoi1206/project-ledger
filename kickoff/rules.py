@@ -3,7 +3,7 @@
 import math
 from collections import Counter
 
-# 유형별 필수 역할과 최소 인원. [최다정 결정 필요] 초안 값이다 (DB 역할은 pm/member 두 개뿐, ADR 010)
+# 유형별 필수 역할과 최소 인원. 최다정 확정 (2026-11-27) (DB 역할은 pm/member 두 개뿐, ADR 010)
 REQUIRED_ROLES = {
     "event":   {"pm": 1, "member": 2},
     "special": {"pm": 1, "member": 2},

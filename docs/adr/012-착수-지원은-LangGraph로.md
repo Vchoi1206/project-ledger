@@ -35,4 +35,4 @@
 - 의존성 2개 추가(langgraph, langgraph-checkpoint-sqlite).
 - checkpoint 파일에 상태 전체(부하 숫자 포함)가 남는다. 가상 데이터라 괜찮지만 실데이터면 보관 기간을 정해야 한다.
 - `workload`는 기간 중 기록이 있는 사람만 돌려준다 → 기록 없는 사람은 요청의 `candidates`로 넣는다.
-- **최다정 결정 필요**: `kickoff/rules.py`의 `REQUIRED_ROLES`(유형별 필수 역할·인원)와 상위 10% 경계(올림, 최소 1명, 0시간 제외)는 초안 값이다.
+- `kickoff/rules.py`의 `REQUIRED_ROLES`(유형별 필수 역할·인원)와 상위 10% 경계(올림, 최소 1명, 0시간 제외)는 최다정이 확정했다 (2026-11-27).
