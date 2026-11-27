@@ -20,6 +20,9 @@ LABELS = Path(__file__).resolve().parents[1] / "data/labels"
 def write_html(review, out=LABELS / "review_v1.html", key="review_v1"):
     html = (Path(__file__).parent / "review_template.html").read_text(encoding="utf-8")
     html = html.replace('const KEY = "review_v1"', f'const KEY = "{key}"')
+    from data.generator.world import build_projects
+    projects = [{"id": p["id"], "name": p["name"]} for p in build_projects()]
+    html = html.replace("/*PROJECTS*/[]", json.dumps(projects, ensure_ascii=False))
     out.write_text(html.replace("/*DATA*/[]", json.dumps(review, ensure_ascii=False)), encoding="utf-8")
 
 

@@ -10,6 +10,7 @@ from pathlib import Path
 from core.category import classify
 from core.rules import STAGES, Matcher
 from data.generator.generate import generate
+from eval.metrics import summary
 
 OUT = Path(__file__).parent / "results"
 SAMPLE = 20000   # 60만 줄 중 무작위 표본 (시드 고정)
@@ -55,7 +56,8 @@ def score(rows, results):
     decided = [(r, x) for r, x in zip(rows, results) if x.project_ids is not None]
     right = sum(x.project_ids == r["gold"] for r, x in decided)
     return dict(n=n, coverage=round(len(decided) / n, 4), accuracy=round(right / n, 4),
-                precision_decided=round(right / max(len(decided), 1), 4))
+                precision_decided=round(right / max(len(decided), 1), 4),
+                by_gold_size=summary([(x.project_ids, r["gold"]) for r, x in zip(rows, results)]))
 
 
 def by_bucket(rows, results):
@@ -84,6 +86,9 @@ def main():
         report["stages"].append(s)
         print(f"{s['stage']:<34} 결정 {s['coverage']:.1%}  정답 {s['accuracy']:.1%}  "
               f"결정한 것 중 정답 {s['precision_decided']:.1%}")
+    g = s["by_gold_size"]
+    print(f"  정답 1개 이하 {g['single']['n']}줄: 완전 {g['single']['exact']:.1%} 부분 {g['single']['overlap']:.1%} | "
+          f"정답 2개 이상 {g['multi']['n']}줄: 완전 {g['multi']['exact']:.1%} 부분 {g['multi']['overlap']:.1%}")
     errors = Counter(error_type(r, x) for r, x in zip(rows, res) if x.project_ids != r["gold"])
     report["errors"] = dict(errors.most_common())
     cat = sum(classify(r["line_text"]) == r["category_code"] for r in rows) / len(rows)

@@ -1,0 +1,42 @@
+{
+ "n_reviewed": 19,
+ "ai_label_correct": 0.5263,
+ "generator_matches_gold": 0.7368,
+ "rules_accuracy": 0.7895,
+ "rules_coverage": 0.8947,
+ "category_rules": 0.5789,
+ "rules_by_gold_size": {
+  "all": {
+   "n": 19,
+   "exact": 0.7895,
+   "overlap": 0.8158
+  },
+  "single": {
+   "n": 16,
+   "exact": 0.8125,
+   "overlap": 0.8438
+  },
+  "multi": {
+   "n": 3,
+   "exact": 0.6667,
+   "overlap": 0.6667
+  }
+ },
+ "ai_by_gold_size": {
+  "all": {
+   "n": 19,
+   "exact": 0.8947,
+   "overlap": 0.9474
+  },
+  "single": {
+   "n": 16,
+   "exact": 0.9375,
+   "overlap": 0.9688
+  },
+  "multi": {
+   "n": 3,
+   "exact": 0.6667,
+   "overlap": 0.8333
+  }
+ }
+}

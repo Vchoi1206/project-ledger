@@ -1,0 +1,157 @@
+[
+ {
+  "label_id": "14",
+  "verdict": "edit",
+  "final_project_ids": [
+   14
+  ],
+  "final_category": "event_ops",
+  "note": "리허설 진행은 행사 운영에 해당한다,"
+ },
+ {
+  "label_id": "16",
+  "verdict": "edit",
+  "final_project_ids": [],
+  "final_category": "other",
+  "note": "행정 보다는 운영 지원에 가까움"
+ },
+ {
+  "label_id": "24",
+  "verdict": "correct",
+  "final_project_ids": [
+   22
+  ],
+  "final_category": "event_ops"
+ },
+ {
+  "label_id": "39",
+  "verdict": "edit",
+  "final_project_ids": [
+   21
+  ],
+  "final_category": "event_ops",
+  "note": "현장 세팅은 행사 운영에 가까움"
+ },
+ {
+  "label_id": "40",
+  "verdict": "correct",
+  "final_project_ids": [
+   18
+  ],
+  "final_category": "event_ops"
+ },
+ {
+  "label_id": "46",
+  "verdict": "correct",
+  "final_project_ids": [],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "67",
+  "verdict": "correct",
+  "final_project_ids": [
+   70
+  ],
+  "final_category": "event_ops"
+ },
+ {
+  "label_id": "68",
+  "verdict": "edit",
+  "final_project_ids": [
+   62
+  ],
+  "final_category": "production",
+  "note": "포스터 디자인, 시안 수정 등은 제작 업무"
+ },
+ {
+  "label_id": "69",
+  "verdict": "correct",
+  "final_project_ids": [
+   1
+  ],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "71",
+  "verdict": "edit",
+  "final_project_ids": [],
+  "final_category": "promotion",
+  "note": "보도자료, 홈페이지 공지 등은 홍보 업무에 가까움"
+ },
+ {
+  "label_id": "74",
+  "verdict": "correct",
+  "final_project_ids": [],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "78",
+  "verdict": "edit",
+  "final_project_ids": [
+   37
+  ],
+  "final_category": "event_ops",
+  "note": "리허설, 편집본 검토 등은 행사 운영 업무에 가까움"
+ },
+ {
+  "label_id": "82",
+  "verdict": "edit",
+  "final_project_ids": [
+   9,
+   10
+  ],
+  "final_category": "event_ops",
+  "note": "두 프로젝트의 공통 업무를 진행한 것이므로 프로젝트가 2개읻"
+ },
+ {
+  "label_id": "85",
+  "verdict": "correct",
+  "final_project_ids": [
+   59,
+   65
+  ],
+  "final_category": "event_ops"
+ },
+ {
+  "label_id": "94",
+  "verdict": "edit",
+  "final_project_ids": [
+   10
+  ],
+  "final_category": "planning",
+  "note": "업무 내용은 모두 공연내용에 관한 것으로 보임"
+ },
+ {
+  "label_id": "100",
+  "verdict": "edit",
+  "final_project_ids": [
+   47
+  ],
+  "final_category": "event_ops",
+  "anomaly_reason": "",
+  "note": "촬영, 기획 스터디, 출연진 섭외, 보도자료가 각각 제작, 기획, 행사 운영, 홍보 등 서로 다른 업무여서 분류가 애매한 경우는 그냥 행사 운영으로 통일"
+ },
+ {
+  "label_id": "97",
+  "verdict": "correct",
+  "final_project_ids": [
+   31
+  ],
+  "final_category": "planning"
+ },
+ {
+  "label_id": "17",
+  "verdict": "correct",
+  "final_project_ids": [
+   33,
+   37
+  ],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "4",
+  "verdict": "correct",
+  "final_project_ids": [],
+  "final_category": "report"
+ }
+]
