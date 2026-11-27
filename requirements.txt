@@ -8,3 +8,6 @@ numpy>=1.26
 mcp>=2.3,<3          # MCP 서버 (2.x: MCPServer)
 langgraph>=1.2,<2    # 착수 지원 그래프 (ADR 012)
 langgraph-checkpoint-sqlite>=3.1
+langchain-core>=1.8,<2   # 자유 질문 에이전트 (ADR 013)
+langchain-openai>=1.8,<2
+pyyaml>=6
