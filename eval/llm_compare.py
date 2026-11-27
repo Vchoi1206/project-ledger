@@ -37,7 +37,7 @@ def judge(model, items, w, batch_id=None):
     bodies = {str(i): body(r, str(i)) for i, r in enumerate(items) if cands[str(i)]}
     out = run_batch(bodies, f"compare_{model}", batch_id=batch_id)
     tin = sum(v[1] for v in out.values()); tout = sum(v[2] for v in out.values())
-    krw = log_cost("llm_compare", model, "batch", len(out), tin, tout)
+    krw = log_cost("llm_compare", model, "batch", len(out), tin, tout, reused=bool(batch_id))
     preds, retry = {k: None for k in cands}, {}
     allowed = {k: [c["id"] for c in v] for k, v in cands.items()}
     for k, (text, *_) in out.items():
