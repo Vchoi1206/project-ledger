@@ -9,6 +9,8 @@ from pathlib import Path
 
 from core.rules import STAGES
 from eval.evaluate import load, run
+from data.generator.world import build_projects
+from eval.artifacts import same_series_pair
 from eval.llm_compare import calibration
 
 RES = Path(__file__).parent / "results"
@@ -54,9 +56,12 @@ def curve(points):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="gpt-6.1-terra")
-    ap.add_argument("--max-error", type=float, default=0.01)   # 자동 확정 오답률 기준
+    ap.add_argument("--max-error", type=float, default=0.01)   # 자동 확정 오답률 기준 (전체)
+    ap.add_argument("--llm-max-error", type=float, default=0.03)  # LLM 줄 자동 확정 오답률 기준
     args = ap.parse_args()
     recs = [json.loads(x) for x in (RES / f"llm_{args.model}.jsonl").read_text().splitlines()]
+    projects = {p["id"]: p for p in build_projects()}
+    recs = [r for r in recs if not same_series_pair(r["gold"], projects)]   # 알려진 문제 3 제외
     cal = calibrate(recs)
     _t, ece_raw = calibration([(r["conf"], r["ok"]) for r in recs])
     _t, ece_cal = calibration(list(zip(cal, [r["ok"] for r in recs])))
@@ -65,25 +70,35 @@ def main():
     res = run(rows, data, STAGES)
     pool = sum(x.project_ids is None for x in res)
     w_llm = pool / len(recs)                  # LLM 표본 한 줄이 대표하는 줄 수
-    points = [(x.confidence, x.project_ids == r["gold"], 1.0)
-              for r, x in zip(rows, res) if x.project_ids is not None]
+    points = [(x.confidence, x.project_ids == r["gold"], 1.0) for r, x in zip(rows, res)
+              if x.project_ids is not None and not same_series_pair(r["gold"], projects)]
     points += [(c, r["ok"], w_llm) for c, r in zip(cal, recs)]
     cur = curve(points)
     high = next((t for t, _a, e in cur if e <= args.max_error), 0.99)
     llm_points = sorted(zip(cal, [r["ok"] for r in recs]))
-    # 낮은 경계: 그 아래 LLM 답의 정답률이 50% 미만이 되는 지점 → 묻는 게 낫다
-    low = 0.5
-    for t in [x / 100 for x in range(50, int(high * 100))]:
-        below = [ok for c, ok in llm_points if c < t]
-        if below and sum(below) / len(below) < 0.5:
+    # 낮은 경계: 중간 구간(자동 확정 + 주간 검토)에 남는 LLM 답의 정답률이 90% 이상이 되는 가장 낮은 값.
+    # 그 아래는 작성자에게 묻는다
+    low = high
+    for t in [x / 100 for x in range(int(high * 100) - 1, 29, -1)]:
+        mid = [ok for c, ok in llm_points if t <= c < high]
+        if mid and sum(mid) / len(mid) >= 0.9:
             low = t
+        elif mid:
+            break
+    # LLM 줄만의 곡선: 규칙 줄은 확신도가 몇 단계(0.8~0.99)로 고정이라, 경계값 결정은 사실상 LLM 줄에서 일어난다
+    llm_cur = curve([(c, ok, 1.0) for c, ok in llm_points])
+    llm_high = next((t for t, _a, e in llm_cur if e <= args.llm_max_error), 0.99)
+    llm_auto, llm_err = next((a, e) for t, a, e in llm_cur if t == llm_high)
     auto, err = next((a, e) for t, a, e in cur if t == high)
     ask = sum(w for c, _ok, w in points if c < low) / sum(w for *_, w in points)
     out = dict(model=args.model, ece_raw=ece_raw, ece_calibrated=ece_cal, curve=cur,
-               recommend=dict(high=high, low=low, auto_rate=auto, auto_error=err, ask_rate=round(ask, 4)))
+               recommend=dict(high=high, low=low, auto_rate=auto, auto_error=err, ask_rate=round(ask, 4)),
+               llm_curve=llm_cur, llm_recommend=dict(high=llm_high, auto_rate=llm_auto, auto_error=llm_err,
+                                                      max_error=args.llm_max_error))
     (RES / "bands.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
     print(f"ECE 보정 전 {ece_raw:.3f} → 후 {ece_cal:.3f}")
-    print(f"추천: 높음 ≥ {high}, 낮음 < {low} → 자동 {auto:.1%} (오답 {err:.2%}), 확인 요청 {ask:.1%}")
+    print(f"LLM 줄: 높음 ≥ {llm_high} → LLM 줄 자동 {llm_auto:.1%} (오답 {llm_err:.1%}), 나머지 {1 - llm_auto:.1%}는 확인")
+    print(f"전체 추천: 높음 ≥ {high}, 낮음 < {low} → 자동 {auto:.1%} (오답 {err:.2%}), 확인 요청 {ask:.1%}")
 
 
 if __name__ == "__main__":

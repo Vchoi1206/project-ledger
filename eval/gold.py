@@ -12,6 +12,7 @@ from core.rules import Matcher
 from data.generator.generate import generate
 
 LABELS = Path(__file__).resolve().parents[1] / "data/labels"
+AUTO_ANOMALY = {"34", "36", "43"}
 
 
 def ids(s):
@@ -31,6 +32,8 @@ def load_gold(path=LABELS / "review_v1_result.json"):
     review = {r["label_id"]: r for r in _read(path) if r["label_id"] not in changed}
     review |= {r["label_id"]: r for r in _read(LABELS / "review_v1b_result.json") if r["label_id"] in changed}
     review = {k: r for k, r in review.items() if r.get("verdict") and r["verdict"] != "anomaly"}
+    for k in AUTO_ANOMALY:                      # 알려진 문제 3 (같은 상시 업무 두 해 묶음)
+        review.pop(k, None)
     rows = list(csv.DictReader(open(LABELS / "v1.csv", encoding="utf-8-sig")))
     ai = {r["label_id"]: r for r in json.loads((LABELS / "ai_v1.json").read_text())}
     gold = []
