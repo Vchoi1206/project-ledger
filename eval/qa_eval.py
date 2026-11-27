@@ -134,6 +134,14 @@ def summary(rows, cost_krw=0.0):
             "cost_krw": round(cost_krw, 1)}
 
 
+def load_questions(path=None):
+    """바꿔 말하기(of: 원문 id)는 원문을 복사해 q·id만 바꾼다. 예: X05 → Q05 설정 + 새 문장"""
+    qs = yaml.safe_load((path or QUESTIONS).read_text(encoding="utf-8"))
+    base = {q["id"]: q for q in qs}
+    return [{**base[q["of"]], "id": q["id"], "q": q["q"], "of": q["of"]} if q["kind"] == "paraphrase" else q
+            for q in qs]
+
+
 async def run_all(questions, real, dbs=DBS):
     rows = []
     for q in questions:
@@ -155,7 +163,7 @@ if __name__ == "__main__":
     g.add_argument("--fake", action="store_true")
     g.add_argument("--real", action="store_true")
     a = p.parse_args()
-    qs = yaml.safe_load(QUESTIONS.read_text(encoding="utf-8"))
+    qs = load_questions()
     if a.real:
         from ai import llm
         print(f"예상: 질문 {len(qs)}개 × LLM 호출 최대 {qa.MAX_TOOL_CALLS + 1}번 ({qa.MODEL})")

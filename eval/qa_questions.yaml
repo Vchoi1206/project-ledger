@@ -403,3 +403,17 @@
       SELECT project_id FROM project_members WHERE person_id = 266
       UNION SELECT l.project_id FROM item_links l JOIN worklog_items i USING (item_id) JOIN worklogs w USING (log_id)
             WHERE w.person_id = 266 AND l.project_id IS NOT NULL AND l.status != 'rejected')
+
+# ── 바꿔 말하기 (결정권자 말투, 2026-11-27 확정: 최다정). of = 원문 id. 권한·DB·기대 답은 원문을 그대로 쓴다
+#    (qa_eval/ablation이 of로 원문을 찾아 q만 바꿔 실행). Q09는 a·b 두 권한으로 실행
+- {id: X01, kind: paraphrase, of: Q01, q: "정기공연 최근 3년 PM이 누구누구였는지 정리해서 올려 주세요"}
+- {id: X02, kind: paraphrase, of: Q02, q: "다큐 신규 제작 건, 팀 구성안 초안 잡아 와요"}
+- {id: X03, kind: paraphrase, of: Q03, q: "지금 돌아가고 있는 프로젝트, 단계별로 현황 보고해 주세요"}
+- {id: X04, kind: paraphrase, of: Q04, q: "과마다 지금 업무 부담이 어느 수준인지 파악해서 알려 줘요"}
+- {id: X05, kind: paraphrase, of: Q05, q: "올해 과별로 진행한 프로젝트, 과마다 목록으로 정리해 주세요"}
+- {id: X06, kind: paraphrase, of: Q06, q: "요즘 과 인원 대비 상시 업무 비중이 제일 큰 데가 어디예요?"}
+- {id: X07, kind: paraphrase, of: Q07, q: "과별로 프로젝트 일과 일반 공통 업무 비율이 어떻게 되는지 보고해 주세요"}
+- {id: X08, kind: paraphrase, of: Q08, q: "다큐 최근 3년치, 한 편 하는 데 기간이랑 시간이 평균 얼마 걸렸는지 정리해 줘요"}
+- {id: X09a, kind: paraphrase, of: Q09a, q: "윤정진 씨 요즘 일이 얼마나 몰려 있는지 확인해 줘요"}
+- {id: X09b, kind: paraphrase, of: Q09b, q: "윤정진 씨 요즘 일이 얼마나 몰려 있는지 확인해 줘요"}
+- {id: X10, kind: paraphrase, of: Q10, q: "윤정진 씨가 올해 들어간 프로젝트 목록 뽑아 주세요"}
