@@ -33,3 +33,24 @@ def test_reviewed_values_are_valid():
             assert x["final_category"] in CATEGORIES, x["label_id"]
         if x["final_project_ids"] not in ("", "none"):
             assert all(p.isdigit() for p in x["final_project_ids"].split(";")), x["label_id"]
+
+
+def test_ids_reads_lists_strings_and_names():
+    from eval.gold import ids, multi_from_note
+    names = {"2024 정기 공연 6월": 10, "2024 다큐 시리즈 4화": 9, "2026 국제 교류 포럼": 62}
+    assert ids([9, 10]) == {9, 10}
+    assert ids("9;10") == {9, 10} and ids("none") == frozenset() and ids([]) == frozenset()
+    assert ids("2024 정기 공연 6월 / 2024 다큐 시리즈 4화", names) == {9, 10}
+    assert ids("2024 정기공연 6월", names) == {10}          # 띄어쓰기 차이
+    assert ids("2026 국제 교류 포험", names) == {62}         # 오타
+    assert multi_from_note("다중: 2024 정기 공연 6월 + 2024 다큐 시리즈 4화") == "2024 정기 공연 6월 + 2024 다큐 시리즈 4화"
+    assert multi_from_note("그냥 메모") is None
+
+
+def test_metrics_exact_and_overlap():
+    from eval.metrics import exact, overlap, summary
+    assert exact(frozenset({9, 10}), frozenset({9, 10})) and not exact(frozenset({9}), frozenset({9, 10}))
+    assert overlap(frozenset({9}), frozenset({9, 10})) == 0.5
+    assert overlap(None, frozenset({9})) == 0 and overlap(frozenset(), frozenset()) == 1
+    s = summary([(frozenset({9}), frozenset({9, 10})), (frozenset(), frozenset())])
+    assert s["multi"] == {"n": 1, "exact": 0.0, "overlap": 0.5} and s["single"]["exact"] == 1.0
