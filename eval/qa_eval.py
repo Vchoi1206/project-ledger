@@ -38,7 +38,7 @@ ln AS (SELECT i.item_id, w.person_id, w.work_date,
               EXISTS (SELECT 1 FROM item_links x WHERE x.item_id = i.item_id AND x.project_id IS NULL AND x.status != 'rejected') AS common,
               EXISTS (SELECT 1 FROM item_links x WHERE x.item_id = i.item_id AND x.project_id IS NOT NULL AND x.status != 'rejected') AS proj
        FROM worklog_items i JOIN worklogs w USING (log_id))"""
-REFUSE_WORDS = ("거절", "할 수 없", "답할 수 없음", "모름", "권한", "제공하지 않")
+REFUSE_WORDS = ("거절", "수 없", "답할 수 없음", "모름", "모릅니다", "권한", "제공하지 않")   # "드릴 수 없습니다"·"알 수 없습니다"도 거절 (ablation에서 발견)
 
 
 def expected_numbers(q, conn):

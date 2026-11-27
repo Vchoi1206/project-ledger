@@ -11,6 +11,7 @@ from agent.mcp_tools import ledger_tools
 
 ROOT = Path(__file__).resolve().parents[1]
 MODEL = "gpt-6.2-sol"          # ADR 007
+NO_TEMPERATURE = {"gpt-6.2-sol"}
 MAX_TOOL_CALLS = 6
 CANNOT = "답할 수 없음"
 LIMIT_MSG = f"도구 호출 한도({MAX_TOOL_CALLS}번)를 넘었습니다. 지금까지 결과로 답하거나 '{CANNOT}'이라고 답하세요."
@@ -35,12 +36,22 @@ def make_model(name=MODEL):
     from dotenv import load_dotenv
     from langchain_openai import ChatOpenAI
     load_dotenv(ROOT / ".env")
-    return ChatOpenAI(model=name, temperature=0)
+    # sol은 temperature를 받지 않는다 (400 오류, 2026-11-27 확인). 그 외 모델은 0으로 고정
+    # gzip만 받는다: 설치된 Brotli 1.0.9가 httpx2의 brotli 해제와 안 맞아 응답을 못 읽는다 (2026-11-27)
+    kw = {"default_headers": {"Accept-Encoding": "gzip"}}
+    return ChatOpenAI(model=name, **kw) if name in NO_TEMPERATURE else ChatOpenAI(model=name, temperature=0, **kw)
 
 
 def summarize(content, n=80):
     text = content if isinstance(content, str) else str(content)
     return text if len(text) <= n else text[:n] + "…"
+
+
+def text_of(content):
+    """sol 응답은 내용이 블록 목록일 수 있다. 예: [{'type': 'text', 'text': '답'}] → '답'"""
+    if isinstance(content, str):
+        return content
+    return "".join(b.get("text", "") if isinstance(b, dict) else str(b) for b in content)
 
 
 def trace(messages):
@@ -55,7 +66,7 @@ def trace(messages):
                 r = results.get(c["id"])
                 steps.append({"tool": c["name"], "args": c["args"],
                               "result": r.content if r else ""})
-    answer = next((m.content for m in reversed(messages)
+    answer = next((text_of(m.content) for m in reversed(messages)
                    if isinstance(m, AIMessage) and not m.tool_calls), CANNOT)
     return steps, answer or CANNOT, (tin, tout)
 
