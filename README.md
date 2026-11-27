@@ -149,3 +149,20 @@ tests/     규칙별 테스트
 ## 10. 실행 방법
 
 구현 후 추가합니다.
+
+## MCP 서버 데모 (Claude 앱에서 질문하기)
+
+읽기 전용 조회 도구 4개: `project_status`(프로젝트 현황), `workload`(사람별 부하), `recent_logs`(프로젝트별 최근 기록), `evidence`(근거 줄). 쓰기 도구는 없습니다 (ADR 005).
+
+1. 데모 DB 만들기: `python -m ledger_mcp.make_demo_db`
+2. Claude 데스크톱 앱 설정 → 개발자 → 설정 편집(`claude_desktop_config.json`)에 추가 후 앱 재시작:
+   ```json
+   {"mcpServers": {"project-ledger": {
+     "command": "python", "args": ["-m", "ledger_mcp.server"],
+     "cwd": "/절대경로/project-ledger",
+     "env": {"LEDGER_DB": "data/generated/mcp_demo.db", "LEDGER_PERSON_ID": "3", "LEDGER_ROLE": "manager"}
+   }}}
+   ```
+   Claude Code에서는: `claude mcp add project-ledger -e LEDGER_ROLE=manager -e LEDGER_PERSON_ID=3 -- python -m ledger_mcp.server`
+3. 질문 예: "12월 팀원별 업무 부하 보여줘", "전직원 워크숍 숫자의 근거 기록은?"
+4. `LEDGER_ROLE`을 `member`/`manager`/`all`로 바꿔 같은 질문의 결과가 달라지는지 확인합니다.

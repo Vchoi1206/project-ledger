@@ -5,3 +5,4 @@ openai>=1.50
 python-dotenv>=1.0
 matplotlib>=3.8
 numpy>=1.26
+mcp>=2.3,<3          # MCP 서버 (2.x: MCPServer)
