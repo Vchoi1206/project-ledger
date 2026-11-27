@@ -68,8 +68,10 @@ def test_resume_after_restart_and_register(db, tmp_path):
     assert g2.get_state(CFG).next == ("review",)
     g2.invoke(Command(resume={"decision": "revise", "comment": "pm은 2번으로"}), CFG)
     assert g2.get_state(CFG).next == ("review",)            # 의견 반영 초안 → 다시 검토
-    out = g2.invoke(Command(resume={"decision": "confirm"}), CFG)
+    out = g2.invoke(Command(resume={"decision": "confirm", "reviewer": 1}), CFG)
     with sqlite3.connect(db) as c:
+        by, = c.execute("SELECT created_by FROM projects WHERE project_id = ?", (out["project_id"],)).fetchone()
+        assert by == 1                                       # 3 고정이 아니라 확정한 사람
         name, = c.execute("SELECT official_name FROM projects WHERE project_id = ?",
                           (out["project_id"],)).fetchone()
         n, = c.execute("SELECT COUNT(*) FROM project_members WHERE project_id = ?", (out["project_id"],)).fetchone()
@@ -82,3 +84,11 @@ def test_cannot_confirm_failed_draft(db):
     g.invoke(Command(resume={"decision": "confirm"}), CFG)    # 실패한 초안을 확정하려 해도
     s = g.get_state(CFG)
     assert s.next == ("review",) and "project_id" not in s.values   # 등록 안 되고 다시 검토로
+
+
+def test_confirm_without_reviewer_is_refused(db):
+    g = app(db)
+    g.invoke({"request": REQ}, CFG)
+    with pytest.raises(ValueError):
+        g.invoke(Command(resume={"decision": "confirm"}), CFG)
+    assert g.get_state(CFG).next == ("review",)             # 등록 안 되고 검토에 그대로 남는다

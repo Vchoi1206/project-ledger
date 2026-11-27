@@ -35,7 +35,7 @@ def prompt(state):
                        "고칠 점": state.get("feedback", [])}, ensure_ascii=False)
 
 
-def llm_drafter(model="gpt-4.1-mini"):
+def llm_drafter(model="gpt-6.2-sol"):   # ADR 007
     """실제 LLM 버전. 비용이 들어서 모델 비교가 끝난 뒤, 확인 받고 실행한다"""
     from ai.llm import client, log_cost
 
