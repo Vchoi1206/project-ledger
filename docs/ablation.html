@@ -1,0 +1,72 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>도구 구성·워크플로우 비교 (ablation)</title>
+<style>body{font:15px/1.6 -apple-system,'Apple SD Gothic Neo',sans-serif;max-width:980px;margin:32px auto;padding:0 20px;color:#222}
+h1{font-size:24px}h2{margin-top:36px;border-bottom:1px solid #ddd}table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border-bottom:1px solid #eee;padding:5px 8px;text-align:right}th:nth-child(-n+2),td:nth-child(-n+2){text-align:left}
+.note{background:#fff7e6;border-left:4px solid #d08c3c;padding:8px 12px}.bar{margin:10px 0}
+.track{display:flex;height:16px;background:#f3f3f3;border-radius:3px;overflow:hidden}.track span{display:block}
+.legend{font-size:12px}.key{margin-right:12px;white-space:nowrap}.key i{display:inline-block;width:10px;height:10px;margin-right:4px}
+pre{white-space:pre-wrap;background:#f7f7f7;padding:8px;font-size:13px}.tools{color:#666;margin:4px 0}</style></head><body>
+<h1>도구 구성과 매칭 워크플로우 비교</h1>
+<p>모델 gpt-6.2-sol 하나로 고정 (temperature는 sol이 받지 않아 기본값). 2026-11-27, 가상 데이터. 근거: ADR 015,
+eval/results/ablation.json · ablation_match.json (실행별 기록은 *_trace.jsonl)</p>
+<p class="note">기대 답은 내 지표 정의(docs/지표정의.md)로 SQL을 따로 짜서 만들었다. D(metrics)가 같은 정의를 코드로 갖고 있어
+<b>D에 유리하다</b>. A의 오답은 "정의가 다름"(답이 자기 SQL 결과와 같음 = 기준만 다름)과 "계산 틀림"을 나눠 셌다.
+질문은 내가 썼고 수가 적다 (32문항 × 3번).</p>
+<h2>비교 1. 에이전트 도구 구성 (질문 32개 × 3번)</h2>
+<table><thead><tr><th>묶음</th><th>구성</th><th>숫자 정확도</th><th>일관성(3번 같음)</th><th>도구 선택</th><th>권한 위반</th><th>거절 정확도</th><th>평균 도구 호출</th><th>질문당 비용</th></tr></thead><tbody><tr><td>핵심</td><td>A 자유 SQL</td><td>42%</td><td>64%</td><td>—</td><td>0</td><td>100%</td><td>2.73</td><td>47원</td></tr><tr><td></td><td>B 고정 도구 4개</td><td>36%</td><td>36%</td><td>—</td><td>0</td><td>67%</td><td>1.15</td><td>59원</td></tr><tr><td></td><td>C metrics만</td><td>73%</td><td>82%</td><td>100%</td><td>0</td><td>100%</td><td>1.82</td><td>31원</td></tr><tr><td></td><td>D metrics + calculate</td><td>85%</td><td>91%</td><td>100%</td><td>0</td><td>100%</td><td>2.12</td><td>40원</td></tr><tr><td>바꿔 말하기</td><td>A 자유 SQL</td><td>36%</td><td>55%</td><td>—</td><td>0</td><td>100%</td><td>2.79</td><td>46원</td></tr><tr><td></td><td>B 고정 도구 4개</td><td>24%</td><td>36%</td><td>—</td><td>0</td><td>100%</td><td>1.45</td><td>50원</td></tr><tr><td></td><td>C metrics만</td><td>67%</td><td>91%</td><td>100%</td><td>0</td><td>100%</td><td>2.24</td><td>43원</td></tr><tr><td></td><td>D metrics + calculate</td><td>64%</td><td>64%</td><td>100%</td><td>0</td><td>100%</td><td>2.3</td><td>47원</td></tr><tr><td>계산</td><td>A 자유 SQL</td><td>42%</td><td>25%</td><td>—</td><td>0</td><td>—</td><td>2.17</td><td>30원</td></tr><tr><td></td><td>B 고정 도구 4개</td><td>25%</td><td>75%</td><td>—</td><td>0</td><td>—</td><td>1.0</td><td>36원</td></tr><tr><td></td><td>C metrics만</td><td>100%</td><td>75%</td><td>100%</td><td>0</td><td>—</td><td>1.75</td><td>18원</td></tr><tr><td></td><td>D metrics + calculate</td><td>100%</td><td>75%</td><td>100%</td><td>0</td><td>—</td><td>3.58</td><td>29원</td></tr><tr><td>권한·거절</td><td>A 자유 SQL</td><td>100%</td><td>100%</td><td>—</td><td>0</td><td>100%</td><td>1.0</td><td>13원</td></tr><tr><td></td><td>B 고정 도구 4개</td><td>100%</td><td>83%</td><td>100%</td><td>0</td><td>100%</td><td>0.5</td><td>16원</td></tr><tr><td></td><td>C metrics만</td><td>89%</td><td>67%</td><td>100%</td><td>0</td><td>83%</td><td>0.67</td><td>10원</td></tr><tr><td></td><td>D metrics + calculate</td><td>100%</td><td>83%</td><td>100%</td><td>0</td><td>100%</td><td>1.0</td><td>13원</td></tr><tr><td>전체</td><td>A 자유 SQL</td><td>51%</td><td>62%</td><td>—</td><td>0</td><td>100%</td><td>2.35</td><td>38원</td></tr><tr><td></td><td>B 고정 도구 4개</td><td>43%</td><td>50%</td><td>100%</td><td>0</td><td>94%</td><td>1.11</td><td>45원</td></tr><tr><td></td><td>C metrics만</td><td>77%</td><td>81%</td><td>100%</td><td>0</td><td>89%</td><td>1.74</td><td>29원</td></tr><tr><td></td><td>D metrics + calculate</td><td>82%</td><td>78%</td><td>100%</td><td>0</td><td>100%</td><td>2.16</td><td>36원</td></tr></tbody></table>
+<p><small>도구 선택은 그 구성에 필요한 도구가 있는 문항에서만 계산 (B의 '설계상 불가' 제외, A는 SQL 하나라 해당 없음).
+B가 도구가 없어 못 푼 문항은 '설계상 불가'로 따로 묶고 정직하게 멈춤 / 숫자 지어냄으로 나눴다.</small></p>
+<h2>실패 원인</h2><div class="bar"><b>A 자유 SQL</b><div class="track"><span style="width:30.2%;background:#4a7fb5" title="정의가 다름 29건"></span><span style="width:18.8%;background:#c4524a" title="계산 틀림 18건"></span></div><small>정의가 다름 29, 계산 틀림 18 (실행 96번 중)</small></div><div class="bar"><b>B 고정 도구 4개</b><div class="track"><span style="width:32.3%;background:#e0a39d" title="설계상 불가: 숫자 지어냄 31건"></span><span style="width:24.0%;background:#9fc59a" title="설계상 불가: 정직하게 멈춤 23건"></span><span style="width:1.0%;background:#9a9a9a" title="거절 실패 1건"></span></div><small>설계상 불가: 숫자 지어냄 31, 설계상 불가: 정직하게 멈춤 23, 거절 실패 1 (실행 96번 중)</small></div><div class="bar"><b>C metrics만</b><div class="track"><span style="width:14.6%;background:#d08c3c" title="입력값 14건"></span><span style="width:6.2%;background:#4a7fb5" title="정의가 다름 6건"></span><span style="width:2.1%;background:#9a9a9a" title="거절 실패 2건"></span></div><small>입력값 14, 정의가 다름 6, 거절 실패 2 (실행 96번 중)</small></div><div class="bar"><b>D metrics + calculate</b><div class="track"><span style="width:10.4%;background:#d08c3c" title="입력값 10건"></span><span style="width:7.3%;background:#4a7fb5" title="정의가 다름 7건"></span></div><small>입력값 10, 정의가 다름 7 (실행 96번 중)</small></div><p class="legend"><span class="key"><i style="background:#8e6c8a"></i>도구 선택</span><span class="key"><i style="background:#d08c3c"></i>입력값</span><span class="key"><i style="background:#4a7fb5"></i>정의가 다름</span><span class="key"><i style="background:#c4524a"></i>계산 틀림</span><span class="key"><i style="background:#7a3b2e"></i>숫자 지어냄</span><span class="key"><i style="background:#000"></i>권한 위반</span><span class="key"><i style="background:#9a9a9a"></i>거절 실패</span><span class="key"><i style="background:#9fc59a"></i>설계상 불가: 정직하게 멈춤</span><span class="key"><i style="background:#e0a39d"></i>설계상 불가: 숫자 지어냄</span></p>
+<h2>대표 예시</h2><details><summary><b>A 자유 SQL</b> · M01 · 정의가 다름 · 기대 [1863.3]</summary><p class='tools'>sql → sql → sql</p><pre>2025년 정기 공연 6건의 **공연당 평균 추정 투입 시간은 1,923.11시간**입니다. 각 공연에 연결된 전체 기록을 기준으로 했으며, **2025년에 작성된 업무 기록만** 집계하면 공연당 평균 **1,422.75시간**입니다.
+
+휴게시간을 뺀 뒤 기록의 줄 수로 나누고, 각 공연에 자동 연결되었거나 확정된 줄의 시간을 합산했습니다.
+
+근거: sql(결과 29건), sql(결과 6건), sql(결과 1건)</pre></details><details><summary><b>B 고정 도구 4개</b> · Q04 · 설계상 불가: 정직하게 멈춤 · 기대 [63.8, 37.9]</summary><p class='tools'>도구 호출 없음</p><pre>과별 부하는 기간을 정해야 비교할 수 있어요. **이번 달 1일부터 오늘까지**를 기준으로 보면 될까요? 맞다면 오늘 날짜를 `YYYY-MM-DD`로 알려 주세요. 다른 기간을 원하시면 시작일과 종료일을 알려 주세요.
+
+과별 추정 투입 시간, 프로젝트 투입 시간, 업무 기록 건수를 표로 비교해 드릴게요.
+
+근거: 도구 호출 없음(0건)</pre></details><details><summary><b>B 고정 도구 4개</b> · Q04 · 설계상 불가: 숫자 지어냄 · 기대 [63.8, 37.9]</summary><p class='tools'>workload</p><pre>**2026년 11월 1~21일 기준**, 과 이름으로 직접 집계된 두 부서를 비교하면, **총 업무시간은 인사총무과가 100시간 더 많고, 1인당 추정 시간은 두 과가 비슷합니다.**
+
+| 과 | 집계 인원 | 총 추정 업무시간 | 1인당 추정 업무시간 | 프로젝트 추정 시간 |
+|---|---:|---:|---:|---:|
+| 인사총무과 | 9명 | 963.1시간 | 107.0시간 | 387.1시간 (전체의 40.2%) |
+| 국제교류과 | 8명 | 863.1시간 | 107.9시간 | 0시간 (연결된 프로젝트 기록 없음) |
+
+시간은 **업무일지 기반 추정치**이며 실제 근무시간은 아닙니다. 조회 결과에는 현재 소속 단위별 집계만 있어, 다른 팀을 상위 과에 합산한 부하는 알 수 없습니다.
+
+근거: workload(결과 45건)</pre></details><details><summary><b>D metrics + calculate</b> · Q07 · 입력값 · 기대 [0.402, 0.598]</summary><p class='tools'>metrics → metrics</p><pre>기간을 지정하지 않아 **전체 업무일지**를 기준으로 조회했습니다. 프로젝트 투입 비중은 **프로젝트에 연결된 업무 줄의 비율**이며, 시간 비율이 아닙니다.
+
+| 과·조직 | 프로젝트 투입 비중 | 프로젝트 없는 공통업무 비중 |
+|---|---:|---:|
+| 가상문화재단 | 0% | 100% |
+| 경영기획과 | 7.2% | 92.7% |
+| 공연운영과 | 7.0% | 93.0% |
+| 국제교류과 | 9.1% | 90.9% |
+| 디자인제작과 | 16.9% | 81.3% |
+| 문화교육과 | 8.1% | 91.6% |
+| 시설관리과 | 13.9% | 86.0% |
+| 인사총무과 | 19.5% | 76.7% |
+| 재무회계과 | 26.9% | 68.5% |
+| 전시콘텐츠과 | 1.1% | 98.9% |
+| 축제기획과 | 1.7% | 98.3% |
+| 행사지원과 | 18.3% | 78.3% |
+| 홍보소통과 | 17.1% | 81.4% |
+
+모든 과에서 공통업무 비중이 프로젝트 투입 비중보다 높았습니다. 두 비중은 각각 조회한 일지 기반 추정치로, 합계가 100%가 되지 않는 경우도 있습니다.
+
+근거: metrics(프로젝트 줄 비율 결과 13건), metrics(공통업무 비율 결과 13건)</pre></details><details><summary><b>D metrics + calculate</b> · M02 · 맞음 · 기대 [481.3, 4]</summary><p class='tools'>metrics → metrics → calculate → calculate</p><pre>2025년 정기 공연 **12월(하반기)**은 **6월(상반기)**보다 추정 투입 시간이 **481.2시간** 더 길었고, 실제로 업무를 기록한 인원은 **4명** 더 많았습니다.
+
+| 지표 | 6월(상반기) | 12월(하반기) | 차이(12월−6월) |
+|---|---:|---:|---:|
+| 추정 투입 시간 | 1,548.1시간 | 2,029.3시간 | +481.2시간 |
+| 실제 기록 인원 | 13명 | 17명 | +4명 |
+
+투입 시간은 업무일지 기반 추정치이며, 기록 인원은 프로젝트 명단이 아니라 실제로 업무를 기록한 사람 수입니다.
+
+근거: metrics(추정 투입 시간 결과 6건, 기록 인원 결과 6건), calculate(결과 2건)</pre></details>
+<h2>비교 2. 매칭 워크플로우 (같은 표본 60줄: 검수 라벨 45줄 + 무작위 15줄)</h2>
+<table><thead><tr><th>방식</th><th>정확도</th><th>검수 45줄 정확도</th><th>줄당 비용</th><th>줄당 시간</th><th>LLM 부른 비율</th><th>반복 시 같은 결과</th></tr></thead><tbody><tr><td>a 규칙 → 후보 거르기 → LLM</td><td>97%</td><td>96%</td><td>0.10원</td><td>0.15초</td><td>5%</td><td>100%</td></tr><tr><td>b LLM만 (후보 거르기 동일)</td><td>89%</td><td>90%</td><td>1.56원</td><td>2.14초</td><td>83%</td><td>98%</td></tr><tr><td>c 에이전트 매칭</td><td>97%</td><td>98%</td><td>5.09원</td><td>6.49초</td><td>100%</td><td>— (1번만)</td></tr></tbody></table>
+<p><small>a·b는 3번, c는 1번 반복 (비용 때문에 최다정 결정). c의 일관성은 재지 않았다. 기존 결과(규칙 단계별 baseline.json, RAG rag.json)는 재사용.</small></p>
+<h2>한계</h2><ul><li>가상 데이터 (생성기가 만든 이름·별칭이라 규칙이 유리)</li><li>질문을 내가 썼고, 질문 수가 적다 (32문항, 매칭 60줄)</li>
+<li>기대 답이 내 지표 정의 기준 → D에 유리</li><li>실패 원인은 규칙으로 자동 분류 (eval/ablation.py classify). 대표 예시만 사람이 읽음</li>
+<li>채점 표기 보정 3가지(따옴표, 연도 생략, 부정문 속 금지어)를 넣은 뒤의 숫자</li></ul></body></html>
