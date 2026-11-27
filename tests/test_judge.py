@@ -48,3 +48,13 @@ def test_candidates_only_active_and_member():
     assert [c["id"] for c in w.candidates(date(2024, 5, 1), 7)] == [1]      # 2는 명단에 없음, 3은 끝남
     assert [c["id"] for c in w.candidates(date(2024, 6, 5), 7)] == [1]      # 종료 후 3주 안
     assert w.candidates(date(2024, 6, 7), 7) == []                          # 3주 지남
+
+
+def test_reused_batch_not_logged_again(tmp_path, monkeypatch):
+    # 같은 일괄 처리 결과를 다시 받으면 비용을 또 적지 않는다 (11/27 중복 기록 513원)
+    import ai.llm as llm
+    monkeypatch.setattr(llm, "COST_LOG", tmp_path / "cost.csv")
+    model = "gpt-6.2-sol"
+    assert llm.log_cost("x", model, "batch", 300, 1000, 100) > 0
+    assert llm.log_cost("x", model, "batch", 300, 1000, 100, reused=True) == 0.0
+    assert len((tmp_path / "cost.csv").read_text().splitlines()) == 2   # 머리줄 + 첫 실행 1줄
