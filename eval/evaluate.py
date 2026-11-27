@@ -19,7 +19,10 @@ SAMPLE = 20000   # 60만 줄 중 무작위 표본 (시드 고정)
 def load(seed=42, n=SAMPLE):
     data = generate(seed)
     logs = {lid: (person, date.fromisoformat(day)) for lid, person, day, _ in data["logs"]}
-    rows = random.Random(seed).sample(data["answers"], n)
+    # 참여자 기준 (명세 8장, ADR 006): 그날 프로젝트에 참여 중인 사람이 쓴 줄에서 뽑는다.
+    # 전체에서 뽑으면 89%가 공통 업무라 어려운 사례가 거의 안 남는다
+    pool = [a for a in data["answers"] if a["writer_active"]]
+    rows = random.Random(seed).sample(pool, n)
     for r in rows:
         r["person_id"], r["date"] = logs[r["log_id"]]
         r["gold"] = frozenset(int(x) for x in r["project_ids"].split(";") if x)

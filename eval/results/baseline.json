@@ -3,22 +3,22 @@
  "stages": [
   {
    "n": 20000,
-   "coverage": 0.9002,
-   "accuracy": 0.9002,
+   "coverage": 0.3806,
+   "accuracy": 0.3806,
    "precision_decided": 1.0,
    "by_gold_size": {
     "all": {
      "n": 20000,
-     "exact": 0.9002,
-     "overlap": 0.9002
+     "exact": 0.3806,
+     "overlap": 0.3806
     },
     "single": {
-     "n": 19866,
-     "exact": 0.9062,
-     "overlap": 0.9062
+     "n": 19138,
+     "exact": 0.3978,
+     "overlap": 0.3978
     },
     "multi": {
-     "n": 134,
+     "n": 862,
      "exact": 0.0,
      "overlap": 0.0
     }
@@ -30,159 +30,162 @@
     "alias": 0.0,
     "noname": 0.0,
     "multi": 0.0,
-    "wrapup": 0.152,
+    "wrapup": 0.105,
     "relative": 0.0,
-    "typo": 0.013
+    "typo": 0.005
    }
   },
   {
    "n": 20000,
-   "coverage": 0.9086,
-   "accuracy": 0.9086,
+   "coverage": 0.4346,
+   "accuracy": 0.4346,
    "precision_decided": 1.0,
    "by_gold_size": {
     "all": {
      "n": 20000,
-     "exact": 0.9086,
-     "overlap": 0.9086
+     "exact": 0.4346,
+     "overlap": 0.4346
     },
     "single": {
-     "n": 19866,
-     "exact": 0.9142,
-     "overlap": 0.9142
+     "n": 19138,
+     "exact": 0.4513,
+     "overlap": 0.4513
     },
     "multi": {
-     "n": 134,
-     "exact": 0.0821,
-     "overlap": 0.0821
+     "n": 862,
+     "exact": 0.0638,
+     "overlap": 0.0638
     }
    },
    "stage": "exact+normalize",
    "by_bucket": {
     "common": 1.0,
     "official": 1.0,
-    "alias": 0.191,
+    "alias": 0.2,
     "noname": 0.0,
-    "multi": 0.082,
-    "wrapup": 0.199,
+    "multi": 0.064,
+    "wrapup": 0.181,
     "relative": 0.0,
-    "typo": 0.026
+    "typo": 0.007
    }
   },
   {
    "n": 20000,
-   "coverage": 0.9318,
-   "accuracy": 0.9318,
-   "precision_decided": 0.9999,
+   "coverage": 0.5704,
+   "accuracy": 0.57,
+   "precision_decided": 0.9994,
    "by_gold_size": {
     "all": {
      "n": 20000,
-     "exact": 0.9318,
-     "overlap": 0.9318
+     "exact": 0.57,
+     "overlap": 0.5701
     },
     "single": {
-     "n": 19866,
-     "exact": 0.9354,
-     "overlap": 0.9354
+     "n": 19138,
+     "exact": 0.5787,
+     "overlap": 0.5787
     },
     "multi": {
-     "n": 134,
-     "exact": 0.403,
-     "overlap": 0.403
+     "n": 862,
+     "exact": 0.377,
+     "overlap": 0.3778
     }
    },
    "stage": "exact+normalize+alias",
    "by_bucket": {
     "common": 1.0,
     "official": 1.0,
-    "alias": 0.643,
+    "alias": 0.644,
     "noname": 0.0,
-    "multi": 0.403,
-    "wrapup": 0.36,
+    "multi": 0.377,
+    "wrapup": 0.379,
     "relative": 0.0,
-    "typo": 0.288
+    "typo": 0.203
    }
   },
   {
    "n": 20000,
-   "coverage": 0.9448,
-   "accuracy": 0.9447,
-   "precision_decided": 0.9998,
+   "coverage": 0.6472,
+   "accuracy": 0.6462,
+   "precision_decided": 0.9984,
    "by_gold_size": {
     "all": {
      "n": 20000,
-     "exact": 0.9447,
-     "overlap": 0.9447
+     "exact": 0.6462,
+     "overlap": 0.6462
     },
     "single": {
-     "n": 19866,
-     "exact": 0.9473,
-     "overlap": 0.9473
+     "n": 19138,
+     "exact": 0.6493,
+     "overlap": 0.6493
     },
     "multi": {
-     "n": 134,
-     "exact": 0.5522,
-     "overlap": 0.556
+     "n": 862,
+     "exact": 0.5777,
+     "overlap": 0.5783
     }
    },
    "stage": "exact+normalize+alias+date",
    "by_bucket": {
     "common": 1.0,
     "official": 1.0,
-    "alias": 0.789,
+    "alias": 0.779,
     "noname": 0.0,
-    "multi": 0.552,
-    "wrapup": 0.479,
-    "relative": 0.888,
-    "typo": 0.353
+    "multi": 0.578,
+    "wrapup": 0.496,
+    "relative": 0.873,
+    "typo": 0.288
    }
   },
   {
    "n": 20000,
-   "coverage": 0.9896,
-   "accuracy": 0.9889,
-   "precision_decided": 0.9993,
+   "coverage": 0.9371,
+   "accuracy": 0.9333,
+   "precision_decided": 0.996,
    "by_gold_size": {
     "all": {
      "n": 20000,
-     "exact": 0.9889,
-     "overlap": 0.9889
+     "exact": 0.9333,
+     "overlap": 0.9333
     },
     "single": {
-     "n": 19866,
-     "exact": 0.9918,
-     "overlap": 0.9918
+     "n": 19138,
+     "exact": 0.9493,
+     "overlap": 0.9493
     },
     "multi": {
-     "n": 134,
-     "exact": 0.5522,
-     "overlap": 0.556
+     "n": 862,
+     "exact": 0.5777,
+     "overlap": 0.5783
     }
    },
    "stage": "exact+normalize+alias+date+member",
    "by_bucket": {
     "common": 1.0,
     "official": 1.0,
-    "alias": 0.986,
-    "noname": 0.842,
-    "multi": 0.552,
-    "wrapup": 0.839,
-    "relative": 0.888,
-    "typo": 0.821
+    "alias": 0.985,
+    "noname": 0.854,
+    "multi": 0.578,
+    "wrapup": 0.841,
+    "relative": 0.873,
+    "typo": 0.825
    }
   }
  ],
  "errors": {
-  "못 정함: 이름 없음 + 참여 프로젝트 여러 개": 132,
-  "못 정함: 한 줄 두 이름 중 일부만 앎": 59,
-  "오답: 상대 표현 + 오타": 12,
-  "못 정함: 오타": 5,
-  "못 정함: 기타 (이름 없음, 참여 2개)": 5,
-  "못 정함: 사전에 없는 별칭 (동의어)": 3,
-  "못 정함: 사전에 없는 별칭 (영어·한글)": 2,
-  "못 정함: 사전에 없는 별칭 (줄임말)": 2,
-  "오답: 상대 표현": 1,
+  "못 정함: 이름 없음 + 참여 프로젝트 여러 개": 769,
+  "못 정함: 한 줄 두 이름 중 일부만 앎": 363,
+  "오답: 상대 표현 + 오타": 62,
+  "못 정함: 오타": 47,
+  "못 정함: 기타 (이름 없음, 참여 2개)": 39,
+  "못 정함: 사전에 없는 별칭 (줄임말)": 14,
+  "오답: 상대 표현": 12,
+  "못 정함: 사전에 없는 별칭 (동의어)": 9,
+  "못 정함: 사전에 없는 별칭 (영어·한글)": 8,
+  "못 정함: 사전에 없는 별칭 (철자)": 6,
+  "못 정함: 기타 (날짜로 후보 0개)": 3,
+  "못 정함: 기타 (이름 없음, 참여 3개)": 1,
   "오답: 모르는 이름이라 참여 정보로 추정": 1
  },
- "category_accuracy": 0.9979
+ "category_accuracy": 0.9872
 }
