@@ -14,8 +14,8 @@ from .logs import build_logs
 from .world import assign_members, build_org, build_projects
 
 ROOT = Path(__file__).resolve().parents[2]
-TYPES = [("event", "대규모 행사", 1), ("regular", "정기 사업", 1),
-         ("routine", "상시 업무", 0), ("urgent", "긴급 업무", 1)]
+TYPES = [("event", "특별·기념 행사", 1), ("regular", "정기 사업", 1),
+         ("special", "대규모 콘텐츠·기록 사업", 1), ("urgent", "긴급 업무", 1)]   # ADR 006
 CATEGORIES = [("meeting", "회의"), ("report", "보고"), ("study", "학습"), ("admin", "행정"),
               ("planning", "기획"), ("production", "제작"), ("event_ops", "행사 운영"),
               ("promotion", "홍보"), ("other", "기타")]
@@ -27,8 +27,10 @@ def generate(seed=42, start=C.START, end=C.END):
     units, persons, memberships, dept_people = build_org(rng)
     projects = build_projects()
     members = assign_members(projects, dept_people, rng)
+    names = {u[0]: u[3] for u in units}
+    dept_of = {pid: names[dept] for dept, people in dept_people.items() for pid in people}
     logs, answers = build_logs(persons, projects, members,
-                               date.fromisoformat(start), date.fromisoformat(end), rng)
+                               date.fromisoformat(start), date.fromisoformat(end), rng, dept_of)
     return dict(units=units, persons=persons, memberships=memberships, projects=projects,
                 members=members, logs=logs, answers=answers)
 

@@ -47,12 +47,12 @@ def test_same_seed_same_data(small):
 def test_project_counts_by_type():
     types = [p["type"] for p in build_projects()]
     assert {t: types.count(t) for t in set(types)} == \
-        {"event": 8, "regular": 12, "routine": 50, "urgent": 8}
+        {"event": 9, "regular": 60, "special": 4, "urgent": 5}   # ADR 006
 
 
 def test_at_least_three_overlapping_pairs_share_a_word():
     # 명세 1장: 같은 별칭을 쓸 만한 프로젝트 중 3쌍 이상은 기간이 겹친다 (R-02)
-    ps = [p for p in build_projects() if p["type"] != "routine"]
+    ps = build_projects()
     pairs = [(a, b) for a in ps for b in ps if a["id"] < b["id"]
              and a["start"] <= b["end"] and b["start"] <= a["end"]
              and set(a["base"].split()) & set(b["base"].split())]
@@ -73,12 +73,9 @@ def test_project_lines_only_by_members_on_that_day(small):
             assert any(s <= day <= e for s, e in windows[(pid, person)])
 
 
-def test_every_department_member_has_a_routine_each_year(small):
-    # 명세 7장 예외: 과 소속은 해마다 상시 업무 하나 (기관장·직속 3명만 제외)
-    routine_ids = {p["id"]: p["year"] for p in small["projects"] if p["type"] == "routine"}
-    has = {(person, routine_ids[pid]) for pid, person, *_ in small["members"] if pid in routine_ids}
-    for person, *_ in small["persons"][3:]:
-        assert all((person, y) in has for y in (2024, 2025, 2026))
+def test_no_routine_projects():
+    # ADR 006: 상시 업무는 프로젝트가 아니다
+    assert all(p["type"] in {"event", "regular", "special", "urgent"} for p in build_projects())
 
 
 def test_common_lines_have_no_project(small):
@@ -110,20 +107,21 @@ def full():
 
 
 @pytest.mark.parametrize("key, target, tol", [
-    ("kind:official", 0.015, 0.01), ("kind:alias", 0.43, 0.02),   # 상시 업무는 연도 없이 씀 (알려진 문제 1)
-    ("kind:noname", 0.25, 0.02), ("kind:common", 0.30, 0.02),       # 명세 8장
+    ("kind:official", 0.10, 0.02), ("kind:alias", 0.35, 0.02),
+    ("kind:noname", 0.25, 0.02), ("kind:common", 0.30, 0.02),       # 명세 8장 (참여자 기준)
     ("mod:typo", 0.05, 0.015), ("mod:multi", 0.05, 0.015),
     ("mod:wrapup", 0.05, 0.015), ("mod:relative", 0.03, 0.015),     # 명세 4장
 ])
 def test_ratios_close_to_spec(full, key, target, tol):
-    _n, ratios = stats(full["answers"])
+    # 비율은 그날 프로젝트에 참여 중인 사람이 쓴 줄 기준 (ADR 006)
+    _n, ratios = stats([a for a in full["answers"] if a["writer_active"]])
     assert abs(ratios.get(key, 0) - target) <= tol
 
 
-def test_routine_actions_do_not_contain_project_names():
-    # 동작 이름이 다른 프로젝트 이름과 같으면 매칭이 엉뚱한 프로젝트로 간다 ("민원 응대" 사고)
+def test_common_actions_do_not_contain_project_names():
+    # 공통 업무 표현에 프로젝트 이름이 들어가면 매칭이 엉뚱한 프로젝트로 간다 (알려진 문제 2)
     from data.generator import catalog as C
-    bases = set(C.ROUTINES) | {b for b, *_ in C.ANNUAL} | {b for b, *_ in C.ONE_OFF}
-    for tasks in C.ROUTINE_TASKS.values():
-        for task, _cat in tasks:
-            assert not any(b in task for b in bases), task
+    bases = {p["base"] for p in build_projects()}
+    tasks = [t for v in C.DEPT_COMMON.values() for t, _ in v] + [t for t, _ in C.COMMON_TASKS]
+    for task in tasks:
+        assert not any(b in task for b in bases), task

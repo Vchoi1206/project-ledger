@@ -38,13 +38,13 @@ def test_project_status_counts_exclude_rejected(conn):
     assert rows[1]["linked_items"] == 3
     assert rows[1]["unconfirmed_items"] == 3   # needs_check 1, ask 2
     assert rows[1]["state"] == "진행중"
-    assert rows[3]["linked_items"] == 3        # 줄 4, 6, 7
+    assert 3 not in rows                       # ADR 006: 정산(상시 업무)은 프로젝트가 아님 → 줄 4, 6, 7은 no_match
 
 
 def test_member_sees_only_own_items(conn):
     rows = {r["project_id"]: r for r in q.project_status(conn, q.Viewer(B, "member"), today="2026-12-01")}
     assert rows[1]["linked_items"] == 0   # 프로젝트 1의 줄은 모두 A 기록
-    assert rows[3]["linked_items"] == 2   # B의 줄 6, 7
+    assert 3 not in rows                  # B의 줄 6, 7은 공통 업무 (ADR 006)
 
 
 def test_workload_by_person(conn):
