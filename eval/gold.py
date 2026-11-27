@@ -55,6 +55,11 @@ def load_gold(path=LABELS / "review_v1_result.json"):
     """v1 검수 결과(19줄, ID 목록으로 바꾼 것) + v1c 나머지 검수 결과. 데이터 이상은 빼고"""
     review = {r["label_id"]: r for r in _read(path)}
     review |= {r["label_id"]: r for r in _read(LABELS / "review_v1c_result.json") if r.get("verdict")}
+    # 진행 단계 키워드(ADR 008)로 본문이 바뀐 줄은 옛 검수를 버리고 v1d 재검수 결과를 쓴다
+    cf = LABELS / "changed_v1d.json"
+    changed = set(json.loads(cf.read_text())) if cf.exists() else set()
+    review = {k: r for k, r in review.items() if k not in changed}
+    review |= {r["label_id"]: r for r in _read(LABELS / "review_v1d_result.json") if r.get("verdict")}
     review = {k: r for k, r in review.items() if r.get("verdict") and r["verdict"] != "anomaly"}
     rows = list(csv.DictReader(open(LABELS / "v1.csv", encoding="utf-8-sig")))
     ai = {r["label_id"]: r for r in json.loads((LABELS / "ai_v1.json").read_text())}

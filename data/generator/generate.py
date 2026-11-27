@@ -29,10 +29,10 @@ def generate(seed=42, start=C.START, end=C.END):
     members = assign_members(projects, dept_people, rng)
     names = {u[0]: u[3] for u in units}
     dept_of = {pid: names[dept] for dept, people in dept_people.items() for pid in people}
-    logs, answers = build_logs(persons, projects, members,
+    logs, answers, clocks = build_logs(persons, projects, members,
                                date.fromisoformat(start), date.fromisoformat(end), rng, dept_of)
     return dict(units=units, persons=persons, memberships=memberships, projects=projects,
-                members=members, logs=logs, answers=answers)
+                members=members, logs=logs, answers=answers, clocks=clocks)
 
 
 def write_db(data, path):
@@ -40,6 +40,7 @@ def write_db(data, path):
     con = sqlite3.connect(path)
     con.executescript((ROOT / "db/schema.sql").read_text(encoding="utf-8"))
     pm = {pid: person for pid, person, _s, _e, role in data["members"] if role == "PM"}
+    from core.stages import seed
     con.executemany("INSERT INTO units VALUES (?,?,?,?,?,?)", data["units"])
     con.executemany("INSERT INTO persons VALUES (?,?,?)", data["persons"])
     con.executemany("INSERT INTO memberships VALUES (?,?,?,?,?,?)", data["memberships"])
@@ -47,11 +48,15 @@ def write_db(data, path):
     con.executemany("INSERT INTO work_categories VALUES (?,?)", CATEGORIES)
     con.executemany(
         "INSERT INTO projects (project_id, official_name, type_code, start_date, end_date,"
-        " project_pm, created_by) VALUES (?,?,?,?,?,?,?)",
+        " created_by) VALUES (?,?,?,?,?,?)",
         [(p["id"], p["name"], p["type"], p["start"].isoformat(), p["end"].isoformat(),
-          pm[p["id"]], pm[p["id"]]) for p in data["projects"]])
-    con.executemany("INSERT INTO worklogs (log_id, person_id, work_date, raw_text) VALUES (?,?,?,?)",
-                    data["logs"])
+          pm[p["id"]]) for p in data["projects"]])
+    con.executemany("INSERT INTO project_members VALUES (?,?,?,?,?)",          # ADR 010
+                    [(pid, person, "pm" if role == "PM" else "member", s.isoformat(), e.isoformat())
+                     for pid, person, s, e, role in data["members"]])
+    seed(con)                                                                    # ADR 008
+    con.executemany("INSERT INTO worklogs (log_id, person_id, work_date, raw_text, clock_in, clock_out)"
+                    " VALUES (?,?,?,?,?,?)", [(*lg, *data["clocks"][lg[0]]) for lg in data["logs"]])
     con.commit()
     con.close()
 
