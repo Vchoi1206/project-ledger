@@ -58,3 +58,4 @@ time,run,model,mode,calls,input_tokens,output_tokens,cost_usd,cost_krw
 2026-11-27T17:43:50,ablation_match_real_a,gpt-6.2-sol,sync,9,3678,530,0.0127,18
 2026-11-27T17:43:50,ablation_match_real_b,gpt-6.2-sol,sync,148,55263,8842,0.1989,279
 2026-11-27T17:43:50,ablation_match_real_c,gpt-6.2-sol,sync,151,69325,7011,0.2088,292
+2026-11-27T17:47:56,qa_ask_check,gpt-6.2-sol,sync,2,5081,511,0.0153,21
