@@ -56,15 +56,22 @@ def log_cost(run, model, mode, calls, tin, tout):
     return usd * USD_KRW
 
 
-def run_batch(bodies, run, poll=20, timeout=3 * 3600):
-    """bodies: {custom_id: request_body}. → {custom_id: (답 문자열 또는 None, 입력 토큰, 출력 토큰)}"""
+def run_batch(bodies, run, poll=20, timeout=3 * 3600, batch_id=None):
+    """bodies: {custom_id: request_body}. → {custom_id: (답 문자열 또는 None, 입력 토큰, 출력 토큰)}
+    batch_id: 이미 보낸 일괄 처리의 결과만 받아 온다 (다시 보내지 않아 비용이 다시 들지 않음)"""
     c = client()
+    if batch_id:
+        job, start = c.batches.retrieve(batch_id), time.time()
+        return _wait_and_read(c, job, start, poll, timeout)
     lines = "\n".join(json.dumps({"custom_id": k, "method": "POST", "url": "/v1/chat/completions",
                                   "body": b}, ensure_ascii=False) for k, b in bodies.items())
     f = c.files.create(file=("batch.jsonl", io.BytesIO(lines.encode())), purpose="batch")
     job = c.batches.create(input_file_id=f.id, endpoint="/v1/chat/completions",
                            completion_window="24h", metadata={"run": run})
-    start = time.time()
+    return _wait_and_read(c, job, time.time(), poll, timeout)
+
+
+def _wait_and_read(c, job, start, poll, timeout):
     while job.status not in ("completed", "failed", "expired", "cancelled"):
         if time.time() - start > timeout:
             c.batches.cancel(job.id)
