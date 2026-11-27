@@ -1,0 +1,420 @@
+{"way": "a", "key": "76463-5", "rep": 0, "src": "검수", "line": "촬영", "gold": [29], "pred": [29], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "90549-1", "rep": 0, "src": "검수", "line": "주간보고서 작성", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "63243-3", "rep": 0, "src": "무작위", "line": "2024 수료식 정산 서류 정리", "gold": [22], "pred": [22], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "76463-5", "rep": 0, "src": "검수", "line": "촬영", "gold": [29], "pred": null, "ok": false, "calls": 1, "tokens": [0, 0], "seconds": 4.47}
+{"way": "b", "key": "90549-1", "rep": 0, "src": "검수", "line": "주간보고서 작성", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "c", "key": "76463-5", "rep": 0, "src": "검수", "line": "촬영", "gold": [29], "pred": [29], "ok": true, "calls": 2, "tokens": [1012, 86], "seconds": 7.65}
+{"way": "c", "key": "90549-1", "rep": 0, "src": "검수", "line": "주간보고서 작성", "gold": [], "pred": [], "ok": true, "calls": 2, "tokens": [975, 89], "seconds": 5.81}
+{"way": "c", "key": "63243-3", "rep": 0, "src": "무작위", "line": "2024 수료식 정산 서류 정리", "gold": [22], "pred": [22], "ok": true, "calls": 3, "tokens": [1230, 126], "seconds": 6.97}
+{"way": "b", "key": "63243-3", "rep": 0, "src": "무작위", "line": "2024 수료식 정산 서류 정리", "gold": [22], "pred": [22], "ok": true, "calls": 1, "tokens": [401, 52], "seconds": 3.41}
+{"way": "a", "key": "50122-1", "rep": 0, "src": "검수", "line": "2024 시리즈 다큐 9화·2024기획 전시 '오래된 골목' 공통 본편 업로드", "gold": [19, 20], "pred": [19, 20], "ok": true, "calls": 1, "tokens": [423, 55], "seconds": 4.06}
+{"way": "a", "key": "171330-1", "rep": 0, "src": "검수", "line": "작년도 AI 퍼런스 결산", "gold": [42], "pred": [67], "ok": false, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "119179-3", "rep": 0, "src": "검수", "line": "[다큐 시리즈 21화]·정기 공연 10월 공통 정산 서류 정리", "gold": [45, 47], "pred": [45, 47], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "37614-1", "rep": 0, "src": "검수", "line": "2024 시리즈 다큐 7화 촬영", "gold": [14], "pred": [14], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "124569-2", "rep": 0, "src": "검수", "line": "[기획 전시 '사라진 시장'] 개막 행사 운영", "gold": [46], "pred": [46], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "86575-2", "rep": 0, "src": "검수", "line": "PC 점검", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "90299-5", "rep": 0, "src": "검수", "line": "2025 피해 산불 지원 행사·시리즈 17화 공통 명단 정리", "gold": [33, 37], "pred": [33, 37], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "107734-5", "rep": 0, "src": "검수", "line": "기획 스터디", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "9745-1", "rep": 0, "src": "검수", "line": "직원 미팅", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "100670-2", "rep": 0, "src": "검수", "line": "다큐 시리즈 18화 본편 업로드", "gold": [39], "pred": [39], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "176952-3", "rep": 0, "src": "검수", "line": "시리즈 32화·공연 8월 공통 촬영", "gold": [65, 69], "pred": [65, 69], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "112407-3", "rep": 0, "src": "검수", "line": "최종본 검수", "gold": [28], "pred": [28], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "11781-2", "rep": 0, "src": "검수", "line": "보도자료 작성", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "58426-1", "rep": 0, "src": "검수", "line": "2024 다큐 시리즈 10ㅎ 정산 서류 정리", "gold": [21], "pred": [21], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "50911-2", "rep": 0, "src": "검수", "line": "공연 10월월 공연 진행", "gold": [18], "pred": [18], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "85231-2", "rep": 0, "src": "검수", "line": "결과보고 작성", "gold": [29], "pred": [29], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "76929-4", "rep": 0, "src": "검수", "line": "물품 재고 정리", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "10996-2", "rep": 0, "src": "검수", "line": "메일 정리", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "27546-2", "rep": 0, "src": "검수", "line": "시리즈 5화 본편 업로드", "gold": [11], "pred": [11], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "98795-4", "rep": 0, "src": "검수", "line": "2025 40주년 기념식 결산", "gold": [34], "pred": [34], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "42974-1", "rep": 0, "src": "검수", "line": "기획 스터디", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "17212-4", "rep": 0, "src": "검수", "line": "인터뷰 진행", "gold": [3], "pred": [3], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "106207-1", "rep": 0, "src": "검수", "line": "역사기록 작업 원고 교정", "gold": [28], "pred": [28], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "92164-1", "rep": 0, "src": "검수", "line": "정산 서류 정리", "gold": [35], "pred": [35], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "187199-3", "rep": 0, "src": "검수", "line": "결과 공유", "gold": [70], "pred": [70], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "165902-4", "rep": 0, "src": "검수", "line": "출장 서류 정리", "gold": [62], "pred": [], "ok": false, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "132888-3", "rep": 0, "src": "검수", "line": "작년도 정기 공연 2월 명단 정리", "gold": [1], "pred": [1], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "176678-2", "rep": 0, "src": "검수", "line": "홈페이지 공지 게시", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "36080-2", "rep": 0, "src": "검수", "line": "PC 점검", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "179311-3", "rep": 0, "src": "검수", "line": "아카이브 구구축 최종본 검수", "gold": [59], "pred": [59], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "62686-3", "rep": 0, "src": "검수", "line": "2024수료식·[다큐 시리즈 11화] 공통 정산 서류 정리", "gold": [22, 24], "pred": [22, 24], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "95964-3", "rep": 0, "src": "검수", "line": "2025 시리즈 다큐 17화 본편 업로드", "gold": [37], "pred": [37], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "23194-4", "rep": 0, "src": "검수", "line": "본편 업로드", "gold": [9], "pred": [9], "ok": true, "calls": 1, "tokens": [392, 56], "seconds": 2.4}
+{"way": "a", "key": "104080-3", "rep": 0, "src": "검수", "line": "결과보고 작성", "gold": [39], "pred": [39], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "172605-3", "rep": 0, "src": "검수", "line": "2026정기 공연 8월·아카이브 구축 공통 연습 진행", "gold": [59, 65], "pred": [59, 65], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "132295-3", "rep": 0, "src": "검수", "line": "2025 시리즈 다큐 23화 명단 정리", "gold": [51], "pred": [51], "ok": true, "calls": 1, "tokens": [411, 65], "seconds": 2.2}
+{"way": "a", "key": "30295-3", "rep": 0, "src": "검수", "line": "2024기념 화보집 제작 원고 집필", "gold": [3], "pred": [3], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "120019-1", "rep": 0, "src": "검수", "line": "작년도 정기 공연 10월 결산", "gold": [18], "pred": [18], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "184349-4", "rep": 0, "src": "검수", "line": "공연 진행", "gold": [70], "pred": [70], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "22167-4", "rep": 0, "src": "검수", "line": "2024정기 공연 6월·[다큐 시리즈 4화] 공통 기획 회의", "gold": [9, 10], "pred": [9, 10], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "79278-3", "rep": 0, "src": "검수", "line": "기획 전시 '빛의 정원' 기획 회의", "gold": [31], "pred": [31], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "130288-3", "rep": 0, "src": "검수", "line": "결산", "gold": [38], "pred": [38], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "116360-4", "rep": 0, "src": "검수", "line": "시리즈 21화 편집본 검토", "gold": [47], "pred": [47], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "171256-2", "rep": 0, "src": "무작위", "line": "기관 아카이브 구축 영상 편집", "gold": [59], "pred": [59], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "113255-1", "rep": 0, "src": "무작위", "line": "202540주년 역사기록 작업 온라인 공개", "gold": [28], "pred": [28], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "13619-1", "rep": 0, "src": "무작위", "line": "[기념 화보집 제작] 구성안 작성", "gold": [3], "pred": [3], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "31330-1", "rep": 0, "src": "무작위", "line": "2024 기념 화보집 제작 현장 촬영", "gold": [3], "pred": [3], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "156603-1", "rep": 0, "src": "무작위", "line": "개막 행사 운영", "gold": [57], "pred": [57], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "76880-2", "rep": 0, "src": "무작위", "line": "SNS 게시물 업로드", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "197099-3", "rep": 0, "src": "무작위", "line": "출연진 섭외", "gold": [78], "pred": [78], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "139871-4", "rep": 0, "src": "무작위", "line": "정기 공연 2월 공연 진행", "gold": [53], "pred": [53], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "158237-4", "rep": 0, "src": "무작위", "line": "기획안 작성", "gold": [62], "pred": [62], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "96744-1", "rep": 0, "src": "무작위", "line": "보도자료 작성", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "136492-3", "rep": 0, "src": "무작위", "line": "작년도 정기 공연 2월 명단 정리", "gold": [26], "pred": [26], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "122912-1", "rep": 0, "src": "무작위", "line": "2025수료식 연사 섭외", "gold": [49], "pred": [49], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "96247-3", "rep": 0, "src": "무작위", "line": "2025 40주년 기념식 결과 보고서 작성", "gold": [34], "pred": [34], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "60351-2", "rep": 0, "src": "무작위", "line": "연습 진행", "gold": [23], "pred": [23], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "76463-5", "rep": 1, "src": "검수", "line": "촬영", "gold": [29], "pred": [29], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "90549-1", "rep": 1, "src": "검수", "line": "주간보고서 작성", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "50122-1", "rep": 1, "src": "검수", "line": "2024 시리즈 다큐 9화·2024기획 전시 '오래된 골목' 공통 본편 업로드", "gold": [19, 20], "pred": [19, 20], "ok": true, "calls": 1, "tokens": [423, 63], "seconds": 2.87}
+{"way": "a", "key": "171330-1", "rep": 1, "src": "검수", "line": "작년도 AI 퍼런스 결산", "gold": [42], "pred": [67], "ok": false, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "119179-3", "rep": 1, "src": "검수", "line": "[다큐 시리즈 21화]·정기 공연 10월 공통 정산 서류 정리", "gold": [45, 47], "pred": [45, 47], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "37614-1", "rep": 1, "src": "검수", "line": "2024 시리즈 다큐 7화 촬영", "gold": [14], "pred": [14], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "124569-2", "rep": 1, "src": "검수", "line": "[기획 전시 '사라진 시장'] 개막 행사 운영", "gold": [46], "pred": [46], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "86575-2", "rep": 1, "src": "검수", "line": "PC 점검", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "90299-5", "rep": 1, "src": "검수", "line": "2025 피해 산불 지원 행사·시리즈 17화 공통 명단 정리", "gold": [33, 37], "pred": [33, 37], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "107734-5", "rep": 1, "src": "검수", "line": "기획 스터디", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "9745-1", "rep": 1, "src": "검수", "line": "직원 미팅", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "100670-2", "rep": 1, "src": "검수", "line": "다큐 시리즈 18화 본편 업로드", "gold": [39], "pred": [39], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "176952-3", "rep": 1, "src": "검수", "line": "시리즈 32화·공연 8월 공통 촬영", "gold": [65, 69], "pred": [65, 69], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "112407-3", "rep": 1, "src": "검수", "line": "최종본 검수", "gold": [28], "pred": [28], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "11781-2", "rep": 1, "src": "검수", "line": "보도자료 작성", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "58426-1", "rep": 1, "src": "검수", "line": "2024 다큐 시리즈 10ㅎ 정산 서류 정리", "gold": [21], "pred": [21], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "50911-2", "rep": 1, "src": "검수", "line": "공연 10월월 공연 진행", "gold": [18], "pred": [18], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "85231-2", "rep": 1, "src": "검수", "line": "결과보고 작성", "gold": [29], "pred": [29], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "76929-4", "rep": 1, "src": "검수", "line": "물품 재고 정리", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "10996-2", "rep": 1, "src": "검수", "line": "메일 정리", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "27546-2", "rep": 1, "src": "검수", "line": "시리즈 5화 본편 업로드", "gold": [11], "pred": [11], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "98795-4", "rep": 1, "src": "검수", "line": "2025 40주년 기념식 결산", "gold": [34], "pred": [34], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "42974-1", "rep": 1, "src": "검수", "line": "기획 스터디", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "17212-4", "rep": 1, "src": "검수", "line": "인터뷰 진행", "gold": [3], "pred": [3], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "106207-1", "rep": 1, "src": "검수", "line": "역사기록 작업 원고 교정", "gold": [28], "pred": [28], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "92164-1", "rep": 1, "src": "검수", "line": "정산 서류 정리", "gold": [35], "pred": [35], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "187199-3", "rep": 1, "src": "검수", "line": "결과 공유", "gold": [70], "pred": [70], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "165902-4", "rep": 1, "src": "검수", "line": "출장 서류 정리", "gold": [62], "pred": [], "ok": false, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "132888-3", "rep": 1, "src": "검수", "line": "작년도 정기 공연 2월 명단 정리", "gold": [1], "pred": [1], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "176678-2", "rep": 1, "src": "검수", "line": "홈페이지 공지 게시", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "36080-2", "rep": 1, "src": "검수", "line": "PC 점검", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "179311-3", "rep": 1, "src": "검수", "line": "아카이브 구구축 최종본 검수", "gold": [59], "pred": [59], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "62686-3", "rep": 1, "src": "검수", "line": "2024수료식·[다큐 시리즈 11화] 공통 정산 서류 정리", "gold": [22, 24], "pred": [22, 24], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "95964-3", "rep": 1, "src": "검수", "line": "2025 시리즈 다큐 17화 본편 업로드", "gold": [37], "pred": [37], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "23194-4", "rep": 1, "src": "검수", "line": "본편 업로드", "gold": [9], "pred": [9], "ok": true, "calls": 1, "tokens": [392, 55], "seconds": 2.36}
+{"way": "a", "key": "104080-3", "rep": 1, "src": "검수", "line": "결과보고 작성", "gold": [39], "pred": [39], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "172605-3", "rep": 1, "src": "검수", "line": "2026정기 공연 8월·아카이브 구축 공통 연습 진행", "gold": [59, 65], "pred": [59, 65], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "132295-3", "rep": 1, "src": "검수", "line": "2025 시리즈 다큐 23화 명단 정리", "gold": [51], "pred": [51], "ok": true, "calls": 1, "tokens": [411, 61], "seconds": 4.88}
+{"way": "a", "key": "30295-3", "rep": 1, "src": "검수", "line": "2024기념 화보집 제작 원고 집필", "gold": [3], "pred": [3], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "120019-1", "rep": 1, "src": "검수", "line": "작년도 정기 공연 10월 결산", "gold": [18], "pred": [18], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "184349-4", "rep": 1, "src": "검수", "line": "공연 진행", "gold": [70], "pred": [70], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "22167-4", "rep": 1, "src": "검수", "line": "2024정기 공연 6월·[다큐 시리즈 4화] 공통 기획 회의", "gold": [9, 10], "pred": [9, 10], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "79278-3", "rep": 1, "src": "검수", "line": "기획 전시 '빛의 정원' 기획 회의", "gold": [31], "pred": [31], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "130288-3", "rep": 1, "src": "검수", "line": "결산", "gold": [38], "pred": [38], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "116360-4", "rep": 1, "src": "검수", "line": "시리즈 21화 편집본 검토", "gold": [47], "pred": [47], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "171256-2", "rep": 1, "src": "무작위", "line": "기관 아카이브 구축 영상 편집", "gold": [59], "pred": [59], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "113255-1", "rep": 1, "src": "무작위", "line": "202540주년 역사기록 작업 온라인 공개", "gold": [28], "pred": [28], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "13619-1", "rep": 1, "src": "무작위", "line": "[기념 화보집 제작] 구성안 작성", "gold": [3], "pred": [3], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "31330-1", "rep": 1, "src": "무작위", "line": "2024 기념 화보집 제작 현장 촬영", "gold": [3], "pred": [3], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "156603-1", "rep": 1, "src": "무작위", "line": "개막 행사 운영", "gold": [57], "pred": [57], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "76880-2", "rep": 1, "src": "무작위", "line": "SNS 게시물 업로드", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "197099-3", "rep": 1, "src": "무작위", "line": "출연진 섭외", "gold": [78], "pred": [78], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "139871-4", "rep": 1, "src": "무작위", "line": "정기 공연 2월 공연 진행", "gold": [53], "pred": [53], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "158237-4", "rep": 1, "src": "무작위", "line": "기획안 작성", "gold": [62], "pred": [62], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "96744-1", "rep": 1, "src": "무작위", "line": "보도자료 작성", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "136492-3", "rep": 1, "src": "무작위", "line": "작년도 정기 공연 2월 명단 정리", "gold": [26], "pred": [26], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "122912-1", "rep": 1, "src": "무작위", "line": "2025수료식 연사 섭외", "gold": [49], "pred": [49], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "96247-3", "rep": 1, "src": "무작위", "line": "2025 40주년 기념식 결과 보고서 작성", "gold": [34], "pred": [34], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "60351-2", "rep": 1, "src": "무작위", "line": "연습 진행", "gold": [23], "pred": [23], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "63243-3", "rep": 1, "src": "무작위", "line": "2024 수료식 정산 서류 정리", "gold": [22], "pred": [22], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "76463-5", "rep": 2, "src": "검수", "line": "촬영", "gold": [29], "pred": [29], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "90549-1", "rep": 2, "src": "검수", "line": "주간보고서 작성", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "50122-1", "rep": 2, "src": "검수", "line": "2024 시리즈 다큐 9화·2024기획 전시 '오래된 골목' 공통 본편 업로드", "gold": [19, 20], "pred": [19, 20], "ok": true, "calls": 1, "tokens": [423, 49], "seconds": 2.36}
+{"way": "a", "key": "171330-1", "rep": 2, "src": "검수", "line": "작년도 AI 퍼런스 결산", "gold": [42], "pred": [67], "ok": false, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "119179-3", "rep": 2, "src": "검수", "line": "[다큐 시리즈 21화]·정기 공연 10월 공통 정산 서류 정리", "gold": [45, 47], "pred": [45, 47], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "37614-1", "rep": 2, "src": "검수", "line": "2024 시리즈 다큐 7화 촬영", "gold": [14], "pred": [14], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "124569-2", "rep": 2, "src": "검수", "line": "[기획 전시 '사라진 시장'] 개막 행사 운영", "gold": [46], "pred": [46], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "86575-2", "rep": 2, "src": "검수", "line": "PC 점검", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "90299-5", "rep": 2, "src": "검수", "line": "2025 피해 산불 지원 행사·시리즈 17화 공통 명단 정리", "gold": [33, 37], "pred": [33, 37], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "107734-5", "rep": 2, "src": "검수", "line": "기획 스터디", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "9745-1", "rep": 2, "src": "검수", "line": "직원 미팅", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "100670-2", "rep": 2, "src": "검수", "line": "다큐 시리즈 18화 본편 업로드", "gold": [39], "pred": [39], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "176952-3", "rep": 2, "src": "검수", "line": "시리즈 32화·공연 8월 공통 촬영", "gold": [65, 69], "pred": [65, 69], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "112407-3", "rep": 2, "src": "검수", "line": "최종본 검수", "gold": [28], "pred": [28], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "11781-2", "rep": 2, "src": "검수", "line": "보도자료 작성", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "58426-1", "rep": 2, "src": "검수", "line": "2024 다큐 시리즈 10ㅎ 정산 서류 정리", "gold": [21], "pred": [21], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "50911-2", "rep": 2, "src": "검수", "line": "공연 10월월 공연 진행", "gold": [18], "pred": [18], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "85231-2", "rep": 2, "src": "검수", "line": "결과보고 작성", "gold": [29], "pred": [29], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "76929-4", "rep": 2, "src": "검수", "line": "물품 재고 정리", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "10996-2", "rep": 2, "src": "검수", "line": "메일 정리", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "27546-2", "rep": 2, "src": "검수", "line": "시리즈 5화 본편 업로드", "gold": [11], "pred": [11], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "98795-4", "rep": 2, "src": "검수", "line": "2025 40주년 기념식 결산", "gold": [34], "pred": [34], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "42974-1", "rep": 2, "src": "검수", "line": "기획 스터디", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "17212-4", "rep": 2, "src": "검수", "line": "인터뷰 진행", "gold": [3], "pred": [3], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "106207-1", "rep": 2, "src": "검수", "line": "역사기록 작업 원고 교정", "gold": [28], "pred": [28], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "92164-1", "rep": 2, "src": "검수", "line": "정산 서류 정리", "gold": [35], "pred": [35], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "187199-3", "rep": 2, "src": "검수", "line": "결과 공유", "gold": [70], "pred": [70], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "165902-4", "rep": 2, "src": "검수", "line": "출장 서류 정리", "gold": [62], "pred": [], "ok": false, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "132888-3", "rep": 2, "src": "검수", "line": "작년도 정기 공연 2월 명단 정리", "gold": [1], "pred": [1], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "176678-2", "rep": 2, "src": "검수", "line": "홈페이지 공지 게시", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "36080-2", "rep": 2, "src": "검수", "line": "PC 점검", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "179311-3", "rep": 2, "src": "검수", "line": "아카이브 구구축 최종본 검수", "gold": [59], "pred": [59], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "62686-3", "rep": 2, "src": "검수", "line": "2024수료식·[다큐 시리즈 11화] 공통 정산 서류 정리", "gold": [22, 24], "pred": [22, 24], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "95964-3", "rep": 2, "src": "검수", "line": "2025 시리즈 다큐 17화 본편 업로드", "gold": [37], "pred": [37], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "23194-4", "rep": 2, "src": "검수", "line": "본편 업로드", "gold": [9], "pred": [9], "ok": true, "calls": 1, "tokens": [392, 68], "seconds": 2.56}
+{"way": "a", "key": "104080-3", "rep": 2, "src": "검수", "line": "결과보고 작성", "gold": [39], "pred": [39], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "172605-3", "rep": 2, "src": "검수", "line": "2026정기 공연 8월·아카이브 구축 공통 연습 진행", "gold": [59, 65], "pred": [59, 65], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "132295-3", "rep": 2, "src": "검수", "line": "2025 시리즈 다큐 23화 명단 정리", "gold": [51], "pred": [51], "ok": true, "calls": 1, "tokens": [411, 58], "seconds": 3.09}
+{"way": "a", "key": "30295-3", "rep": 2, "src": "검수", "line": "2024기념 화보집 제작 원고 집필", "gold": [3], "pred": [3], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "120019-1", "rep": 2, "src": "검수", "line": "작년도 정기 공연 10월 결산", "gold": [18], "pred": [18], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "184349-4", "rep": 2, "src": "검수", "line": "공연 진행", "gold": [70], "pred": [70], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "22167-4", "rep": 2, "src": "검수", "line": "2024정기 공연 6월·[다큐 시리즈 4화] 공통 기획 회의", "gold": [9, 10], "pred": [9, 10], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "79278-3", "rep": 2, "src": "검수", "line": "기획 전시 '빛의 정원' 기획 회의", "gold": [31], "pred": [31], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "130288-3", "rep": 2, "src": "검수", "line": "결산", "gold": [38], "pred": [38], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "116360-4", "rep": 2, "src": "검수", "line": "시리즈 21화 편집본 검토", "gold": [47], "pred": [47], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "171256-2", "rep": 2, "src": "무작위", "line": "기관 아카이브 구축 영상 편집", "gold": [59], "pred": [59], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "113255-1", "rep": 2, "src": "무작위", "line": "202540주년 역사기록 작업 온라인 공개", "gold": [28], "pred": [28], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "13619-1", "rep": 2, "src": "무작위", "line": "[기념 화보집 제작] 구성안 작성", "gold": [3], "pred": [3], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "31330-1", "rep": 2, "src": "무작위", "line": "2024 기념 화보집 제작 현장 촬영", "gold": [3], "pred": [3], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "156603-1", "rep": 2, "src": "무작위", "line": "개막 행사 운영", "gold": [57], "pred": [57], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "76880-2", "rep": 2, "src": "무작위", "line": "SNS 게시물 업로드", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "197099-3", "rep": 2, "src": "무작위", "line": "출연진 섭외", "gold": [78], "pred": [78], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "139871-4", "rep": 2, "src": "무작위", "line": "정기 공연 2월 공연 진행", "gold": [53], "pred": [53], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "158237-4", "rep": 2, "src": "무작위", "line": "기획안 작성", "gold": [62], "pred": [62], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "96744-1", "rep": 2, "src": "무작위", "line": "보도자료 작성", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "136492-3", "rep": 2, "src": "무작위", "line": "작년도 정기 공연 2월 명단 정리", "gold": [26], "pred": [26], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "122912-1", "rep": 2, "src": "무작위", "line": "2025수료식 연사 섭외", "gold": [49], "pred": [49], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "96247-3", "rep": 2, "src": "무작위", "line": "2025 40주년 기념식 결과 보고서 작성", "gold": [34], "pred": [34], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "60351-2", "rep": 2, "src": "무작위", "line": "연습 진행", "gold": [23], "pred": [23], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "a", "key": "63243-3", "rep": 2, "src": "무작위", "line": "2024 수료식 정산 서류 정리", "gold": [22], "pred": [22], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "50122-1", "rep": 0, "src": "검수", "line": "2024 시리즈 다큐 9화·2024기획 전시 '오래된 골목' 공통 본편 업로드", "gold": [19, 20], "pred": [19, 20], "ok": true, "calls": 1, "tokens": [423, 52], "seconds": 2.7}
+{"way": "b", "key": "171330-1", "rep": 0, "src": "검수", "line": "작년도 AI 퍼런스 결산", "gold": [42], "pred": [], "ok": false, "calls": 1, "tokens": [362, 54], "seconds": 2.83}
+{"way": "b", "key": "119179-3", "rep": 0, "src": "검수", "line": "[다큐 시리즈 21화]·정기 공연 10월 공통 정산 서류 정리", "gold": [45, 47], "pred": [45, 47], "ok": true, "calls": 1, "tokens": [412, 50], "seconds": 2.54}
+{"way": "b", "key": "37614-1", "rep": 0, "src": "검수", "line": "2024 시리즈 다큐 7화 촬영", "gold": [14], "pred": [14], "ok": true, "calls": 1, "tokens": [368, 55], "seconds": 2.39}
+{"way": "b", "key": "124569-2", "rep": 0, "src": "검수", "line": "[기획 전시 '사라진 시장'] 개막 행사 운영", "gold": [46], "pred": [46], "ok": true, "calls": 1, "tokens": [374, 66], "seconds": 2.62}
+{"way": "b", "key": "86575-2", "rep": 0, "src": "검수", "line": "PC 점검", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "90299-5", "rep": 0, "src": "검수", "line": "2025 피해 산불 지원 행사·시리즈 17화 공통 명단 정리", "gold": [33, 37], "pred": [33, 37], "ok": true, "calls": 1, "tokens": [407, 65], "seconds": 2.84}
+{"way": "b", "key": "107734-5", "rep": 0, "src": "검수", "line": "기획 스터디", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "9745-1", "rep": 0, "src": "검수", "line": "직원 미팅", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "100670-2", "rep": 0, "src": "검수", "line": "다큐 시리즈 18화 본편 업로드", "gold": [39], "pred": [39], "ok": true, "calls": 1, "tokens": [394, 59], "seconds": 2.13}
+{"way": "b", "key": "176952-3", "rep": 0, "src": "검수", "line": "시리즈 32화·공연 8월 공통 촬영", "gold": [65, 69], "pred": [65, 69], "ok": true, "calls": 1, "tokens": [403, 77], "seconds": 2.87}
+{"way": "b", "key": "112407-3", "rep": 0, "src": "검수", "line": "최종본 검수", "gold": [28], "pred": [28], "ok": true, "calls": 1, "tokens": [362, 57], "seconds": 2.23}
+{"way": "b", "key": "11781-2", "rep": 0, "src": "검수", "line": "보도자료 작성", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "58426-1", "rep": 0, "src": "검수", "line": "2024 다큐 시리즈 10ㅎ 정산 서류 정리", "gold": [21], "pred": [21], "ok": true, "calls": 1, "tokens": [372, 54], "seconds": 1.9}
+{"way": "b", "key": "50911-2", "rep": 0, "src": "검수", "line": "공연 10월월 공연 진행", "gold": [18], "pred": [18], "ok": true, "calls": 1, "tokens": [362, 69], "seconds": 2.6}
+{"way": "b", "key": "85231-2", "rep": 0, "src": "검수", "line": "결과보고 작성", "gold": [29], "pred": [29], "ok": true, "calls": 1, "tokens": [359, 69], "seconds": 2.85}
+{"way": "b", "key": "76929-4", "rep": 0, "src": "검수", "line": "물품 재고 정리", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "10996-2", "rep": 0, "src": "검수", "line": "메일 정리", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "27546-2", "rep": 0, "src": "검수", "line": "시리즈 5화 본편 업로드", "gold": [11], "pred": [11], "ok": true, "calls": 1, "tokens": [365, 77], "seconds": 2.75}
+{"way": "b", "key": "98795-4", "rep": 0, "src": "검수", "line": "2025 40주년 기념식 결산", "gold": [34], "pred": [34], "ok": true, "calls": 1, "tokens": [368, 69], "seconds": 2.77}
+{"way": "b", "key": "42974-1", "rep": 0, "src": "검수", "line": "기획 스터디", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "17212-4", "rep": 0, "src": "검수", "line": "인터뷰 진행", "gold": [3], "pred": [3], "ok": true, "calls": 1, "tokens": [358, 68], "seconds": 2.88}
+{"way": "b", "key": "106207-1", "rep": 0, "src": "검수", "line": "역사기록 작업 원고 교정", "gold": [28], "pred": [28], "ok": true, "calls": 1, "tokens": [365, 53], "seconds": 2.52}
+{"way": "b", "key": "92164-1", "rep": 0, "src": "검수", "line": "정산 서류 정리", "gold": [35], "pred": [35], "ok": true, "calls": 1, "tokens": [362, 66], "seconds": 2.7}
+{"way": "b", "key": "187199-3", "rep": 0, "src": "검수", "line": "결과 공유", "gold": [70], "pred": [70], "ok": true, "calls": 1, "tokens": [357, 59], "seconds": 2.79}
+{"way": "b", "key": "165902-4", "rep": 0, "src": "검수", "line": "출장 서류 정리", "gold": [62], "pred": [], "ok": false, "calls": 1, "tokens": [359, 49], "seconds": 2.64}
+{"way": "b", "key": "132888-3", "rep": 0, "src": "검수", "line": "작년도 정기 공연 2월 명단 정리", "gold": [1], "pred": [], "ok": false, "calls": 1, "tokens": [367, 51], "seconds": 2.29}
+{"way": "b", "key": "176678-2", "rep": 0, "src": "검수", "line": "홈페이지 공지 게시", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "36080-2", "rep": 0, "src": "검수", "line": "PC 점검", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "179311-3", "rep": 0, "src": "검수", "line": "아카이브 구구축 최종본 검수", "gold": [59], "pred": [59], "ok": true, "calls": 1, "tokens": [367, 71], "seconds": 2.73}
+{"way": "b", "key": "62686-3", "rep": 0, "src": "검수", "line": "2024수료식·[다큐 시리즈 11화] 공통 정산 서류 정리", "gold": [22, 24], "pred": [22, 24], "ok": true, "calls": 1, "tokens": [409, 56], "seconds": 2.06}
+{"way": "b", "key": "95964-3", "rep": 0, "src": "검수", "line": "2025 시리즈 다큐 17화 본편 업로드", "gold": [37], "pred": [37], "ok": true, "calls": 1, "tokens": [370, 59], "seconds": 2.75}
+{"way": "b", "key": "23194-4", "rep": 0, "src": "검수", "line": "본편 업로드", "gold": [9], "pred": [9], "ok": true, "calls": 1, "tokens": [392, 63], "seconds": 2.28}
+{"way": "b", "key": "104080-3", "rep": 0, "src": "검수", "line": "결과보고 작성", "gold": [39], "pred": [39], "ok": true, "calls": 1, "tokens": [359, 60], "seconds": 2.4}
+{"way": "b", "key": "172605-3", "rep": 0, "src": "검수", "line": "2026정기 공연 8월·아카이브 구축 공통 연습 진행", "gold": [59, 65], "pred": [59, 65], "ok": true, "calls": 1, "tokens": [407, 65], "seconds": 2.69}
+{"way": "b", "key": "132295-3", "rep": 0, "src": "검수", "line": "2025 시리즈 다큐 23화 명단 정리", "gold": [51], "pred": [51], "ok": true, "calls": 1, "tokens": [411, 60], "seconds": 2.8}
+{"way": "b", "key": "30295-3", "rep": 0, "src": "검수", "line": "2024기념 화보집 제작 원고 집필", "gold": [3], "pred": [3], "ok": true, "calls": 1, "tokens": [368, 55], "seconds": 2.56}
+{"way": "b", "key": "120019-1", "rep": 0, "src": "검수", "line": "작년도 정기 공연 10월 결산", "gold": [18], "pred": [], "ok": false, "calls": 1, "tokens": [365, 61], "seconds": 2.75}
+{"way": "b", "key": "184349-4", "rep": 0, "src": "검수", "line": "공연 진행", "gold": [70], "pred": [70], "ok": true, "calls": 1, "tokens": [357, 51], "seconds": 2.45}
+{"way": "b", "key": "22167-4", "rep": 0, "src": "검수", "line": "2024정기 공연 6월·[다큐 시리즈 4화] 공통 기획 회의", "gold": [9, 10], "pred": [9, 10], "ok": true, "calls": 1, "tokens": [413, 49], "seconds": 2.24}
+{"way": "b", "key": "79278-3", "rep": 0, "src": "검수", "line": "기획 전시 '빛의 정원' 기획 회의", "gold": [31], "pred": [31], "ok": true, "calls": 1, "tokens": [373, 50], "seconds": 2.69}
+{"way": "b", "key": "130288-3", "rep": 0, "src": "검수", "line": "결산", "gold": [38], "pred": [38], "ok": true, "calls": 1, "tokens": [366, 66], "seconds": 2.77}
+{"way": "b", "key": "116360-4", "rep": 0, "src": "검수", "line": "시리즈 21화 편집본 검토", "gold": [47], "pred": [47], "ok": true, "calls": 1, "tokens": [366, 50], "seconds": 2.11}
+{"way": "b", "key": "171256-2", "rep": 0, "src": "무작위", "line": "기관 아카이브 구축 영상 편집", "gold": [59], "pred": [59], "ok": true, "calls": 1, "tokens": [364, 46], "seconds": 2.1}
+{"way": "b", "key": "113255-1", "rep": 0, "src": "무작위", "line": "202540주년 역사기록 작업 온라인 공개", "gold": [28], "pred": [28], "ok": true, "calls": 1, "tokens": [368, 51], "seconds": 2.04}
+{"way": "b", "key": "13619-1", "rep": 0, "src": "무작위", "line": "[기념 화보집 제작] 구성안 작성", "gold": [3], "pred": [3], "ok": true, "calls": 1, "tokens": [366, 61], "seconds": 2.51}
+{"way": "b", "key": "31330-1", "rep": 0, "src": "무작위", "line": "2024 기념 화보집 제작 현장 촬영", "gold": [3], "pred": [3], "ok": true, "calls": 1, "tokens": [368, 45], "seconds": 2.44}
+{"way": "b", "key": "156603-1", "rep": 0, "src": "무작위", "line": "개막 행사 운영", "gold": [57], "pred": [57], "ok": true, "calls": 1, "tokens": [364, 60], "seconds": 2.43}
+{"way": "b", "key": "76880-2", "rep": 0, "src": "무작위", "line": "SNS 게시물 업로드", "gold": [], "pred": [], "ok": true, "calls": 1, "tokens": [362, 57], "seconds": 2.29}
+{"way": "b", "key": "197099-3", "rep": 0, "src": "무작위", "line": "출연진 섭외", "gold": [78], "pred": [78], "ok": true, "calls": 1, "tokens": [362, 54], "seconds": 2.75}
+{"way": "b", "key": "139871-4", "rep": 0, "src": "무작위", "line": "정기 공연 2월 공연 진행", "gold": [53], "pred": [53], "ok": true, "calls": 1, "tokens": [363, 56], "seconds": 2.6}
+{"way": "b", "key": "158237-4", "rep": 0, "src": "무작위", "line": "기획안 작성", "gold": [62], "pred": [62], "ok": true, "calls": 1, "tokens": [358, 50], "seconds": 2.62}
+{"way": "b", "key": "96744-1", "rep": 0, "src": "무작위", "line": "보도자료 작성", "gold": [], "pred": [37], "ok": false, "calls": 1, "tokens": [360, 64], "seconds": 2.54}
+{"way": "b", "key": "136492-3", "rep": 0, "src": "무작위", "line": "작년도 정기 공연 2월 명단 정리", "gold": [26], "pred": [], "ok": false, "calls": 1, "tokens": [367, 60], "seconds": 2.8}
+{"way": "b", "key": "122912-1", "rep": 0, "src": "무작위", "line": "2025수료식 연사 섭외", "gold": [49], "pred": [49], "ok": true, "calls": 1, "tokens": [363, 51], "seconds": 2.32}
+{"way": "b", "key": "96247-3", "rep": 0, "src": "무작위", "line": "2025 40주년 기념식 결과 보고서 작성", "gold": [34], "pred": [34], "ok": true, "calls": 1, "tokens": [370, 57], "seconds": 2.23}
+{"way": "b", "key": "60351-2", "rep": 0, "src": "무작위", "line": "연습 진행", "gold": [23], "pred": [23], "ok": true, "calls": 1, "tokens": [358, 51], "seconds": 2.15}
+{"way": "b", "key": "76463-5", "rep": 1, "src": "검수", "line": "촬영", "gold": [29], "pred": [29], "ok": true, "calls": 1, "tokens": [358, 48], "seconds": 2.07}
+{"way": "b", "key": "90549-1", "rep": 1, "src": "검수", "line": "주간보고서 작성", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "50122-1", "rep": 1, "src": "검수", "line": "2024 시리즈 다큐 9화·2024기획 전시 '오래된 골목' 공통 본편 업로드", "gold": [19, 20], "pred": [19, 20], "ok": true, "calls": 1, "tokens": [423, 52], "seconds": 2.63}
+{"way": "b", "key": "171330-1", "rep": 1, "src": "검수", "line": "작년도 AI 퍼런스 결산", "gold": [42], "pred": [], "ok": false, "calls": 1, "tokens": [362, 62], "seconds": 2.78}
+{"way": "b", "key": "119179-3", "rep": 1, "src": "검수", "line": "[다큐 시리즈 21화]·정기 공연 10월 공통 정산 서류 정리", "gold": [45, 47], "pred": [45, 47], "ok": true, "calls": 1, "tokens": [412, 54], "seconds": 2.32}
+{"way": "b", "key": "37614-1", "rep": 1, "src": "검수", "line": "2024 시리즈 다큐 7화 촬영", "gold": [14], "pred": [14], "ok": true, "calls": 1, "tokens": [368, 55], "seconds": 2.16}
+{"way": "b", "key": "124569-2", "rep": 1, "src": "검수", "line": "[기획 전시 '사라진 시장'] 개막 행사 운영", "gold": [46], "pred": [46], "ok": true, "calls": 1, "tokens": [374, 66], "seconds": 3.21}
+{"way": "b", "key": "86575-2", "rep": 1, "src": "검수", "line": "PC 점검", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "90299-5", "rep": 1, "src": "검수", "line": "2025 피해 산불 지원 행사·시리즈 17화 공통 명단 정리", "gold": [33, 37], "pred": [33, 37], "ok": true, "calls": 1, "tokens": [407, 77], "seconds": 3.09}
+{"way": "b", "key": "107734-5", "rep": 1, "src": "검수", "line": "기획 스터디", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "9745-1", "rep": 1, "src": "검수", "line": "직원 미팅", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "100670-2", "rep": 1, "src": "검수", "line": "다큐 시리즈 18화 본편 업로드", "gold": [39], "pred": [39], "ok": true, "calls": 1, "tokens": [394, 63], "seconds": 2.79}
+{"way": "b", "key": "176952-3", "rep": 1, "src": "검수", "line": "시리즈 32화·공연 8월 공통 촬영", "gold": [65, 69], "pred": [65, 69], "ok": true, "calls": 1, "tokens": [403, 58], "seconds": 2.65}
+{"way": "b", "key": "112407-3", "rep": 1, "src": "검수", "line": "최종본 검수", "gold": [28], "pred": [28], "ok": true, "calls": 1, "tokens": [362, 64], "seconds": 2.65}
+{"way": "b", "key": "11781-2", "rep": 1, "src": "검수", "line": "보도자료 작성", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "58426-1", "rep": 1, "src": "검수", "line": "2024 다큐 시리즈 10ㅎ 정산 서류 정리", "gold": [21], "pred": [21], "ok": true, "calls": 1, "tokens": [372, 60], "seconds": 2.26}
+{"way": "b", "key": "50911-2", "rep": 1, "src": "검수", "line": "공연 10월월 공연 진행", "gold": [18], "pred": [18], "ok": true, "calls": 1, "tokens": [362, 60], "seconds": 2.63}
+{"way": "b", "key": "85231-2", "rep": 1, "src": "검수", "line": "결과보고 작성", "gold": [29], "pred": [29], "ok": true, "calls": 1, "tokens": [359, 72], "seconds": 2.75}
+{"way": "b", "key": "76929-4", "rep": 1, "src": "검수", "line": "물품 재고 정리", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "10996-2", "rep": 1, "src": "검수", "line": "메일 정리", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "27546-2", "rep": 1, "src": "검수", "line": "시리즈 5화 본편 업로드", "gold": [11], "pred": [11], "ok": true, "calls": 1, "tokens": [365, 62], "seconds": 2.35}
+{"way": "b", "key": "98795-4", "rep": 1, "src": "검수", "line": "2025 40주년 기념식 결산", "gold": [34], "pred": [34], "ok": true, "calls": 1, "tokens": [368, 61], "seconds": 2.57}
+{"way": "b", "key": "42974-1", "rep": 1, "src": "검수", "line": "기획 스터디", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "17212-4", "rep": 1, "src": "검수", "line": "인터뷰 진행", "gold": [3], "pred": [3], "ok": true, "calls": 1, "tokens": [358, 56], "seconds": 2.75}
+{"way": "b", "key": "106207-1", "rep": 1, "src": "검수", "line": "역사기록 작업 원고 교정", "gold": [28], "pred": [28], "ok": true, "calls": 1, "tokens": [365, 58], "seconds": 2.36}
+{"way": "b", "key": "92164-1", "rep": 1, "src": "검수", "line": "정산 서류 정리", "gold": [35], "pred": [35], "ok": true, "calls": 1, "tokens": [362, 72], "seconds": 2.65}
+{"way": "b", "key": "187199-3", "rep": 1, "src": "검수", "line": "결과 공유", "gold": [70], "pred": [70], "ok": true, "calls": 1, "tokens": [357, 83], "seconds": 3.04}
+{"way": "b", "key": "165902-4", "rep": 1, "src": "검수", "line": "출장 서류 정리", "gold": [62], "pred": [], "ok": false, "calls": 1, "tokens": [359, 52], "seconds": 2.4}
+{"way": "b", "key": "132888-3", "rep": 1, "src": "검수", "line": "작년도 정기 공연 2월 명단 정리", "gold": [1], "pred": [], "ok": false, "calls": 1, "tokens": [367, 51], "seconds": 2.73}
+{"way": "b", "key": "176678-2", "rep": 1, "src": "검수", "line": "홈페이지 공지 게시", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "36080-2", "rep": 1, "src": "검수", "line": "PC 점검", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "179311-3", "rep": 1, "src": "검수", "line": "아카이브 구구축 최종본 검수", "gold": [59], "pred": [59], "ok": true, "calls": 1, "tokens": [367, 80], "seconds": 2.45}
+{"way": "b", "key": "62686-3", "rep": 1, "src": "검수", "line": "2024수료식·[다큐 시리즈 11화] 공통 정산 서류 정리", "gold": [22, 24], "pred": [22, 24], "ok": true, "calls": 1, "tokens": [409, 54], "seconds": 2.73}
+{"way": "b", "key": "95964-3", "rep": 1, "src": "검수", "line": "2025 시리즈 다큐 17화 본편 업로드", "gold": [37], "pred": [37], "ok": true, "calls": 1, "tokens": [370, 51], "seconds": 2.15}
+{"way": "b", "key": "23194-4", "rep": 1, "src": "검수", "line": "본편 업로드", "gold": [9], "pred": [9], "ok": true, "calls": 1, "tokens": [392, 53], "seconds": 2.09}
+{"way": "b", "key": "104080-3", "rep": 1, "src": "검수", "line": "결과보고 작성", "gold": [39], "pred": [39], "ok": true, "calls": 1, "tokens": [359, 55], "seconds": 2.79}
+{"way": "b", "key": "172605-3", "rep": 1, "src": "검수", "line": "2026정기 공연 8월·아카이브 구축 공통 연습 진행", "gold": [59, 65], "pred": [59, 65], "ok": true, "calls": 1, "tokens": [407, 64], "seconds": 2.92}
+{"way": "b", "key": "132295-3", "rep": 1, "src": "검수", "line": "2025 시리즈 다큐 23화 명단 정리", "gold": [51], "pred": [51], "ok": true, "calls": 1, "tokens": [411, 62], "seconds": 2.69}
+{"way": "b", "key": "30295-3", "rep": 1, "src": "검수", "line": "2024기념 화보집 제작 원고 집필", "gold": [3], "pred": [3], "ok": true, "calls": 1, "tokens": [368, 48], "seconds": 2.36}
+{"way": "b", "key": "120019-1", "rep": 1, "src": "검수", "line": "작년도 정기 공연 10월 결산", "gold": [18], "pred": [], "ok": false, "calls": 1, "tokens": [365, 58], "seconds": 2.57}
+{"way": "b", "key": "184349-4", "rep": 1, "src": "검수", "line": "공연 진행", "gold": [70], "pred": [70], "ok": true, "calls": 1, "tokens": [357, 48], "seconds": 2.06}
+{"way": "b", "key": "22167-4", "rep": 1, "src": "검수", "line": "2024정기 공연 6월·[다큐 시리즈 4화] 공통 기획 회의", "gold": [9, 10], "pred": [9, 10], "ok": true, "calls": 1, "tokens": [413, 47], "seconds": 2.05}
+{"way": "b", "key": "79278-3", "rep": 1, "src": "검수", "line": "기획 전시 '빛의 정원' 기획 회의", "gold": [31], "pred": [31], "ok": true, "calls": 1, "tokens": [373, 54], "seconds": 2.61}
+{"way": "b", "key": "130288-3", "rep": 1, "src": "검수", "line": "결산", "gold": [38], "pred": [38], "ok": true, "calls": 1, "tokens": [366, 61], "seconds": 2.84}
+{"way": "b", "key": "116360-4", "rep": 1, "src": "검수", "line": "시리즈 21화 편집본 검토", "gold": [47], "pred": [47], "ok": true, "calls": 1, "tokens": [366, 72], "seconds": 2.71}
+{"way": "b", "key": "171256-2", "rep": 1, "src": "무작위", "line": "기관 아카이브 구축 영상 편집", "gold": [59], "pred": [59], "ok": true, "calls": 1, "tokens": [364, 69], "seconds": 2.49}
+{"way": "b", "key": "113255-1", "rep": 1, "src": "무작위", "line": "202540주년 역사기록 작업 온라인 공개", "gold": [28], "pred": [28], "ok": true, "calls": 1, "tokens": [368, 63], "seconds": 2.52}
+{"way": "b", "key": "13619-1", "rep": 1, "src": "무작위", "line": "[기념 화보집 제작] 구성안 작성", "gold": [3], "pred": [3], "ok": true, "calls": 1, "tokens": [366, 56], "seconds": 2.68}
+{"way": "b", "key": "31330-1", "rep": 1, "src": "무작위", "line": "2024 기념 화보집 제작 현장 촬영", "gold": [3], "pred": [3], "ok": true, "calls": 1, "tokens": [368, 51], "seconds": 2.4}
+{"way": "b", "key": "156603-1", "rep": 1, "src": "무작위", "line": "개막 행사 운영", "gold": [57], "pred": [57], "ok": true, "calls": 1, "tokens": [364, 55], "seconds": 2.62}
+{"way": "b", "key": "76880-2", "rep": 1, "src": "무작위", "line": "SNS 게시물 업로드", "gold": [], "pred": [], "ok": true, "calls": 1, "tokens": [362, 57], "seconds": 2.48}
+{"way": "b", "key": "197099-3", "rep": 1, "src": "무작위", "line": "출연진 섭외", "gold": [78], "pred": [78], "ok": true, "calls": 1, "tokens": [362, 55], "seconds": 2.42}
+{"way": "b", "key": "139871-4", "rep": 1, "src": "무작위", "line": "정기 공연 2월 공연 진행", "gold": [53], "pred": [53], "ok": true, "calls": 1, "tokens": [363, 57], "seconds": 2.21}
+{"way": "b", "key": "158237-4", "rep": 1, "src": "무작위", "line": "기획안 작성", "gold": [62], "pred": [62], "ok": true, "calls": 1, "tokens": [358, 69], "seconds": 3.21}
+{"way": "b", "key": "96744-1", "rep": 1, "src": "무작위", "line": "보도자료 작성", "gold": [], "pred": [37], "ok": false, "calls": 1, "tokens": [360, 80], "seconds": 2.65}
+{"way": "b", "key": "136492-3", "rep": 1, "src": "무작위", "line": "작년도 정기 공연 2월 명단 정리", "gold": [26], "pred": [], "ok": false, "calls": 1, "tokens": [367, 67], "seconds": 2.63}
+{"way": "b", "key": "122912-1", "rep": 1, "src": "무작위", "line": "2025수료식 연사 섭외", "gold": [49], "pred": [49], "ok": true, "calls": 1, "tokens": [363, 72], "seconds": 2.51}
+{"way": "b", "key": "96247-3", "rep": 1, "src": "무작위", "line": "2025 40주년 기념식 결과 보고서 작성", "gold": [34], "pred": [34], "ok": true, "calls": 1, "tokens": [370, 49], "seconds": 2.51}
+{"way": "b", "key": "60351-2", "rep": 1, "src": "무작위", "line": "연습 진행", "gold": [23], "pred": [23], "ok": true, "calls": 1, "tokens": [358, 51], "seconds": 2.24}
+{"way": "b", "key": "63243-3", "rep": 1, "src": "무작위", "line": "2024 수료식 정산 서류 정리", "gold": [22], "pred": [22], "ok": true, "calls": 1, "tokens": [401, 52], "seconds": 1.95}
+{"way": "b", "key": "76463-5", "rep": 2, "src": "검수", "line": "촬영", "gold": [29], "pred": [29], "ok": true, "calls": 1, "tokens": [358, 50], "seconds": 2.71}
+{"way": "b", "key": "90549-1", "rep": 2, "src": "검수", "line": "주간보고서 작성", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "50122-1", "rep": 2, "src": "검수", "line": "2024 시리즈 다큐 9화·2024기획 전시 '오래된 골목' 공통 본편 업로드", "gold": [19, 20], "pred": [19, 20], "ok": true, "calls": 1, "tokens": [423, 53], "seconds": 2.62}
+{"way": "b", "key": "171330-1", "rep": 2, "src": "검수", "line": "작년도 AI 퍼런스 결산", "gold": [42], "pred": [], "ok": false, "calls": 1, "tokens": [362, 57], "seconds": 2.36}
+{"way": "b", "key": "119179-3", "rep": 2, "src": "검수", "line": "[다큐 시리즈 21화]·정기 공연 10월 공통 정산 서류 정리", "gold": [45, 47], "pred": [45, 47], "ok": true, "calls": 1, "tokens": [412, 57], "seconds": 2.64}
+{"way": "b", "key": "37614-1", "rep": 2, "src": "검수", "line": "2024 시리즈 다큐 7화 촬영", "gold": [14], "pred": [14], "ok": true, "calls": 1, "tokens": [368, 66], "seconds": 2.53}
+{"way": "b", "key": "124569-2", "rep": 2, "src": "검수", "line": "[기획 전시 '사라진 시장'] 개막 행사 운영", "gold": [46], "pred": [46], "ok": true, "calls": 1, "tokens": [374, 54], "seconds": 2.32}
+{"way": "b", "key": "86575-2", "rep": 2, "src": "검수", "line": "PC 점검", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "90299-5", "rep": 2, "src": "검수", "line": "2025 피해 산불 지원 행사·시리즈 17화 공통 명단 정리", "gold": [33, 37], "pred": [33, 37], "ok": true, "calls": 1, "tokens": [407, 77], "seconds": 2.38}
+{"way": "b", "key": "107734-5", "rep": 2, "src": "검수", "line": "기획 스터디", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "9745-1", "rep": 2, "src": "검수", "line": "직원 미팅", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "100670-2", "rep": 2, "src": "검수", "line": "다큐 시리즈 18화 본편 업로드", "gold": [39], "pred": [39], "ok": true, "calls": 1, "tokens": [394, 76], "seconds": 2.35}
+{"way": "b", "key": "176952-3", "rep": 2, "src": "검수", "line": "시리즈 32화·공연 8월 공통 촬영", "gold": [65, 69], "pred": [65, 69], "ok": true, "calls": 1, "tokens": [403, 72], "seconds": 2.94}
+{"way": "b", "key": "112407-3", "rep": 2, "src": "검수", "line": "최종본 검수", "gold": [28], "pred": [28], "ok": true, "calls": 1, "tokens": [362, 70], "seconds": 2.49}
+{"way": "b", "key": "11781-2", "rep": 2, "src": "검수", "line": "보도자료 작성", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "58426-1", "rep": 2, "src": "검수", "line": "2024 다큐 시리즈 10ㅎ 정산 서류 정리", "gold": [21], "pred": [21], "ok": true, "calls": 1, "tokens": [372, 60], "seconds": 2.56}
+{"way": "b", "key": "50911-2", "rep": 2, "src": "검수", "line": "공연 10월월 공연 진행", "gold": [18], "pred": [18], "ok": true, "calls": 1, "tokens": [362, 66], "seconds": 2.45}
+{"way": "b", "key": "85231-2", "rep": 2, "src": "검수", "line": "결과보고 작성", "gold": [29], "pred": [29], "ok": true, "calls": 1, "tokens": [359, 68], "seconds": 3.0}
+{"way": "b", "key": "76929-4", "rep": 2, "src": "검수", "line": "물품 재고 정리", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "10996-2", "rep": 2, "src": "검수", "line": "메일 정리", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "27546-2", "rep": 2, "src": "검수", "line": "시리즈 5화 본편 업로드", "gold": [11], "pred": [11], "ok": true, "calls": 1, "tokens": [365, 70], "seconds": 2.76}
+{"way": "b", "key": "98795-4", "rep": 2, "src": "검수", "line": "2025 40주년 기념식 결산", "gold": [34], "pred": [34], "ok": true, "calls": 1, "tokens": [368, 47], "seconds": 2.21}
+{"way": "b", "key": "42974-1", "rep": 2, "src": "검수", "line": "기획 스터디", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "17212-4", "rep": 2, "src": "검수", "line": "인터뷰 진행", "gold": [3], "pred": [3], "ok": true, "calls": 1, "tokens": [358, 61], "seconds": 2.97}
+{"way": "b", "key": "106207-1", "rep": 2, "src": "검수", "line": "역사기록 작업 원고 교정", "gold": [28], "pred": [28], "ok": true, "calls": 1, "tokens": [365, 51], "seconds": 2.57}
+{"way": "b", "key": "92164-1", "rep": 2, "src": "검수", "line": "정산 서류 정리", "gold": [35], "pred": [35], "ok": true, "calls": 1, "tokens": [362, 67], "seconds": 2.6}
+{"way": "b", "key": "187199-3", "rep": 2, "src": "검수", "line": "결과 공유", "gold": [70], "pred": [70], "ok": true, "calls": 1, "tokens": [357, 60], "seconds": 2.92}
+{"way": "b", "key": "165902-4", "rep": 2, "src": "검수", "line": "출장 서류 정리", "gold": [62], "pred": [], "ok": false, "calls": 1, "tokens": [359, 76], "seconds": 2.88}
+{"way": "b", "key": "132888-3", "rep": 2, "src": "검수", "line": "작년도 정기 공연 2월 명단 정리", "gold": [1], "pred": [], "ok": false, "calls": 1, "tokens": [367, 69], "seconds": 2.94}
+{"way": "b", "key": "176678-2", "rep": 2, "src": "검수", "line": "홈페이지 공지 게시", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "36080-2", "rep": 2, "src": "검수", "line": "PC 점검", "gold": [], "pred": [], "ok": true, "calls": 0, "tokens": [0, 0], "seconds": 0.0}
+{"way": "b", "key": "179311-3", "rep": 2, "src": "검수", "line": "아카이브 구구축 최종본 검수", "gold": [59], "pred": [59], "ok": true, "calls": 1, "tokens": [367, 72], "seconds": 2.71}
+{"way": "b", "key": "62686-3", "rep": 2, "src": "검수", "line": "2024수료식·[다큐 시리즈 11화] 공통 정산 서류 정리", "gold": [22, 24], "pred": [22, 24], "ok": true, "calls": 1, "tokens": [409, 60], "seconds": 2.6}
+{"way": "b", "key": "95964-3", "rep": 2, "src": "검수", "line": "2025 시리즈 다큐 17화 본편 업로드", "gold": [37], "pred": [37], "ok": true, "calls": 1, "tokens": [370, 53], "seconds": 2.43}
+{"way": "b", "key": "23194-4", "rep": 2, "src": "검수", "line": "본편 업로드", "gold": [9], "pred": [9], "ok": true, "calls": 1, "tokens": [392, 71], "seconds": 2.98}
+{"way": "b", "key": "104080-3", "rep": 2, "src": "검수", "line": "결과보고 작성", "gold": [39], "pred": [39], "ok": true, "calls": 1, "tokens": [359, 64], "seconds": 3.12}
+{"way": "b", "key": "172605-3", "rep": 2, "src": "검수", "line": "2026정기 공연 8월·아카이브 구축 공통 연습 진행", "gold": [59, 65], "pred": [59, 65], "ok": true, "calls": 1, "tokens": [407, 70], "seconds": 2.85}
+{"way": "b", "key": "132295-3", "rep": 2, "src": "검수", "line": "2025 시리즈 다큐 23화 명단 정리", "gold": [51], "pred": [51], "ok": true, "calls": 1, "tokens": [411, 72], "seconds": 2.75}
+{"way": "b", "key": "30295-3", "rep": 2, "src": "검수", "line": "2024기념 화보집 제작 원고 집필", "gold": [3], "pred": [3], "ok": true, "calls": 1, "tokens": [368, 62], "seconds": 2.44}
+{"way": "b", "key": "120019-1", "rep": 2, "src": "검수", "line": "작년도 정기 공연 10월 결산", "gold": [18], "pred": [], "ok": false, "calls": 1, "tokens": [365, 53], "seconds": 2.74}
+{"way": "b", "key": "184349-4", "rep": 2, "src": "검수", "line": "공연 진행", "gold": [70], "pred": [70], "ok": true, "calls": 1, "tokens": [357, 47], "seconds": 2.56}
+{"way": "b", "key": "22167-4", "rep": 2, "src": "검수", "line": "2024정기 공연 6월·[다큐 시리즈 4화] 공통 기획 회의", "gold": [9, 10], "pred": [9, 10], "ok": true, "calls": 1, "tokens": [413, 52], "seconds": 2.03}
+{"way": "b", "key": "79278-3", "rep": 2, "src": "검수", "line": "기획 전시 '빛의 정원' 기획 회의", "gold": [31], "pred": [31], "ok": true, "calls": 1, "tokens": [373, 51], "seconds": 2.66}
+{"way": "b", "key": "130288-3", "rep": 2, "src": "검수", "line": "결산", "gold": [38], "pred": [38], "ok": true, "calls": 1, "tokens": [366, 54], "seconds": 2.1}
+{"way": "b", "key": "116360-4", "rep": 2, "src": "검수", "line": "시리즈 21화 편집본 검토", "gold": [47], "pred": [47], "ok": true, "calls": 1, "tokens": [366, 54], "seconds": 2.56}
+{"way": "b", "key": "171256-2", "rep": 2, "src": "무작위", "line": "기관 아카이브 구축 영상 편집", "gold": [59], "pred": [59], "ok": true, "calls": 1, "tokens": [364, 53], "seconds": 2.08}
+{"way": "b", "key": "113255-1", "rep": 2, "src": "무작위", "line": "202540주년 역사기록 작업 온라인 공개", "gold": [28], "pred": [28], "ok": true, "calls": 1, "tokens": [368, 51], "seconds": 2.37}
+{"way": "b", "key": "13619-1", "rep": 2, "src": "무작위", "line": "[기념 화보집 제작] 구성안 작성", "gold": [3], "pred": [3], "ok": true, "calls": 1, "tokens": [366, 66], "seconds": 2.73}
+{"way": "b", "key": "31330-1", "rep": 2, "src": "무작위", "line": "2024 기념 화보집 제작 현장 촬영", "gold": [3], "pred": [3], "ok": true, "calls": 1, "tokens": [368, 51], "seconds": 2.2}
+{"way": "b", "key": "156603-1", "rep": 2, "src": "무작위", "line": "개막 행사 운영", "gold": [57], "pred": [57], "ok": true, "calls": 1, "tokens": [364, 51], "seconds": 2.75}
+{"way": "b", "key": "76880-2", "rep": 2, "src": "무작위", "line": "SNS 게시물 업로드", "gold": [], "pred": [], "ok": true, "calls": 1, "tokens": [362, 68], "seconds": 2.47}
+{"way": "b", "key": "197099-3", "rep": 2, "src": "무작위", "line": "출연진 섭외", "gold": [78], "pred": [78], "ok": true, "calls": 1, "tokens": [362, 58], "seconds": 2.47}
+{"way": "b", "key": "139871-4", "rep": 2, "src": "무작위", "line": "정기 공연 2월 공연 진행", "gold": [53], "pred": [53], "ok": true, "calls": 1, "tokens": [363, 74], "seconds": 3.0}
+{"way": "b", "key": "158237-4", "rep": 2, "src": "무작위", "line": "기획안 작성", "gold": [62], "pred": [62], "ok": true, "calls": 1, "tokens": [358, 71], "seconds": 2.62}
+{"way": "b", "key": "96744-1", "rep": 2, "src": "무작위", "line": "보도자료 작성", "gold": [], "pred": [37], "ok": false, "calls": 1, "tokens": [360, 78], "seconds": 2.75}
+{"way": "b", "key": "136492-3", "rep": 2, "src": "무작위", "line": "작년도 정기 공연 2월 명단 정리", "gold": [26], "pred": [], "ok": false, "calls": 1, "tokens": [367, 52], "seconds": 2.46}
+{"way": "b", "key": "122912-1", "rep": 2, "src": "무작위", "line": "2025수료식 연사 섭외", "gold": [49], "pred": [49], "ok": true, "calls": 1, "tokens": [363, 50], "seconds": 2.46}
+{"way": "b", "key": "96247-3", "rep": 2, "src": "무작위", "line": "2025 40주년 기념식 결과 보고서 작성", "gold": [34], "pred": [34], "ok": true, "calls": 1, "tokens": [370, 49], "seconds": 2.61}
+{"way": "b", "key": "60351-2", "rep": 2, "src": "무작위", "line": "연습 진행", "gold": [23], "pred": [23], "ok": true, "calls": 1, "tokens": [358, 59], "seconds": 2.17}
+{"way": "b", "key": "63243-3", "rep": 2, "src": "무작위", "line": "2024 수료식 정산 서류 정리", "gold": [22], "pred": [22], "ok": true, "calls": 1, "tokens": [401, 55], "seconds": 2.4}
+{"way": "c", "key": "50122-1", "rep": 0, "src": "검수", "line": "2024 시리즈 다큐 9화·2024기획 전시 '오래된 골목' 공통 본편 업로드", "gold": [19, 20], "pred": [19, 20], "ok": true, "calls": 4, "tokens": [1230, 166], "seconds": 8.48}
+{"way": "c", "key": "171330-1", "rep": 0, "src": "검수", "line": "작년도 AI 퍼런스 결산", "gold": [42], "pred": [42], "ok": true, "calls": 4, "tokens": [1860, 155], "seconds": 8.55}
+{"way": "c", "key": "119179-3", "rep": 0, "src": "검수", "line": "[다큐 시리즈 21화]·정기 공연 10월 공통 정산 서류 정리", "gold": [45, 47], "pred": [45, 47], "ok": true, "calls": 4, "tokens": [1951, 163], "seconds": 6.5}
+{"way": "c", "key": "37614-1", "rep": 0, "src": "검수", "line": "2024 시리즈 다큐 7화 촬영", "gold": [14], "pred": [14], "ok": true, "calls": 3, "tokens": [1075, 143], "seconds": 6.56}
+{"way": "c", "key": "124569-2", "rep": 0, "src": "검수", "line": "[기획 전시 '사라진 시장'] 개막 행사 운영", "gold": [46], "pred": [46], "ok": true, "calls": 3, "tokens": [1128, 130], "seconds": 6.12}
+{"way": "c", "key": "86575-2", "rep": 0, "src": "검수", "line": "PC 점검", "gold": [], "pred": [], "ok": true, "calls": 2, "tokens": [971, 93], "seconds": 5.42}
+{"way": "c", "key": "90299-5", "rep": 0, "src": "검수", "line": "2025 피해 산불 지원 행사·시리즈 17화 공통 명단 정리", "gold": [33, 37], "pred": [33, 37], "ok": true, "calls": 4, "tokens": [1238, 159], "seconds": 7.01}
+{"way": "c", "key": "107734-5", "rep": 0, "src": "검수", "line": "기획 스터디", "gold": [], "pred": [], "ok": true, "calls": 3, "tokens": [1517, 110], "seconds": 8.01}
+{"way": "c", "key": "9745-1", "rep": 0, "src": "검수", "line": "직원 미팅", "gold": [], "pred": [], "ok": true, "calls": 2, "tokens": [971, 91], "seconds": 5.67}
+{"way": "c", "key": "100670-2", "rep": 0, "src": "검수", "line": "다큐 시리즈 18화 본편 업로드", "gold": [39], "pred": [39], "ok": true, "calls": 3, "tokens": [1956, 132], "seconds": 6.64}
+{"way": "c", "key": "176952-3", "rep": 0, "src": "검수", "line": "시리즈 32화·공연 8월 공통 촬영", "gold": [65, 69], "pred": [65, 69], "ok": true, "calls": 2, "tokens": [1079, 109], "seconds": 5.83}
+{"way": "c", "key": "112407-3", "rep": 0, "src": "검수", "line": "최종본 검수", "gold": [28], "pred": [28], "ok": true, "calls": 2, "tokens": [1019, 114], "seconds": 5.93}
+{"way": "c", "key": "11781-2", "rep": 0, "src": "검수", "line": "보도자료 작성", "gold": [], "pred": [], "ok": true, "calls": 2, "tokens": [973, 76], "seconds": 5.72}
+{"way": "c", "key": "58426-1", "rep": 0, "src": "검수", "line": "2024 다큐 시리즈 10ㅎ 정산 서류 정리", "gold": [21], "pred": [21], "ok": true, "calls": 3, "tokens": [1924, 126], "seconds": 6.21}
+{"way": "c", "key": "50911-2", "rep": 0, "src": "검수", "line": "공연 10월월 공연 진행", "gold": [18], "pred": [18], "ok": true, "calls": 2, "tokens": [1021, 114], "seconds": 9.2}
+{"way": "c", "key": "85231-2", "rep": 0, "src": "검수", "line": "결과보고 작성", "gold": [29], "pred": [29], "ok": true, "calls": 2, "tokens": [1014, 100], "seconds": 5.92}
+{"way": "c", "key": "76929-4", "rep": 0, "src": "검수", "line": "물품 재고 정리", "gold": [], "pred": [], "ok": true, "calls": 2, "tokens": [977, 77], "seconds": 5.23}
+{"way": "c", "key": "10996-2", "rep": 0, "src": "검수", "line": "메일 정리", "gold": [], "pred": [], "ok": true, "calls": 2, "tokens": [973, 67], "seconds": 4.99}
+{"way": "c", "key": "27546-2", "rep": 0, "src": "검수", "line": "시리즈 5화 본편 업로드", "gold": [11], "pred": [11], "ok": true, "calls": 2, "tokens": [1026, 111], "seconds": 10.26}
+{"way": "c", "key": "98795-4", "rep": 0, "src": "검수", "line": "2025 40주년 기념식 결산", "gold": [34], "pred": [34], "ok": true, "calls": 3, "tokens": [1160, 131], "seconds": 6.61}
+{"way": "c", "key": "42974-1", "rep": 0, "src": "검수", "line": "기획 스터디", "gold": [], "pred": [], "ok": true, "calls": 2, "tokens": [975, 88], "seconds": 6.13}
+{"way": "c", "key": "17212-4", "rep": 0, "src": "검수", "line": "인터뷰 진행", "gold": [3], "pred": [3], "ok": true, "calls": 2, "tokens": [1013, 105], "seconds": 6.48}
+{"way": "c", "key": "106207-1", "rep": 0, "src": "검수", "line": "역사기록 작업 원고 교정", "gold": [28], "pred": [28], "ok": true, "calls": 3, "tokens": [1112, 141], "seconds": 6.3}
+{"way": "c", "key": "92164-1", "rep": 0, "src": "검수", "line": "정산 서류 정리", "gold": [35], "pred": [35], "ok": true, "calls": 2, "tokens": [1020, 120], "seconds": 6.87}
+{"way": "c", "key": "187199-3", "rep": 0, "src": "검수", "line": "결과 공유", "gold": [70], "pred": [70], "ok": true, "calls": 2, "tokens": [1011, 135], "seconds": 6.53}
+{"way": "c", "key": "165902-4", "rep": 0, "src": "검수", "line": "출장 서류 정리", "gold": [62], "pred": [], "ok": false, "calls": 2, "tokens": [1016, 115], "seconds": 5.99}
+{"way": "c", "key": "132888-3", "rep": 0, "src": "검수", "line": "작년도 정기 공연 2월 명단 정리", "gold": [1], "pred": [1], "ok": true, "calls": 3, "tokens": [1812, 143], "seconds": 6.16}
+{"way": "c", "key": "176678-2", "rep": 0, "src": "검수", "line": "홈페이지 공지 게시", "gold": [], "pred": [], "ok": true, "calls": 2, "tokens": [973, 110], "seconds": 6.58}
+{"way": "c", "key": "36080-2", "rep": 0, "src": "검수", "line": "PC 점검", "gold": [], "pred": [], "ok": true, "calls": 2, "tokens": [971, 74], "seconds": 5.42}
+{"way": "c", "key": "179311-3", "rep": 0, "src": "검수", "line": "아카이브 구구축 최종본 검수", "gold": [59], "pred": [59], "ok": true, "calls": 3, "tokens": [1116, 145], "seconds": 6.63}
+{"way": "c", "key": "62686-3", "rep": 0, "src": "검수", "line": "2024수료식·[다큐 시리즈 11화] 공통 정산 서류 정리", "gold": [22, 24], "pred": [22, 24], "ok": true, "calls": 4, "tokens": [1324, 157], "seconds": 6.95}
+{"way": "c", "key": "95964-3", "rep": 0, "src": "검수", "line": "2025 시리즈 다큐 17화 본편 업로드", "gold": [37], "pred": [37], "ok": true, "calls": 3, "tokens": [1079, 136], "seconds": 5.87}
+{"way": "c", "key": "23194-4", "rep": 0, "src": "검수", "line": "본편 업로드", "gold": [9], "pred": [9], "ok": true, "calls": 2, "tokens": [1057, 95], "seconds": 5.77}
+{"way": "c", "key": "104080-3", "rep": 0, "src": "검수", "line": "결과보고 작성", "gold": [39], "pred": [39], "ok": true, "calls": 2, "tokens": [1014, 94], "seconds": 5.81}
+{"way": "c", "key": "172605-3", "rep": 0, "src": "검수", "line": "2026정기 공연 8월·아카이브 구축 공통 연습 진행", "gold": [59, 65], "pred": [59, 65], "ok": true, "calls": 4, "tokens": [1939, 219], "seconds": 8.13}
+{"way": "c", "key": "132295-3", "rep": 0, "src": "검수", "line": "2025 시리즈 다큐 23화 명단 정리", "gold": [51], "pred": [51], "ok": true, "calls": 3, "tokens": [1129, 139], "seconds": 6.26}
+{"way": "c", "key": "30295-3", "rep": 0, "src": "검수", "line": "2024기념 화보집 제작 원고 집필", "gold": [3], "pred": [3], "ok": true, "calls": 3, "tokens": [1117, 135], "seconds": 6.45}
+{"way": "c", "key": "120019-1", "rep": 0, "src": "검수", "line": "작년도 정기 공연 10월 결산", "gold": [18], "pred": [18], "ok": true, "calls": 3, "tokens": [1808, 185], "seconds": 7.78}
+{"way": "c", "key": "184349-4", "rep": 0, "src": "검수", "line": "공연 진행", "gold": [70], "pred": [70], "ok": true, "calls": 2, "tokens": [1011, 91], "seconds": 5.85}
+{"way": "c", "key": "22167-4", "rep": 0, "src": "검수", "line": "2024정기 공연 6월·[다큐 시리즈 4화] 공통 기획 회의", "gold": [9, 10], "pred": [9, 10], "ok": true, "calls": 4, "tokens": [1953, 149], "seconds": 6.25}
+{"way": "c", "key": "79278-3", "rep": 0, "src": "검수", "line": "기획 전시 '빛의 정원' 기획 회의", "gold": [31], "pred": [31], "ok": true, "calls": 3, "tokens": [1126, 129], "seconds": 6.17}
+{"way": "c", "key": "130288-3", "rep": 0, "src": "검수", "line": "결산", "gold": [38], "pred": [38], "ok": true, "calls": 2, "tokens": [1020, 96], "seconds": 5.79}
+{"way": "c", "key": "116360-4", "rep": 0, "src": "검수", "line": "시리즈 21화 편집본 검토", "gold": [47], "pred": [47], "ok": true, "calls": 2, "tokens": [1028, 92], "seconds": 5.28}
+{"way": "c", "key": "171256-2", "rep": 0, "src": "무작위", "line": "기관 아카이브 구축 영상 편집", "gold": [59], "pred": [59], "ok": true, "calls": 3, "tokens": [1110, 119], "seconds": 6.25}
+{"way": "c", "key": "113255-1", "rep": 0, "src": "무작위", "line": "202540주년 역사기록 작업 온라인 공개", "gold": [28], "pred": [28], "ok": true, "calls": 4, "tokens": [1230, 146], "seconds": 6.3}
+{"way": "c", "key": "13619-1", "rep": 0, "src": "무작위", "line": "[기념 화보집 제작] 구성안 작성", "gold": [3], "pred": [3], "ok": true, "calls": 3, "tokens": [1115, 140], "seconds": 6.5}
+{"way": "c", "key": "31330-1", "rep": 0, "src": "무작위", "line": "2024 기념 화보집 제작 현장 촬영", "gold": [3], "pred": [3], "ok": true, "calls": 3, "tokens": [1119, 115], "seconds": 5.98}
+{"way": "c", "key": "156603-1", "rep": 0, "src": "무작위", "line": "개막 행사 운영", "gold": [57], "pred": [57], "ok": true, "calls": 2, "tokens": [1019, 104], "seconds": 5.61}
+{"way": "c", "key": "76880-2", "rep": 0, "src": "무작위", "line": "SNS 게시물 업로드", "gold": [], "pred": [], "ok": true, "calls": 2, "tokens": [1019, 147], "seconds": 7.49}
+{"way": "c", "key": "197099-3", "rep": 0, "src": "무작위", "line": "출연진 섭외", "gold": [78], "pred": [78], "ok": true, "calls": 2, "tokens": [1020, 105], "seconds": 5.65}
+{"way": "c", "key": "139871-4", "rep": 0, "src": "무작위", "line": "정기 공연 2월 공연 진행", "gold": [53], "pred": [53], "ok": true, "calls": 3, "tokens": [1804, 123], "seconds": 6.14}
+{"way": "c", "key": "158237-4", "rep": 0, "src": "무작위", "line": "기획안 작성", "gold": [62], "pred": [62], "ok": true, "calls": 2, "tokens": [1014, 109], "seconds": 6.82}
+{"way": "c", "key": "96744-1", "rep": 0, "src": "무작위", "line": "보도자료 작성", "gold": [], "pred": [37], "ok": false, "calls": 2, "tokens": [1016, 137], "seconds": 6.2}
+{"way": "c", "key": "136492-3", "rep": 0, "src": "무작위", "line": "작년도 정기 공연 2월 명단 정리", "gold": [26], "pred": [26], "ok": true, "calls": 3, "tokens": [1812, 134], "seconds": 6.52}
+{"way": "c", "key": "122912-1", "rep": 0, "src": "무작위", "line": "2025수료식 연사 섭외", "gold": [49], "pred": [49], "ok": true, "calls": 3, "tokens": [1183, 134], "seconds": 7.12}
+{"way": "c", "key": "96247-3", "rep": 0, "src": "무작위", "line": "2025 40주년 기념식 결과 보고서 작성", "gold": [34], "pred": [34], "ok": true, "calls": 3, "tokens": [1164, 136], "seconds": 6.25}
+{"way": "c", "key": "60351-2", "rep": 0, "src": "무작위", "line": "연습 진행", "gold": [23], "pred": [23], "ok": true, "calls": 2, "tokens": [1013, 102], "seconds": 5.93}

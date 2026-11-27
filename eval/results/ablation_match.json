@@ -1,0 +1,42 @@
+{
+ "model": "gpt-6.2-sol",
+ "reps": {
+  "a": 3,
+  "b": 3,
+  "c": 1
+ },
+ "n_lines": 60,
+ "dropped_reviewed": 0,
+ "ways": {
+  "a": {
+   "runs": 180,
+   "lines": 60,
+   "accuracy": 0.967,
+   "accuracy_reviewed": 0.956,
+   "krw_per_line": 0.1,
+   "sec_per_line": 0.15,
+   "llm_share": 0.05,
+   "same_result_rate": 1.0
+  },
+  "b": {
+   "runs": 180,
+   "lines": 60,
+   "accuracy": 0.894,
+   "accuracy_reviewed": 0.904,
+   "krw_per_line": 1.56,
+   "sec_per_line": 2.14,
+   "llm_share": 0.833,
+   "same_result_rate": 0.983
+  },
+  "c": {
+   "runs": 60,
+   "lines": 60,
+   "accuracy": 0.967,
+   "accuracy_reviewed": 0.978,
+   "krw_per_line": 5.09,
+   "sec_per_line": 6.49,
+   "llm_share": 1.0,
+   "same_result_rate": null
+  }
+ }
+}

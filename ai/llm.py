@@ -20,7 +20,8 @@ USD_KRW = PRICES["_usd_krw"]
 def client():
     from openai import OpenAI
     load_dotenv(ROOT / ".env")
-    return OpenAI()  # OPENAI_API_KEY 환경 변수를 읽는다
+    # gzip만 받는다: 설치된 Brotli 1.0.9가 httpx2의 brotli 해제와 안 맞아 응답을 못 읽는다 (2026-11-27)
+    return OpenAI(default_headers={"Accept-Encoding": "gzip"})  # OPENAI_API_KEY 환경 변수를 읽는다
 
 
 def spent_krw():
