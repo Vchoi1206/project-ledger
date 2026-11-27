@@ -76,7 +76,7 @@ def test_server_has_four_readonly_tools(tmp_path, monkeypatch):
     monkeypatch.setenv("LEDGER_DB", str(db))
     from ledger_mcp import server
     names = {t.name for t in asyncio.run(server.mcp.list_tools())}
-    assert names == {"project_status", "workload", "recent_logs", "evidence"}
+    assert names == {"project_status", "workload", "recent_logs", "evidence", "metrics", "calculate"}
     with pytest.raises(sqlite3.OperationalError):  # 읽기 전용 연결은 쓰기를 거절
         server._conn().execute("DELETE FROM worklogs")
 
