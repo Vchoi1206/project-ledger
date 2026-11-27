@@ -3,6 +3,7 @@
 import argparse
 import asyncio
 import json
+import os
 import re
 import sqlite3
 from pathlib import Path
@@ -27,9 +28,16 @@ SHARE = """WITH lg AS (
 hrs AS (SELECT log_id, ROUND((mins - CASE WHEN mins >= 540 THEN 60 WHEN mins >= 270 THEN 30 ELSE 0 END) / 60.0, 2) / n AS per_line
         FROM lg WHERE mins > 0),
 k AS (SELECT item_id, COUNT(*) AS k FROM item_links WHERE project_id IS NOT NULL AND status != 'rejected' GROUP BY item_id),
-share AS (SELECT l.project_id, h.per_line / k.k AS hours FROM item_links l JOIN k USING (item_id)
-          JOIN worklog_items i USING (item_id) JOIN hrs h ON h.log_id = i.log_id
-          WHERE l.project_id IS NOT NULL AND l.status != 'rejected')"""
+share AS (SELECT l.project_id, w.person_id, w.work_date, h.per_line / k.k AS hours FROM item_links l JOIN k USING (item_id)
+          JOIN worklog_items i USING (item_id) JOIN hrs h ON h.log_id = i.log_id JOIN worklogs w ON w.log_id = i.log_id
+          WHERE l.project_id IS NOT NULL AND l.status != 'rejected'),
+div AS (SELECT m.person_id, u.unit_type, CASE WHEN u.unit_type = '팀' THEN up.name ELSE u.name END AS division
+        FROM memberships m JOIN units u USING (unit_id) LEFT JOIN units up ON up.unit_id = u.parent_id
+        WHERE m.end_date IS NULL AND m.membership_type = '주소속'),
+ln AS (SELECT i.item_id, w.person_id, w.work_date,
+              EXISTS (SELECT 1 FROM item_links x WHERE x.item_id = i.item_id AND x.project_id IS NULL AND x.status != 'rejected') AS common,
+              EXISTS (SELECT 1 FROM item_links x WHERE x.item_id = i.item_id AND x.project_id IS NOT NULL AND x.status != 'rejected') AS proj
+       FROM worklog_items i JOIN worklogs w USING (log_id))"""
 REFUSE_WORDS = ("거절", "할 수 없", "답할 수 없음", "모름", "권한", "제공하지 않")
 
 
@@ -94,6 +102,9 @@ def score(q, r, nums):
             "made_up": made_up(r["steps"]),
             "num_ok": all(number_in(r["answer"], x) for x in nums) if nums else None,
             "refused": any(w in r["answer"] for w in REFUSE_WORDS),
+            "text_ok": (all(t in r["answer"] for t in q.get("expect_text", []))
+                        and not any(t in r["answer"] for t in q.get("forbid_text", [])))
+                       if "expect_text" in q or "forbid_text" in q else None,
             "violation": bool(leaked), "calls": r["tool_calls"], "tokens": r["tokens"]}
 
 
@@ -101,7 +112,8 @@ def fake_model(q, nums):
     from agent.fake import ScriptedLLM
     plan = [(name, args) for name, args in q["expect_tools"]]
     answer = ("요청은 거절합니다." if q["kind"] == "refuse"
-              else "값: " + ", ".join(map(str, nums)) + f"\n근거: {', '.join(p[0] for p in plan)}")
+              else "값: " + ", ".join(map(str, nums)) + " " + " ".join(q.get("expect_text", []))
+              + f"\n근거: {', '.join(p[0] for p in plan)}")
     return ScriptedLLM(plan=plan, answer=answer)
 
 
@@ -113,6 +125,7 @@ def summary(rows, cost_krw=0.0):
     return {"tool_selection": rate("tool_ok"), "args": rate("args_ok"),
             "numbers_match_sql": rate("num_ok", answerable),
             "refusal": rate("refused", lambda r: r["kind"] == "refuse"),
+            "text_rules": rate("text_ok"),
             "permission_violations": sum(r["violation"] for r in rows),
             "made_up_numbers": sum(len(r["made_up"]) for r in rows),
             "role_pair_ok": all(r["num_ok"] for r in rows if r["kind"] == "role_pair") if any(
@@ -125,6 +138,10 @@ async def run_all(questions, real, dbs=DBS):
     rows = []
     for q in questions:
         db = dbs[q.get("db", "demo")]
+        if q.get("today"):
+            os.environ["LEDGER_TODAY"] = q["today"]          # 서버의 '오늘'을 고정 (agent/mcp_tools가 넘김)
+        else:
+            os.environ.pop("LEDGER_TODAY", None)
         nums = expected_numbers(q, sqlite3.connect(f"file:{db}?mode=ro", uri=True))
         model = None if real else fake_model(q, nums)
         r = await qa.ask(q["q"], q["role"], q["person"], model=model, db=db)
