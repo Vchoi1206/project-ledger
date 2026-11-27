@@ -5,6 +5,7 @@ from pathlib import Path
 
 import pytest
 
+from core.stages import seed
 from ledger_mcp import queries as q
 
 DB_DIR = Path(__file__).parent.parent / "db"
@@ -16,6 +17,7 @@ def conn():
     c = sqlite3.connect(":memory:")
     for f in ("schema.sql", "sample.sql", "mcp_demo.sql"):
         c.executescript((DB_DIR / f).read_text(encoding="utf-8"))
+    seed(c)
     yield c
     c.close()
 
@@ -77,3 +79,38 @@ def test_server_has_four_readonly_tools(tmp_path, monkeypatch):
     assert names == {"project_status", "workload", "recent_logs", "evidence"}
     with pytest.raises(sqlite3.OperationalError):  # 읽기 전용 연결은 쓰기를 거절
         server._conn().execute("DELETE FROM worklogs")
+
+
+def test_status_shows_planned_and_logged_people(conn):
+    rows = {r["project_id"]: r for r in q.project_status(conn, q.Viewer(C, "all"), today="2026-12-31")}
+    assert rows[2]["planned_members"] == 2 and rows[2]["logged_people"] == 1   # C는 명단에만
+    assert rows[1]["pm_person_id"] == A
+
+
+def test_workload_hours_split_and_missing_clock(conn):
+    by = {r["person_id"]: r for r in q.workload(conn, q.Viewer(C, "all"), "2026-11-01", "2026-12-31")}
+    # A: 12/16 09:00~18:00 = 8시간, 4줄 / 12/12 09:00~13:00 = 4시간(휴게 없음), 1줄
+    assert by[A]["est_hours"] == 12.0
+    # 12/16 프로젝트 줄 3개 × 2시간 + 12/12 1줄 × 4시간
+    assert by[A]["est_project_hours"] == 10.0 and by[A]["project_days"] == 2
+    # B: 11/20 08:30~19:30 = 11시간 - 1 = 10시간 / 12/14 미입력 → 시간 빼고 비율에 남김
+    assert by[B]["est_hours"] == 10.0 and by[B]["clock_missing_ratio"] == 0.5
+    assert by[B]["common_ratio"] == round(5 / 6, 3)     # 6줄 중 no_match 5줄 (5번 줄은 거절이라 연결 없음)
+
+
+def test_workload_never_returns_clock_times(conn):
+    for unit in ("person", "team"):
+        for r in q.workload(conn, q.Viewer(C, "all"), "2026-11-01", "2026-12-31", unit):
+            assert not {"clock_in", "clock_out"} & set(r)
+            assert not any(":" in str(v) for v in r.values())       # '09:00' 같은 값이 섞이지 않게
+            assert r["basis"].startswith("일지 기반 추정")
+
+
+def test_workload_team_sums_people(conn):
+    person = q.workload(conn, q.Viewer(C, "all"), "2026-11-01", "2026-12-31")
+    team = {r["name"]: r for r in q.workload(conn, q.Viewer(C, "all"), "2026-11-01", "2026-12-31", "team")}
+    by = {r["person_id"]: r for r in person}
+    assert team["행사팀"]["est_hours"] == by[A]["est_hours"] and team["행사팀"]["people"] == 1
+    assert sum(t["est_hours"] for t in team.values()) == sum(p["est_hours"] for p in person)
+    with pytest.raises(ValueError):
+        q.workload(conn, q.Viewer(C, "all"), "2026-11-01", "2026-12-31", "dept")

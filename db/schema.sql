@@ -34,6 +34,8 @@ CREATE TABLE worklogs (
     person_id   INTEGER NOT NULL REFERENCES persons(person_id),
     work_date   TEXT NOT NULL,                        -- [수정] INTEGER → TEXT ('2026-01-05')
     raw_text    TEXT NOT NULL,                        -- [수정] text → raw_text (원문 통째로)
+    clock_in    TEXT,                                 -- [추가] 출근 'HH:MM' (일지 봇 입력, 비어 있으면 미입력). 도구 결과에 내보내지 않음
+    clock_out   TEXT,                                 -- [추가] 퇴근 'HH:MM'. 투입 시간 추정에만 쓴다 (ADR 009)
     created_at  TEXT NOT NULL DEFAULT (datetime('now'))  -- [수정] 끝의 마침표 삭제
 );
 
@@ -65,7 +67,7 @@ CREATE TABLE projects (
     type_code      TEXT NOT NULL REFERENCES project_types(type_code),
     start_date     TEXT NOT NULL,
     end_date       TEXT CHECK (end_date IS NULL OR end_date >= start_date),  -- [추가] 비어있으면 진행중
-    project_pm     INTEGER REFERENCES persons(person_id),
+    -- [삭제] project_pm: PM은 project_members.role='pm' 한 곳에만 둔다 (ADR 010)
     created_by     INTEGER NOT NULL REFERENCES persons(person_id),  -- 코드가 반드시 넣음
     created_at     TEXT NOT NULL DEFAULT (datetime('now'))
 );
@@ -88,4 +90,29 @@ CREATE TABLE item_links (
     confirmed_by  INTEGER REFERENCES persons(person_id),  -- 사람이 확정/거절했을 때만
     created_at    TEXT NOT NULL DEFAULT (datetime('now')),
     UNIQUE (item_id, project_id)                          -- 같은 줄을 같은 프로젝트에 두 번 연결 금지
+);
+
+-- [추가] 프로젝트 참여 명단 (ADR 010). PM도 여기서 role='pm'. 기간이 있어 중간 합류·교체를 담는다
+CREATE TABLE project_members (
+    project_id  INTEGER NOT NULL REFERENCES projects(project_id),
+    person_id   INTEGER NOT NULL REFERENCES persons(person_id),
+    role        TEXT NOT NULL CHECK (role IN ('pm', 'member')),
+    start_date  TEXT NOT NULL,
+    end_date    TEXT CHECK (end_date IS NULL OR end_date >= start_date),
+    PRIMARY KEY (project_id, person_id, start_date)
+);
+
+-- [추가] 유형별 진행 단계와 감지 표현 (R-08, ADR 008). 값은 core/stages.py가 넣는다
+CREATE TABLE stages (
+    stage_id    INTEGER PRIMARY KEY,
+    type_code   TEXT NOT NULL REFERENCES project_types(type_code),
+    step_order  INTEGER NOT NULL,
+    name        TEXT NOT NULL,
+    UNIQUE (type_code, step_order)
+);
+
+CREATE TABLE stage_keywords (
+    stage_id  INTEGER NOT NULL REFERENCES stages(stage_id),
+    keyword   TEXT NOT NULL,
+    UNIQUE (stage_id, keyword)
 );

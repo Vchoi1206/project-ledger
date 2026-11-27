@@ -70,6 +70,47 @@ PROJECT_TASKS = {
                 ("편집 회의", "meeting"), ("사진 선정", "production"), ("구술 채록", "production"),
                 ("진행 보고", "report"), ("업체 미팅", "meeting")],
 }
+# 진행 단계별 업무 (R-08, core/stages.py 키워드를 하나씩 담는다). 프로젝트 기간을 단계 수로 나눠 그 시기의 단계에서 고른다
+STAGE_TASKS = {
+    "event": [[("기획안 작성", "planning"), ("연사 섭외", "admin")],
+              [("준비 회의", "meeting"), ("제작물 시안 수정", "production"), ("초청장 발송", "admin")],
+              [("리허설 진행", "event_ops")],
+              [("행사 당일 현장 운영", "event_ops"), ("본행사 진행", "event_ops")],
+              [("결과 보고서 작성", "report"), ("정산 서류 정리", "admin")]],
+    "regular": [[("대본 작성", "planning"), ("출연진 섭외", "admin"), ("기획 회의", "meeting")],
+                [("촬영", "production"), ("편집본 검토", "production"), ("연습 진행", "event_ops")],
+                [("본편 업로드", "promotion"), ("공연 진행", "event_ops"), ("개막 행사 운영", "event_ops")],
+                [("정산 서류 정리", "admin"), ("결과 공유", "report")]],
+    "special": [[("구성안 작성", "planning")],
+                [("인터뷰 진행", "production"), ("자료 수집", "study"), ("아카이브 목록 정리", "admin")],
+                [("영상 편집", "production"), ("원고 집필", "production"), ("현장 촬영", "production")],
+                [("원고 교정", "production"), ("최종본 검수", "production")],
+                [("결과물 발간", "promotion"), ("온라인 공개", "promotion"), ("시사회 상영", "event_ops")]],
+    "urgent": [[("긴급 회의", "meeting"), ("업무 착수 보고", "report")],
+               [("안내문 배포", "promotion"), ("현장 운영", "event_ops"), ("민원 대응", "admin")],
+               [("종료 보고 작성", "report")]],
+}
+# 정기 사업은 시리즈마다 일이 다르다 (다큐에 "개막 행사"가 나오지 않게). 키워드는 regular 단계 그대로
+REGULAR_SERIES_TASKS = {
+    "정기 공연": [[("출연진 섭외", "admin"), ("기획 회의", "meeting")], [("연습 진행", "event_ops")],
+              [("공연 진행", "event_ops")], [("정산 서류 정리", "admin"), ("결과 공유", "report")]],
+    "기획 전시": [[("기획 회의", "meeting"), ("작가 섭외", "admin")],
+              [("작품 촬영", "production"), ("도록 편집", "production")],
+              [("개막 행사 운영", "event_ops")], [("정산 서류 정리", "admin"), ("결과 공유", "report")]],
+    "다큐 시리즈": [[("대본 작성", "planning"), ("출연진 섭외", "admin")],
+               [("촬영", "production"), ("편집본 검토", "production")],
+               [("본편 업로드", "promotion")], [("결과 공유", "report"), ("정산 서류 정리", "admin")]],
+}
+
+
+def stage_tasks(p, stage):
+    """프로젝트와 단계 번호 → 그 시기에 할 업무 목록"""
+    if p["type"] == "regular":
+        series = next(k for k in REGULAR_SERIES_TASKS if k in p["name"])
+        return REGULAR_SERIES_TASKS[series][stage - 1]
+    return STAGE_TASKS[p["type"]][stage - 1]
+
+
 WRAPUP_TASKS = [("결산", "admin"), ("명단 정리", "admin"), ("결과보고 작성", "report")]
 COMMON_TASKS = [  # 프로젝트 없는 공통 업무 (ADR 003)
     ("주간보고서 작성", "report"), ("월말 보고", "report"), ("직원 미팅", "meeting"),
