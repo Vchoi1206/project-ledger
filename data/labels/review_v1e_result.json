@@ -1,0 +1,417 @@
+[
+ {
+  "label_id": "2",
+  "verdict": "correct",
+  "final_project_ids": [
+   75
+  ],
+  "final_category": "event_ops"
+ },
+ {
+  "label_id": "3",
+  "verdict": "correct",
+  "final_project_ids": [],
+  "final_category": "meeting"
+ },
+ {
+  "label_id": "6",
+  "verdict": "correct",
+  "final_project_ids": [
+   59
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "7",
+  "verdict": "correct",
+  "final_project_ids": [
+   72
+  ],
+  "final_category": "report"
+ },
+ {
+  "label_id": "8",
+  "verdict": "correct",
+  "final_project_ids": [
+   36
+  ],
+  "final_category": "event_ops"
+ },
+ {
+  "label_id": "9",
+  "verdict": "correct",
+  "final_project_ids": [
+   3
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "10",
+  "verdict": "correct",
+  "final_project_ids": [
+   67
+  ],
+  "final_category": "planning"
+ },
+ {
+  "label_id": "13",
+  "verdict": "correct",
+  "final_project_ids": [
+   24
+  ],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "18",
+  "verdict": "correct",
+  "final_project_ids": [
+   73
+  ],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "19",
+  "verdict": "correct",
+  "final_project_ids": [
+   18
+  ],
+  "final_category": "event_ops"
+ },
+ {
+  "label_id": "21",
+  "verdict": "correct",
+  "final_project_ids": [
+   62
+  ],
+  "final_category": "event_ops"
+ },
+ {
+  "label_id": "22",
+  "verdict": "correct",
+  "final_project_ids": [
+   8
+  ],
+  "final_category": "planning"
+ },
+ {
+  "label_id": "23",
+  "verdict": "correct",
+  "final_project_ids": [],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "25",
+  "verdict": "correct",
+  "final_project_ids": [
+   42
+  ],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "26",
+  "verdict": "correct",
+  "final_project_ids": [
+   28
+  ],
+  "final_category": "planning"
+ },
+ {
+  "label_id": "27",
+  "verdict": "correct",
+  "final_project_ids": [],
+  "final_category": "study"
+ },
+ {
+  "label_id": "28",
+  "verdict": "correct",
+  "final_project_ids": [
+   18
+  ],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "30",
+  "verdict": "correct",
+  "final_project_ids": [
+   3
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "34",
+  "verdict": "correct",
+  "final_project_ids": [
+   2
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "36",
+  "verdict": "correct",
+  "final_project_ids": [],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "37",
+  "verdict": "correct",
+  "final_project_ids": [
+   64
+  ],
+  "final_category": "report"
+ },
+ {
+  "label_id": "38",
+  "verdict": "correct",
+  "final_project_ids": [
+   22
+  ],
+  "final_category": "report"
+ },
+ {
+  "label_id": "42",
+  "verdict": "correct",
+  "final_project_ids": [
+   30
+  ],
+  "final_category": "report"
+ },
+ {
+  "label_id": "44",
+  "verdict": "correct",
+  "final_project_ids": [
+   30,
+   38
+  ],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "45",
+  "verdict": "correct",
+  "final_project_ids": [
+   31
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "47",
+  "verdict": "correct",
+  "final_project_ids": [
+   66
+  ],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "48",
+  "verdict": "correct",
+  "final_project_ids": [
+   49
+  ],
+  "final_category": "report"
+ },
+ {
+  "label_id": "49",
+  "verdict": "correct",
+  "final_project_ids": [
+   75
+  ],
+  "final_category": "event_ops"
+ },
+ {
+  "label_id": "50",
+  "verdict": "correct",
+  "final_project_ids": [
+   27
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "51",
+  "verdict": "correct",
+  "final_project_ids": [
+   7
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "52",
+  "verdict": "correct",
+  "final_project_ids": [
+   38,
+   42
+  ],
+  "final_category": "planning"
+ },
+ {
+  "label_id": "53",
+  "verdict": "correct",
+  "final_project_ids": [
+   24
+  ],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "54",
+  "verdict": "correct",
+  "final_project_ids": [
+   10
+  ],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "56",
+  "verdict": "edit",
+  "final_project_ids": [
+   66
+  ],
+  "final_category": "event_ops",
+  "note": "섭외활동은 행사운영에 좀더 가까움"
+ },
+ {
+  "label_id": "57",
+  "verdict": "correct",
+  "final_project_ids": [],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "59",
+  "verdict": "correct",
+  "final_project_ids": [
+   59
+  ],
+  "final_category": "planning"
+ },
+ {
+  "label_id": "63",
+  "verdict": "correct",
+  "final_project_ids": [
+   69,
+   71
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "64",
+  "verdict": "correct",
+  "final_project_ids": [
+   28
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "65",
+  "verdict": "correct",
+  "final_project_ids": [],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "70",
+  "verdict": "correct",
+  "final_project_ids": [
+   53
+  ],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "72",
+  "verdict": "correct",
+  "final_project_ids": [],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "73",
+  "verdict": "correct",
+  "final_project_ids": [],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "77",
+  "verdict": "correct",
+  "final_project_ids": [
+   42
+  ],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "79",
+  "verdict": "correct",
+  "final_project_ids": [
+   11
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "80",
+  "verdict": "correct",
+  "final_project_ids": [
+   40
+  ],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "81",
+  "verdict": "correct",
+  "final_project_ids": [
+   28
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "84",
+  "verdict": "correct",
+  "final_project_ids": [
+   23
+  ],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "87",
+  "verdict": "correct",
+  "final_project_ids": [
+   23
+  ],
+  "final_category": "event_ops"
+ },
+ {
+  "label_id": "88",
+  "verdict": "correct",
+  "final_project_ids": [],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "90",
+  "verdict": "correct",
+  "final_project_ids": [],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "91",
+  "verdict": "edit",
+  "final_project_ids": [],
+  "final_category": "production",
+  "note": "현장촬영 작업이 역사기록 관련은 아닌 것으로 보임"
+ },
+ {
+  "label_id": "95",
+  "verdict": "correct",
+  "final_project_ids": [
+   45
+  ],
+  "final_category": "admin"
+ },
+ {
+  "label_id": "96",
+  "verdict": "correct",
+  "final_project_ids": [
+   9
+  ],
+  "final_category": "production"
+ },
+ {
+  "label_id": "98",
+  "verdict": "correct",
+  "final_project_ids": [
+   8
+  ],
+  "final_category": "production"
+ }
+]

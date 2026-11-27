@@ -44,7 +44,11 @@ def cost_usd(model, tin, tout, batch):
     return (tin * p["input"] + tout * p["output"]) / 1e6 * (0.5 if batch else 1.0)
 
 
-def log_cost(run, model, mode, calls, tin, tout):
+def log_cost(run, model, mode, calls, tin, tout, reused=False):
+    """비용을 cost_log에 한 줄 남기고 원화로 돌려준다.
+    reused=True: 이미 기록된 일괄 처리 결과를 다시 받은 것 → 새로 청구되지 않으므로 기록하지 않고 0원"""
+    if reused:
+        return 0.0
     usd = cost_usd(model, tin, tout, mode == "batch")
     new = not COST_LOG.exists()
     with open(COST_LOG, "a", newline="", encoding="utf-8") as f:

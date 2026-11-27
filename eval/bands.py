@@ -1,5 +1,5 @@
 # AI 초안, 검토: 최다정 (2026-11-27)
-# 실행: python -m eval.bands --model gpt-6.1-terra
+# 실행: python -m eval.bands --model gpt-6.2-sol
 # 1) LLM 확신도 보정 (구간 평균으로 바꾸기, 2겹 교차로 자기 답 엿보기 방지)
 # 2) 규칙 + LLM 전체에서 경계값에 따른 자동 처리율·자동 확정 오답률 곡선 → 추천 경계값
 import argparse
@@ -55,7 +55,7 @@ def curve(points):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model", default="gpt-6.1-terra")
+    ap.add_argument("--model", default="gpt-6.2-sol")
     ap.add_argument("--max-error", type=float, default=0.01)   # 자동 확정 오답률 기준 (전체)
     ap.add_argument("--llm-max-error", type=float, default=0.03)  # LLM 줄 자동 확정 오답률 기준
     args = ap.parse_args()
