@@ -35,9 +35,10 @@
  },
  {
   "label_id": "24",
-  "verdict": "correct",
+  "verdict": "anomaly",
   "final_project_ids": [],
-  "final_category": "admin"
+  "final_category": "",
+  "anomaly_reason": "L-02(A): 정산은 전시·수료식 어느 쪽인지 일의 성격으로 못 고름 (2026-11-27 최다정 수정)"
  },
  {
   "label_id": "31",
