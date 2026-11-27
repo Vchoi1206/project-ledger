@@ -12,7 +12,7 @@ from core.rules import Matcher
 from data.generator.generate import generate
 
 LABELS = Path(__file__).resolve().parents[1] / "data/labels"
-AUTO_ANOMALY = {"34", "36", "43"}
+AUTO_ANOMALY: set[str] = set()   # 2026-11-27 표본을 새로 뽑아 옛 번호는 무효
 
 
 def ids(s):
