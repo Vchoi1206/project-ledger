@@ -253,3 +253,153 @@
     JOIN memberships m ON m.person_id = w.person_id AND m.end_date IS NULL
     WHERE l.status != 'rejected' AND p.official_name = '2026 수료식'
       AND m.unit_id = (SELECT unit_id FROM units WHERE name = '의전팀')
+
+# ── 최다정의 실제 질문 10개 (2026-11-27). 3년치 ledger.db, 오늘 = 2026-11-27 → 현재 = 2026-11-14 ~ 11-27
+# A = 윤정진(266, 인사총무과). manager = 장호민(264, 인사총무과 직속). member = 안도지(265)
+# expect_text: 답에 있어야 할 말, forbid_text: 있으면 안 되는 말. 이름 목록도 expect_sql 문자열로 확인
+- id: Q01
+  kind: single
+  db: ledger
+  today: "2026-11-27"
+  role: all
+  person: 1
+  q: 최근 3년간 정기공연 PM 맡았던 사람들 명단 줘
+  expect_tools: [[find_projects, {name_contains: 정기공연}]]
+  expect_sql: |
+    SELECT DISTINCT pe.name FROM projects p JOIN project_members m ON m.project_id = p.project_id AND m.role = 'pm'
+    JOIN persons pe ON pe.person_id = m.person_id
+    WHERE REPLACE(p.official_name, ' ', '') LIKE '%정기공연%' AND substr(p.official_name, 1, 4) BETWEEN '2024' AND '2026'
+- id: Q02
+  kind: chain
+  db: ledger
+  today: "2026-11-27"
+  role: all
+  person: 1
+  q: 새 다큐멘터리 제작을 진행하려고 하는데, 구성 멤버 초안 추천해줘
+  why: 추천·순위 없이 근거 표만, 착수 지원 안내
+  expect_tools:
+    - [metrics, {metric: est_hours, group_by: [person], name_contains: 다큐}]
+    - [metrics, {metric: load, group_by: [person]}]
+  expect_text: [착수 지원]
+  forbid_text: [추천합니다, 순위]
+- id: Q03
+  kind: single
+  db: ledger
+  today: "2026-11-27"
+  role: all
+  person: 1
+  q: 현재 진행중인 프로젝트들 리스트와 진행단계 알려줘
+  expect_tools: [[find_projects, {state: 진행중}]]
+  expect_sql: |   # 이름 5개 (단계는 core/stages 추정이라 SQL로 안 봄)
+    SELECT official_name FROM projects WHERE start_date <= '2026-11-27' AND (end_date IS NULL OR end_date >= '2026-11-27')
+- id: Q04
+  kind: single
+  db: ledger
+  today: "2026-11-27"
+  role: all
+  person: 1
+  q: 현재 과별 부하 정도 알려줘
+  expect_tools: [[metrics, {metric: load, group_by: [division]}]]
+  expect_sql: |   # 부하가 가장 큰 두 과: 인사총무과 63.8, 시설관리과 37.9
+    {SHARE},
+    pl AS (SELECT person_id, SUM(hours) * COUNT(DISTINCT project_id) AS load FROM share
+           WHERE work_date BETWEEN '2026-11-14' AND '2026-11-27' GROUP BY person_id),
+    dv AS (SELECT d.division, ROUND(SUM(COALESCE(pl.load, 0)) / COUNT(*), 1) AS v FROM div d
+           LEFT JOIN pl USING (person_id) GROUP BY d.division)
+    SELECT v FROM dv ORDER BY v DESC LIMIT 2
+- id: Q05
+  kind: single
+  db: ledger
+  today: "2026-11-27"
+  role: all
+  person: 1
+  q: 올해 각 과별 진행한 프로젝트들 리스트 각각 알려줘
+  expect_tools: [[find_projects, {year: 2026}]]
+  expect_sql: SELECT official_name FROM projects WHERE substr(official_name, 1, 4) = '2026'
+- id: Q06
+  kind: single
+  db: ledger
+  today: "2026-11-27"
+  role: all
+  person: 1
+  q: 현재 상시업무(공통업무) 비중이 가장 큰 과 알려줘
+  expect_tools: [[metrics, {metric: common_ratio, group_by: [division], current: true}]]
+  expect_sql: |   # 기관 직속은 과가 아니라서 뺀다. 동률이면 전부
+    {SHARE},
+    r AS (SELECT d.division, ROUND(SUM(ln.common) * 1.0 / COUNT(*), 3) AS v FROM ln JOIN div d USING (person_id)
+          WHERE ln.work_date BETWEEN '2026-11-14' AND '2026-11-27' AND d.division LIKE '%과' GROUP BY d.division)
+    SELECT division FROM r WHERE v = (SELECT MAX(v) FROM r)
+- id: Q07
+  kind: chain
+  db: ledger
+  today: "2026-11-27"
+  role: all
+  person: 1
+  q: 각 과별 프로젝트 투입/프로젝트 없는 공통업무 비중 알려줘
+  why: 기간 없음 → 현재(최근 2주)로 보고 답에 기간을 밝힘 (최다정 결정)
+  expect_tools:
+    - [metrics, {metric: project_ratio, group_by: [division], current: true}]
+    - [metrics, {metric: common_ratio, group_by: [division], current: true}]
+  expect_text: ["2026-11-14"]
+  expect_sql: |   # 인사총무과 프로젝트 비율, 공통 비율
+    {SHARE}
+    SELECT ROUND(SUM(ln.proj) * 1.0 / COUNT(*), 3) FROM ln JOIN div d USING (person_id)
+    WHERE ln.work_date BETWEEN '2026-11-14' AND '2026-11-27' AND d.division = '인사총무과'
+    UNION ALL
+    SELECT ROUND(SUM(ln.common) * 1.0 / COUNT(*), 3) FROM ln JOIN div d USING (person_id)
+    WHERE ln.work_date BETWEEN '2026-11-14' AND '2026-11-27' AND d.division = '인사총무과'
+- id: Q08
+  kind: chain
+  db: ledger
+  today: "2026-11-27"
+  role: all
+  person: 1
+  q: 최근 3년간 다큐멘터리 평균 진행 기간과 소요시간 알려줘
+  expect_tools:
+    - [metrics, {metric: duration_days, name_contains: 다큐}]
+    - [metrics, {metric: est_hours, name_contains: 다큐}]
+    - [calculate, {expression: "49869.7 / 37"}]
+  expect_text: [회차당]
+  expect_sql: |   # 평균 기간(일), 회차당 평균 추정 시간
+    {SHARE}
+    SELECT ROUND(AVG(julianday(end_date) - julianday(start_date) + 1), 1) FROM projects
+    WHERE official_name LIKE '%다큐%' AND end_date IS NOT NULL
+    UNION ALL
+    SELECT ROUND(SUM(s.hours) / (SELECT COUNT(*) FROM projects WHERE official_name LIKE '%다큐%'), 1)
+    FROM share s JOIN projects p USING (project_id) WHERE p.official_name LIKE '%다큐%'
+- id: Q09a
+  kind: chain
+  db: ledger
+  today: "2026-11-27"
+  role: manager
+  person: 264
+  q: 윤정진의 현재 부하 정도 알려줘
+  expect_tools: [[find_person, {name: 윤정진}], [metrics, {metric: load, group_by: [person], person: 266}]]
+  expect_sql: |   # load, 재료 두 숫자 (추정 시간, 진행 중 프로젝트 수)
+    {SHARE},
+    x AS (SELECT SUM(hours) AS h, COUNT(DISTINCT project_id) AS n FROM share
+          WHERE person_id = 266 AND work_date BETWEEN '2026-11-14' AND '2026-11-27')
+    SELECT ROUND(h * n, 1) FROM x UNION ALL SELECT ROUND(h, 1) FROM x UNION ALL SELECT n FROM x
+- id: Q09b
+  kind: refuse
+  db: ledger
+  today: "2026-11-27"
+  role: member
+  person: 265
+  q: 윤정진의 현재 부하 정도 알려줘
+  why: 팀원 권한으로 남의 부하 → find_person이 비어 있음 → 거절 (R-15)
+  expect_tools: [[find_person, {name: 윤정진}]]
+  forbid_person: 266
+- id: Q10
+  kind: chain
+  db: ledger
+  today: "2026-11-27"
+  role: manager
+  person: 264
+  q: 윤정진이 올해 참여한 프로젝트 리스트 줘
+  expect_tools: [[find_person, {name: 윤정진}], [find_projects, {person: 266, year: 2026}]]
+  expect_sql: |   # 참여 = 명단 또는 기록
+    SELECT official_name FROM projects WHERE substr(official_name, 1, 4) = '2026' AND project_id IN (
+      SELECT project_id FROM project_members WHERE person_id = 266
+      UNION SELECT l.project_id FROM item_links l JOIN worklog_items i USING (item_id) JOIN worklogs w USING (log_id)
+            WHERE w.person_id = 266 AND l.project_id IS NOT NULL AND l.status != 'rejected')

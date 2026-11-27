@@ -7,7 +7,8 @@ from datetime import date
 
 from mcp.server.mcpserver import MCPServer
 
-from ledger_mcp import calc, prepare_db
+from ledger_mcp import calc, org, prepare_db
+from ledger_mcp import projects as pj
 from ledger_mcp import metrics as m
 from ledger_mcp import queries as q
 
@@ -73,21 +74,50 @@ def evidence(project_id: int) -> list[dict]:
 
 
 @mcp.tool()
+def find_person(name: str) -> list[dict]:
+    """이름 → person_id 후보. 지금 권한으로 볼 수 있는 사람만 나온다.
+    돌려주는 것: person_id, 이름, 현재 소속, 과. 동명이인이면 후보가 여러 명 → 질문한 사람에게 누구인지 되묻는다.
+    결과가 비면 '없거나 권한 밖'이다. 다른 이름으로 다시 찾거나 추측하지 말 것.
+    언제: "A의 부하", "A가 참여한 프로젝트"처럼 사람 이름이 나올 때 가장 먼저."""
+    with _conn() as c:
+        return org.find_person(c, _viewer(), name)
+
+
+@mcp.tool()
+def find_projects(name_contains: str | None = None, type_code: str | None = None, year: int | None = None,
+                  division: str | None = None, person: int | None = None, state: str | None = None) -> list[dict]:
+    """프로젝트 목록: 이름, PM, 시작·끝 날짜, 기간 일수, 상태(진행중/종료/예정), 담당 과, 추정 진행 단계.
+    조건: name_contains(이름 일부, 띄어쓰기 무시), type_code, year(이름 앞 연도), division(담당 과 = PM의 시작일 소속 과),
+      person(person_id: 명단에 있거나 기록한 프로젝트, participation에 근거 표시), state.
+    언제: "진행 중 프로젝트와 단계", "올해 과별 프로젝트", "정기공연 PM 명단", "A가 올해 참여한 프로젝트"
+    먼저 부를 도구: 사람 이름이 있으면 find_person으로 person_id를 먼저.
+    쓰면 안 되는 경우: 시간·인원·비율 같은 숫자 집계 → metrics. 목록을 세서 개수를 만들지 말 것 (metrics의 projects 사용)."""
+    with _conn() as c:
+        return pj.find_projects(c, _viewer(), name_contains, type_code, year, division, person, state)
+
+
+@mcp.tool()
 def metrics(metric: str, group_by: list[str] = [], start: str | None = None, end: str | None = None,
-            name_contains: str | None = None, type_code: str | None = None, year: int | None = None,
-            team: str | None = None) -> list[dict]:
+            current: bool = False, name_contains: str | None = None, type_code: str | None = None,
+            year: int | None = None, year_from: int | None = None, team: str | None = None,
+            division: str | None = None, person: int | None = None) -> list[dict]:
     """정의가 고정된 지표를 원하는 묶음으로 조회한다. 정의: docs/지표정의.md. 전부 "일지 기반 추정".
-    metric: est_hours(추정 투입 시간) / logged_people(실제 기록 인원) / planned_members(명단 인원)
-      / lines(업무 줄 수) / work_days(투입 일수: 사람×날짜) / common_ratio(공통 업무 비율)
-    group_by: project / team / person / month / category / project_type 중 최대 2개. 비우면 전체 합계.
-    조건: start·end(YYYY-MM-DD, 기록 날짜), name_contains(프로젝트 이름 일부), type_code, year(프로젝트 이름 앞 연도), team(팀 이름).
-    언제: "수료식 해마다 인원 변동", "정기 공연 평균 시간", "팀별 월간 회의 줄 수" 같은 비교·추이·조합 질문.
-      평균·차이·비율은 이 결과 숫자를 calculate에 넣어 계산한다.
-    먼저 부를 도구: 없음. 프로젝트 이름을 모르면 project_status로 이름을 확인.
-    쓰면 안 되는 경우: 출퇴근 시각·근태 확인. 원문 확인 → recent_logs / evidence.
-      planned_members는 group_by가 project/project_type일 때만, common_ratio는 프로젝트 묶음·조건 없이만."""
+    metric: est_hours(추정 투입 시간) / load(부하 = 프로젝트 추정 시간 × 진행 중 프로젝트 수, 재료 두 숫자 같이)
+      / duration_days(프로젝트 기간 일수 평균) / common_ratio(공통 업무 비율) / project_ratio(프로젝트 줄 비율)
+      / logged_people(실제 기록 인원) / planned_members(명단 인원) / lines(업무 줄 수) / work_days(투입 일수)
+    group_by: project / division(과) / team / person / month / category / project_type 중 최대 2개. 비우면 전체.
+      load는 person 또는 division 하나, duration_days는 없음/project/division.
+    조건: current=true(현재 = 최근 2주. load는 기본값), start·end(YYYY-MM-DD), name_contains(띄어쓰기 무시),
+      type_code, year, year_from(이름 앞 연도 이상), team, division, person(person_id).
+    프로젝트 묶음·조건이 있으면 결과에 projects(프로젝트 수)가 같이 나온다 → 평균은 calculate(합 / projects).
+    언제: 과별 부하·공통 업무 비중, 다큐 평균 기간·시간, 수료식 인원 변동 같은 비교·평균·추이 질문.
+    먼저 부를 도구: 사람 이름이면 find_person. 프로젝트 이름을 모르면 find_projects.
+    쓰면 안 되는 경우: 출퇴근 시각·근태. 목록 → find_projects. 원문 → recent_logs / evidence."""
     f = {k: v for k, v in dict(start=start, end=end, name_contains=name_contains, type_code=type_code,
-                                year=year, team=team).items() if v is not None}
+                                year=year, year_from=year_from, team=team, division=division,
+                                person=person).items() if v is not None}
+    if current:
+        f["current"] = True
     with _conn() as c:
         return m.metrics(c, _viewer(), metric, group_by, **f)
 

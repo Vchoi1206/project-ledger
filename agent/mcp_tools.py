@@ -19,6 +19,8 @@ PASS_ENV = ("PATH", "PYTHONPATH", "HOME", "LANG", "LC_ALL", "TMPDIR", "SYSTEMROO
 def server_env(role, person_id, db=None):
     env = {k: os.environ[k] for k in PASS_ENV if k in os.environ}
     env |= {"LEDGER_ROLE": role, "LEDGER_PERSON_ID": str(person_id)}
+    if os.environ.get("LEDGER_TODAY"):
+        env["LEDGER_TODAY"] = os.environ["LEDGER_TODAY"]        # 평가·테스트에서 '오늘' 고정
     if db or os.environ.get("LEDGER_DB"):
         env["LEDGER_DB"] = str(db or os.environ["LEDGER_DB"])
     return env
