@@ -1,0 +1,300 @@
+{"i": 0, "line": "작년도 전직원 상반기 워크숍숍 명단 정리", "date": "2025-12-17", "gold": [24], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.99, "ok": false, "modifiers": "relative;typo", "kind": "alias"}
+{"i": 1, "line": "지출 결의", "date": "2025-03-03", "gold": [31], "gold_cat": "admin", "pred": [31], "cat": "admin", "conf": 0.94, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 2, "line": "계약 서류 정리", "date": "2025-08-11", "gold": [32], "gold_cat": "admin", "pred": [32], "cat": "admin", "conf": 0.96, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 3, "line": "결과보고 작성", "date": "2026-01-07", "gold": [31], "gold_cat": "report", "pred": [], "cat": "report", "conf": 0.87, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 4, "line": "보도자료 배포", "date": "2026-07-15", "gold": [72], "gold_cat": "promotion", "pred": [72], "cat": "promotion", "conf": 0.55, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 5, "line": "결산", "date": "2025-01-17", "gold": [3], "gold_cat": "admin", "pred": [3], "cat": "admin", "conf": 0.48, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 6, "line": "결과보고 작성", "date": "2026-01-08", "gold": [31], "gold_cat": "report", "pred": [], "cat": "report", "conf": 0.94, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 7, "line": "시안 수정", "date": "2024-08-09", "gold": [18], "gold_cat": "production", "pred": [18], "cat": "production", "conf": 0.58, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 8, "line": "결산", "date": "2026-07-08", "gold": [71], "gold_cat": "admin", "pred": [71], "cat": "admin", "conf": 0.78, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 9, "line": "2025 AI 콘퍼런스·장비 관리 공통 장소 답사", "date": "2025-07-21", "gold": [30, 46], "gold_cat": "event_ops", "pred": [30, 46], "cat": "planning", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 10, "line": "2026 교류 국제 포럼·회계 처리 공통 명단 정리", "date": "2026-07-10", "gold": [58, 71], "gold_cat": "admin", "pred": [58, 71], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 11, "line": "민원 응대·2025 전직원 하반기 연수 공통 민원 접수", "date": "2025-11-07", "gold": [41, 50], "gold_cat": "admin", "pred": [41, 50], "cat": "admin", "conf": 0.88, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 12, "line": "대응 계획 수립", "date": "2025-02-17", "gold": [42], "gold_cat": "planning", "pred": [42], "cat": "planning", "conf": 0.78, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 13, "line": "결산", "date": "2025-01-10", "gold": [1], "gold_cat": "admin", "pred": [1], "cat": "admin", "conf": 0.45, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 14, "line": "하반기워크·2026회계 처리 공통 준비 회의", "date": "2026-12-08", "gold": [58, 77], "gold_cat": "meeting", "pred": [58, 77], "cat": "meeting", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 15, "line": "AI컨·[장비 관리] 공통 준비 회의", "date": "2024-07-30", "gold": [6, 18], "gold_cat": "meeting", "pred": [6, 18], "cat": "meeting", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 16, "line": "복구 지원·2024 강사 교육 관리 공통 긴급 회의", "date": "2024-08-07", "gold": [9, 19], "gold_cat": "meeting", "pred": [9, 19], "cat": "meeting", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 17, "line": "[뉴스레터 발행]·2025보도자료 발ㅎ 공통 결과보고 작성", "date": "2025-01-13", "gold": [16, 28], "gold_cat": "report", "pred": [16, 28], "cat": "report", "conf": 0.95, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "alias"}
+{"i": 18, "line": "4기 시민 교육 과정·2025 예산 추경 처리 공통 이벤트 공지", "date": "2025-06-02", "gold": [43, 45], "gold_cat": "promotion", "pred": [43, 45], "cat": "promotion", "conf": 0.94, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 19, "line": "결과보고 작성", "date": "2025-01-10", "gold": [10], "gold_cat": "report", "pred": [], "cat": "report", "conf": 0.82, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 20, "line": "포스터 디자인", "date": "2024-10-24", "gold": [22], "gold_cat": "production", "pred": [22], "cat": "production", "conf": 0.65, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 21, "line": "[객석 서비스 운영]·2026객석 서비스 운영 공통 결과보고 작성", "date": "2026-01-21", "gold": [36, 63], "gold_cat": "report", "pred": [63], "cat": "report", "conf": 0.98, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 22, "line": "[계약 관리]·2025계약 관ㄹ 공통 결산", "date": "2025-01-07", "gold": [8, 32], "gold_cat": "admin", "pred": [32], "cat": "admin", "conf": 0.9, "ok": false, "modifiers": "wrapup;multi;typo", "kind": "alias"}
+{"i": 23, "line": "관객 안내", "date": "2024-09-05", "gold": [12], "gold_cat": "event_ops", "pred": [12], "cat": "event_ops", "conf": 0.78, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 24, "line": "결과보고 작성", "date": "2026-11-09", "gold": [74], "gold_cat": "report", "pred": [74], "cat": "report", "conf": 0.83, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 25, "line": "명단 확정", "date": "2024-04-17", "gold": [17], "gold_cat": "admin", "pred": [17], "cat": "admin", "conf": 0.65, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 26, "line": "장소 답사", "date": "2025-02-03", "gold": [24], "gold_cat": "event_ops", "pred": [24], "cat": "event_ops", "conf": 0.87, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 27, "line": "장비 대여 처리", "date": "2024-12-04", "gold": [6], "gold_cat": "admin", "pred": [6], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 28, "line": "상반기워크·장비 관리 공통 예산안 짜기", "date": "2026-02-19", "gold": [51, 57], "gold_cat": "planning", "pred": [51, 57], "cat": "planning", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 29, "line": "명단 정리", "date": "2026-09-03", "gold": [73], "gold_cat": "admin", "pred": [73], "cat": "admin", "conf": 0.58, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 30, "line": "시설 점검·2025 전직원 상반기 워크샵 공통 정기 점검", "date": "2025-02-20", "gold": [24, 29], "gold_cat": "admin", "pred": [24, 29], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 31, "line": "물품 구매 요청", "date": "2026-06-08", "gold": [64], "gold_cat": "admin", "pred": [64], "cat": "admin", "conf": 0.87, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 32, "line": "계약 관리·2026시민 교육 과ㅈ 공통 업체 협의", "date": "2026-05-13", "gold": [59, 69], "gold_cat": "meeting", "pred": [59, 69], "cat": "meeting", "conf": 0.97, "ok": true, "modifiers": "multi;typo", "kind": "alias"}
+{"i": 33, "line": "수리 접수", "date": "2025-07-30", "gold": [30], "gold_cat": "admin", "pred": [30], "cat": "admin", "conf": 0.88, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 34, "line": "디자인 지원·디자인 지원 공통 결산", "date": "2025-01-03", "gold": [2, 26], "gold_cat": "admin", "pred": [2, 26], "cat": "admin", "conf": 0.82, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 35, "line": "결산", "date": "2026-01-01", "gold": [40], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.72, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 36, "line": "요청 건 처리", "date": "2024-12-03", "gold": [2], "gold_cat": "admin", "pred": [2], "cat": "admin", "conf": 0.4, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 37, "line": "디자인 지원·[디자인 지원] 공통 결산", "date": "2025-01-21", "gold": [2, 26], "gold_cat": "admin", "pred": [2], "cat": "admin", "conf": 0.97, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 38, "line": "시민교육·[회계 처리] 공통 현장 세팅", "date": "2026-04-07", "gold": [58, 69], "gold_cat": "event_ops", "pred": [58, 69], "cat": "event_ops", "conf": 0.94, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 39, "line": "계약 검토", "date": "2026-06-18", "gold": [59], "gold_cat": "admin", "pred": [59], "cat": "admin", "conf": 0.97, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 40, "line": "결산", "date": "2024-09-09", "gold": [19], "gold_cat": "admin", "pred": [19], "cat": "admin", "conf": 0.92, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 41, "line": "기획안 작성", "date": "2026-12-23", "gold": [78], "gold_cat": "planning", "pred": [78], "cat": "planning", "conf": 0.55, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 42, "line": "전직원 상반기 워크숍·장비 관ㄹ 공통 명단 정리", "date": "2026-02-25", "gold": [51, 57], "gold_cat": "admin", "pred": [51, 57], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "alias"}
+{"i": 43, "line": "업체 협의", "date": "2025-10-14", "gold": [32], "gold_cat": "meeting", "pred": [32], "cat": "meeting", "conf": 0.52, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 44, "line": "AI컨·시설 점검 공통 식순 확정", "date": "2026-09-28", "gold": [56, 72], "gold_cat": "planning", "pred": [56, 72], "cat": "planning", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 45, "line": "결산", "date": "2026-01-06", "gold": [39], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.67, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 46, "line": "2025 40주년 기념 행사·[디자자인 지원] 공통 포스터 디자인", "date": "2025-05-19", "gold": [26, 44], "gold_cat": "production", "pred": [26, 44], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "multi;typo", "kind": "alias"}
+{"i": 47, "line": "결과보고 작성", "date": "2026-01-12", "gold": [39], "gold_cat": "report", "pred": [], "cat": "report", "conf": 0.78, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 48, "line": "시설 점검·[시설 점검] 공통 결산", "date": "2025-01-13", "gold": [5, 29], "gold_cat": "admin", "pred": [5], "cat": "admin", "conf": 0.97, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 49, "line": "결과보고 작성", "date": "2025-12-30", "gold": [49], "gold_cat": "report", "pred": [49], "cat": "report", "conf": 0.78, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 50, "line": "2024 수료 행사·설 점검 공통 장소 답사", "date": "2024-12-03", "gold": [5, 22], "gold_cat": "event_ops", "pred": [5, 22], "cat": "planning", "conf": 0.88, "ok": true, "modifiers": "multi;typo", "kind": "alias"}
+{"i": 51, "line": "지출 결의", "date": "2026-11-18", "gold": [58], "gold_cat": "admin", "pred": [58], "cat": "admin", "conf": 0.97, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 52, "line": "리허설 진행", "date": "2024-10-02", "gold": [18], "gold_cat": "event_ops", "pred": [18], "cat": "event_ops", "conf": 0.87, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 53, "line": "점검표 작성", "date": "2024-09-18", "gold": [5], "gold_cat": "admin", "pred": [5], "cat": "admin", "conf": 0.78, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 54, "line": "강사 교육 관ㄹ 강사료 정산", "date": "2026-12-23", "gold": [60], "gold_cat": "admin", "pred": [60], "cat": "admin", "conf": 0.97, "ok": true, "modifiers": "typo", "kind": "alias"}
+{"i": 55, "line": "[민원 응대]·민원 응대 공통 명단 정리", "date": "2026-01-15", "gold": [41, 68], "gold_cat": "admin", "pred": [41], "cat": "admin", "conf": 0.88, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 56, "line": "페이지 수정", "date": "2026-07-21", "gold": [54], "gold_cat": "production", "pred": [54], "cat": "production", "conf": 0.82, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 57, "line": "명단 정리", "date": "2026-01-01", "gold": [33], "gold_cat": "admin", "pred": [60], "cat": "admin", "conf": 0.55, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 58, "line": "수리 접수", "date": "2025-10-08", "gold": [30], "gold_cat": "admin", "pred": [30], "cat": "admin", "conf": 0.86, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 59, "line": "명단 정리", "date": "2025-01-02", "gold": [9], "gold_cat": "admin", "pred": [9], "cat": "admin", "conf": 0.72, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 60, "line": "대외 협력 관리·[대외 협력 관리] 공통 결과보고 작성", "date": "2026-01-05", "gold": [39, 66], "gold_cat": "report", "pred": [39], "cat": "report", "conf": 0.94, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 61, "line": "결과보고 작성", "date": "2026-01-19", "gold": [27], "gold_cat": "report", "pred": [], "cat": "report", "conf": 0.91, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 62, "line": "2025 전직원 상반기 연수·장비 관리 공통 결산", "date": "2025-03-04", "gold": [24, 30], "gold_cat": "admin", "pred": [24, 30], "cat": "admin", "conf": 0.91, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 63, "line": "개인정보 검·2026소장품 관리 공통 명단 정리", "date": "2026-04-14", "gold": [61, 70], "gold_cat": "admin", "pred": [61, 70], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "alias"}
+{"i": 64, "line": "예산안 짜기", "date": "2025-05-23", "gold": [43], "gold_cat": "planning", "pred": [], "cat": "admin", "conf": 0.57, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 65, "line": "[소장품 관리]·[소장품 관리] 공통 결과보고 작성", "date": "2025-01-02", "gold": [10, 34], "gold_cat": "report", "pred": [10], "cat": "report", "conf": 0.97, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 66, "line": "2025 전직원 하반기 연수·2025 수료 행사 공통 예산안 짜기", "date": "2025-11-19", "gold": [49, 50], "gold_cat": "planning", "pred": [49, 50], "cat": "planning", "conf": 0.97, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 67, "line": "현장 세팅", "date": "2024-12-20", "gold": [24], "gold_cat": "event_ops", "pred": [24], "cat": "event_ops", "conf": 0.65, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 68, "line": "물품 배부", "date": "2026-06-04", "gold": [64], "gold_cat": "admin", "pred": [64], "cat": "admin", "conf": 0.9, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 69, "line": "증빙 정리", "date": "2026-08-05", "gold": [58], "gold_cat": "admin", "pred": [58], "cat": "admin", "conf": 0.75, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 70, "line": "명단 정리", "date": "2026-01-07", "gold": [37], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.75, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 71, "line": "결산", "date": "2024-12-18", "gold": [22], "gold_cat": "admin", "pred": [22], "cat": "admin", "conf": 0.75, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 72, "line": "지표 점검", "date": "2025-05-02", "gold": [38], "gold_cat": "admin", "pred": [38], "cat": "admin", "conf": 0.91, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 73, "line": "결과보고 작성", "date": "2024-10-23", "gold": [20], "gold_cat": "report", "pred": [20], "cat": "report", "conf": 0.45, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 74, "line": "결산", "date": "2025-01-08", "gold": [7], "gold_cat": "admin", "pred": [7], "cat": "admin", "conf": 0.9, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 75, "line": "[디자인 지원]·[디자인 지원] 공통 결산", "date": "2026-01-19", "gold": [26, 53], "gold_cat": "admin", "pred": [26], "cat": "admin", "conf": 0.91, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 76, "line": "객석 점검", "date": "2024-09-18", "gold": [12], "gold_cat": "admin", "pred": [12], "cat": "event_ops", "conf": 0.75, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 77, "line": "결과보고 작성", "date": "2026-01-01", "gold": [28], "gold_cat": "report", "pred": [], "cat": "report", "conf": 0.94, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 78, "line": "명단 확정", "date": "2025-11-27", "gold": [50], "gold_cat": "admin", "pred": [49], "cat": "admin", "conf": 0.45, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 79, "line": "2026 전직원 하반기 연수·2026교육 강사 관리 공통 결산", "date": "2026-12-31", "gold": [60, 77], "gold_cat": "admin", "pred": [60, 77], "cat": "admin", "conf": 0.91, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 80, "line": "정기 점검", "date": "2026-09-21", "gold": [56], "gold_cat": "admin", "pred": [56], "cat": "other", "conf": 0.83, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 81, "line": "명단 정리", "date": "2024-10-29", "gold": [18], "gold_cat": "admin", "pred": [18], "cat": "admin", "conf": 0.72, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 82, "line": "명단 정리", "date": "2026-01-06", "gold": [29], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.78, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 83, "line": "2024 협력 대외 관리·2025홈페이지 관리 공통 명단 정리", "date": "2025-01-07", "gold": [15, 27], "gold_cat": "admin", "pred": [15, 27], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 84, "line": "결산", "date": "2025-01-13", "gold": [5], "gold_cat": "admin", "pred": [5], "cat": "admin", "conf": 0.58, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 85, "line": "[AI 컨퍼런스]·2026 협력 대외 관리 공통 시안 수정", "date": "2026-09-21", "gold": [66, 72], "gold_cat": "production", "pred": [66, 72], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 86, "line": "장비 관리·2024 수료 행사 공통 수리 접수", "date": "2024-11-04", "gold": [6, 22], "gold_cat": "admin", "pred": [6, 22], "cat": "admin", "conf": 0.97, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 87, "line": "현장 세팅", "date": "2024-06-06", "gold": [17], "gold_cat": "event_ops", "pred": [17], "cat": "event_ops", "conf": 0.76, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 88, "line": "명단 정리", "date": "2026-07-09", "gold": [69], "gold_cat": "admin", "pred": [69], "cat": "admin", "conf": 0.8, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 89, "line": "2025 에이아이 컨퍼런스·2025계약 관리 공통 명단 정리", "date": "2025-10-21", "gold": [32, 46], "gold_cat": "admin", "pred": [32, 46], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 90, "line": "민원 응대·2026 수료 행사 공통 민원 답변", "date": "2026-11-18", "gold": [68, 76], "gold_cat": "admin", "pred": [68, 76], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 91, "line": "결산", "date": "2026-01-21", "gold": [38], "gold_cat": "admin", "pred": [38], "cat": "admin", "conf": 0.48, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 92, "line": "시안 수정", "date": "2025-12-04", "gold": [49], "gold_cat": "production", "pred": [49], "cat": "production", "conf": 0.64, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 93, "line": "현장 세팅", "date": "2026-09-09", "gold": [72], "gold_cat": "event_ops", "pred": [72], "cat": "event_ops", "conf": 0.84, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 94, "line": "2025 40주년 기념 행사·[디자인 지원 공통 시안 수정", "date": "2025-06-05", "gold": [26, 44], "gold_cat": "production", "pred": [26, 44], "cat": "production", "conf": 0.94, "ok": true, "modifiers": "multi;typo", "kind": "alias"}
+{"i": 95, "line": "결산", "date": "2026-01-02", "gold": [30], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.55, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 96, "line": "장소 답사", "date": "2024-11-20", "gold": [23], "gold_cat": "event_ops", "pred": [23], "cat": "planning", "conf": 0.91, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 97, "line": "장비 관리·2024 에이아이 컨퍼런스 공통 수리 접수", "date": "2024-09-03", "gold": [6, 18], "gold_cat": "admin", "pred": [6, 18], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 98, "line": "증빙 정리", "date": "2024-10-29", "gold": [7], "gold_cat": "admin", "pred": [7], "cat": "admin", "conf": 0.72, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 99, "line": "2024 AI 콘퍼런스·[장비 관리] 공통 결산", "date": "2024-10-16", "gold": [6, 18], "gold_cat": "admin", "pred": [6, 18], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 100, "line": "2025 AI 콘퍼런스·계약 관리 공통 결산", "date": "2025-10-31", "gold": [32, 46], "gold_cat": "admin", "pred": [32, 46], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 101, "line": "명단 정리", "date": "2025-01-17", "gold": [14], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.65, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 102, "line": "2024 정기 공연·서비스 운ㅇ 공통 명단 확정", "date": "2024-09-23", "gold": [12, 20], "gold_cat": "admin", "pred": [12, 20], "cat": "admin", "conf": 0.96, "ok": true, "modifiers": "multi;typo", "kind": "official"}
+{"i": 103, "line": "2026 정기 음악회·보도료 발행 공통 식순지 출력", "date": "2026-10-07", "gold": [55, 74], "gold_cat": "production", "pred": [55, 74], "cat": "production", "conf": 0.85, "ok": true, "modifiers": "multi;typo", "kind": "alias"}
+{"i": 104, "line": "결과보고 작성", "date": "2026-01-08", "gold": [25], "gold_cat": "report", "pred": [25], "cat": "report", "conf": 0.6, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 105, "line": "포스터 디자인", "date": "2024-10-24", "gold": [22], "gold_cat": "production", "pred": [22], "cat": "production", "conf": 0.72, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 106, "line": "관객 불편 접수", "date": "2025-03-03", "gold": [36], "gold_cat": "admin", "pred": [36], "cat": "event_ops", "conf": 0.94, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 107, "line": "결과보고 작성", "date": "2026-01-08", "gold": [37], "gold_cat": "report", "pred": [], "cat": "report", "conf": 0.85, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 108, "line": "2024 정기 음악회·[시설 점검] 공통 명단 정리", "date": "2024-10-25", "gold": [5, 20], "gold_cat": "admin", "pred": [5, 20], "cat": "admin", "conf": 0.87, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 109, "line": "전직원 하반기 워크숍·2026 강사 교육 관리 공통 식순지 출력", "date": "2026-11-30", "gold": [60, 77], "gold_cat": "production", "pred": [60, 77], "cat": "event_ops", "conf": 0.96, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 110, "line": "기획안 작성", "date": "2025-11-06", "gold": [50], "gold_cat": "planning", "pred": [50], "cat": "planning", "conf": 0.65, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 111, "line": "2024 정기 음악회·[시설 점검] 공통 결과보고 작성", "date": "2024-10-28", "gold": [5, 20], "gold_cat": "report", "pred": [5, 20], "cat": "report", "conf": 0.88, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 112, "line": "명단 정리", "date": "2026-01-08", "gold": [31], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.8, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 113, "line": "2025수료식·2025 강사 교육 관리 공통 결과보고 작성", "date": "2025-12-11", "gold": [33, 49], "gold_cat": "report", "pred": [33, 49], "cat": "report", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 114, "line": "2026 전직원 하반기 워크샵·민원 응대 공통 명단 확정", "date": "2026-11-30", "gold": [68, 77], "gold_cat": "admin", "pred": [68, 77], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 115, "line": "2025 홈페이지 관ㄹ 결과보고 작성", "date": "2026-01-16", "gold": [27], "gold_cat": "report", "pred": [27], "cat": "report", "conf": 0.99, "ok": true, "modifiers": "wrapup;typo", "kind": "official"}
+{"i": 116, "line": "결과보고 작성", "date": "2025-01-16", "gold": [9], "gold_cat": "report", "pred": [9], "cat": "report", "conf": 0.65, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 117, "line": "결과보고 작성", "date": "2026-01-20", "gold": [35], "gold_cat": "report", "pred": [], "cat": "report", "conf": 0.78, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 118, "line": "계약 서류 정리", "date": "2026-05-25", "gold": [59], "gold_cat": "admin", "pred": [59], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 119, "line": "예산안 짜기", "date": "2025-04-30", "gold": [43], "gold_cat": "planning", "pred": [], "cat": "planning", "conf": 0.64, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 120, "line": "2024 교육 시민 과정·2024계약 관리 공통 이벤트 공지", "date": "2024-06-28", "gold": [8, 17], "gold_cat": "promotion", "pred": [8, 17], "cat": "promotion", "conf": 0.96, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 121, "line": "명단 정리", "date": "2026-01-16", "gold": [32], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.6, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 122, "line": "명단 정리", "date": "2026-01-09", "gold": [40], "gold_cat": "admin", "pred": [67], "cat": "admin", "conf": 0.43, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 123, "line": "물품 관리·2026 교류 국제 포럼 공통 물품 배부", "date": "2026-05-26", "gold": [64, 71], "gold_cat": "admin", "pred": [64, 71], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 124, "line": "계약 검토", "date": "2026-04-23", "gold": [59], "gold_cat": "admin", "pred": [59], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 125, "line": "명단 정리", "date": "2026-07-14", "gold": [69], "gold_cat": "admin", "pred": [69], "cat": "admin", "conf": 0.78, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 126, "line": "결과보고 작성", "date": "2025-01-06", "gold": [9], "gold_cat": "report", "pred": [9], "cat": "report", "conf": 0.68, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 127, "line": "업체 협의", "date": "2025-10-16", "gold": [32], "gold_cat": "meeting", "pred": [32], "cat": "meeting", "conf": 0.45, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 128, "line": "2026 AI 콘퍼런스·홈페이지 관리 공통 견적 요청", "date": "2026-09-25", "gold": [54, 72], "gold_cat": "admin", "pred": [54, 72], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 129, "line": "2024 정기 음악회·회계 처리 공통 명단 확정", "date": "2024-09-11", "gold": [7, 20], "gold_cat": "admin", "pred": [7, 20], "cat": "admin", "conf": 0.87, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 130, "line": "2024 AI 콘퍼런스·2024 강사 교육 관리 공통 보도자료 배포", "date": "2024-10-02", "gold": [9, 18], "gold_cat": "promotion", "pred": [9, 18], "cat": "promotion", "conf": 0.96, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 131, "line": "[회계 처리]·시민교육 공통 전표 처리", "date": "2024-05-03", "gold": [7, 17], "gold_cat": "admin", "pred": [7, 17], "cat": "admin", "conf": 0.78, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 132, "line": "결과보고 작성", "date": "2026-11-04", "gold": [74], "gold_cat": "report", "pred": [74], "cat": "report", "conf": 0.85, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 133, "line": "[계약 관리]·계약 관리 공통 명단 정리", "date": "2025-01-21", "gold": [8, 32], "gold_cat": "admin", "pred": [8], "cat": "admin", "conf": 0.85, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 134, "line": "결과보고 작성", "date": "2025-01-02", "gold": [6], "gold_cat": "report", "pred": [], "cat": "report", "conf": 0.8, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 135, "line": "뉴스레터 발행·[뉴스레터 발행] 공통 결산", "date": "2026-01-02", "gold": [40, 67], "gold_cat": "admin", "pred": [40], "cat": "admin", "conf": 0.96, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 136, "line": "명단 정리", "date": "2025-01-15", "gold": [13], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.72, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 137, "line": "예산안 짜기", "date": "2024-03-08", "gold": [17], "gold_cat": "planning", "pred": [17], "cat": "planning", "conf": 0.48, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 138, "line": "2024 대외 협력 관리·2025 협력 대외 관리 공통 결산", "date": "2025-01-03", "gold": [15, 39], "gold_cat": "admin", "pred": [15, 39], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "official"}
+{"i": 139, "line": "명단 정리", "date": "2024-12-13", "gold": [22], "gold_cat": "admin", "pred": [22], "cat": "admin", "conf": 0.82, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 140, "line": "증빙 정리", "date": "2025-12-02", "gold": [31], "gold_cat": "admin", "pred": [31], "cat": "admin", "conf": 0.82, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 141, "line": "2024 복구 수해 지원·2024 협력 대외 관리 공통 결과보고 작성", "date": "2024-08-29", "gold": [15, 19], "gold_cat": "report", "pred": [15, 19], "cat": "report", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 142, "line": "2026 폭염 처리·2026민원 응대 공통 결과보고 작성", "date": "2026-09-09", "gold": [68, 73], "gold_cat": "report", "pred": [68, 73], "cat": "report", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 143, "line": "리허설 진행", "date": "2024-07-31", "gold": [18], "gold_cat": "event_ops", "pred": [18], "cat": "event_ops", "conf": 0.84, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 144, "line": "공지 게시", "date": "2026-09-17", "gold": [54], "gold_cat": "promotion", "pred": [54], "cat": "admin", "conf": 0.7, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 145, "line": "장비 대여 처리", "date": "2025-10-13", "gold": [30], "gold_cat": "admin", "pred": [30], "cat": "admin", "conf": 0.96, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 146, "line": "[물품 관리]·2026물품 관리 공통 결과보고 작성", "date": "2026-01-14", "gold": [37, 64], "gold_cat": "report", "pred": [64], "cat": "report", "conf": 0.98, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 147, "line": "결산", "date": "2025-12-23", "gold": [50], "gold_cat": "admin", "pred": [50], "cat": "admin", "conf": 0.78, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 148, "line": "결산", "date": "2025-01-10", "gold": [8], "gold_cat": "admin", "pred": [8], "cat": "admin", "conf": 0.5, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 149, "line": "장비 관리·2026 교육 시민 과정 공통 재고 확인", "date": "2026-03-17", "gold": [57, 69], "gold_cat": "admin", "pred": [57, 69], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 150, "line": "2024 협력 대외 관리·2025대외 협력 관리 공통 결과보고 작성", "date": "2025-01-02", "gold": [15, 39], "gold_cat": "report", "pred": [15, 39], "cat": "report", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 151, "line": "2026 상반기 전직원 워크숍 결산", "date": "2026-03-16", "gold": [51], "gold_cat": "admin", "pred": [51], "cat": "admin", "conf": 1.0, "ok": true, "modifiers": "wrapup", "kind": "alias"}
+{"i": 152, "line": "식순지 출력", "date": "2026-12-14", "gold": [78], "gold_cat": "production", "pred": [78], "cat": "event_ops", "conf": 0.7, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 153, "line": "현장 세팅", "date": "2024-11-06", "gold": [22], "gold_cat": "event_ops", "pred": [22], "cat": "event_ops", "conf": 0.86, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 154, "line": "[물품 관리]·[물품 관리] 공통 결과보고 작성", "date": "2026-01-19", "gold": [37, 64], "gold_cat": "report", "pred": [37], "cat": "report", "conf": 0.88, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 155, "line": "결산", "date": "2026-12-29", "gold": [76], "gold_cat": "admin", "pred": [58], "cat": "admin", "conf": 0.75, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 156, "line": "2025소장품 관리·2026소장품 관ㄹ 공통 결과보고 작성", "date": "2026-01-20", "gold": [34, 61], "gold_cat": "report", "pred": [34, 61], "cat": "report", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "alias"}
+{"i": 157, "line": "결과보고 작성", "date": "2026-11-02", "gold": [74], "gold_cat": "report", "pred": [74], "cat": "report", "conf": 0.85, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 158, "line": "리허설 진행", "date": "2025-10-01", "gold": [46], "gold_cat": "event_ops", "pred": [47], "cat": "event_ops", "conf": 0.8, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 159, "line": "전표 처리", "date": "2025-04-16", "gold": [31], "gold_cat": "admin", "pred": [31], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 160, "line": "명단 정리", "date": "2026-03-11", "gold": [51], "gold_cat": "admin", "pred": [51], "cat": "admin", "conf": 0.68, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 161, "line": "지출 결의", "date": "2024-10-28", "gold": [7], "gold_cat": "admin", "pred": [7], "cat": "admin", "conf": 0.96, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 162, "line": "[회계 처리]·2025회계 처리 공통 결과보고 작성", "date": "2025-01-13", "gold": [7, 31], "gold_cat": "report", "pred": [31], "cat": "report", "conf": 0.93, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 163, "line": "2024 시설 점검··민원 응대 공통 명단 정리", "date": "2025-01-16", "gold": [5, 41], "gold_cat": "admin", "pred": [5, 41], "cat": "admin", "conf": 0.97, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "official"}
+{"i": 164, "line": "[보도자료 발행]·2026보도자료 발행 공통 결과보고 작성", "date": "2026-01-15", "gold": [28, 55], "gold_cat": "report", "pred": [55], "cat": "report", "conf": 0.98, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 165, "line": "회계 처리·국교포럼 공통 전표 처리", "date": "2026-05-18", "gold": [58, 71], "gold_cat": "admin", "pred": [58, 71], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 166, "line": "교육 강사 관리·국교포럼 공통 강사료 정산", "date": "2026-06-08", "gold": [60, 71], "gold_cat": "admin", "pred": [60, 71], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 167, "line": "결과보고 작성", "date": "2025-01-07", "gold": [2], "gold_cat": "report", "pred": [], "cat": "report", "conf": 0.86, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 168, "line": "대외 협력 관리·2026 에이아이 컨퍼런스 공통 협력 요청 처리", "date": "2026-08-13", "gold": [66, 72], "gold_cat": "admin", "pred": [66, 72], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 169, "line": "결산", "date": "2026-01-20", "gold": [35], "gold_cat": "admin", "pred": [35], "cat": "admin", "conf": 0.55, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 170, "line": "[계약 관리]·2025계약 관리 공통 결산", "date": "2025-01-16", "gold": [8, 32], "gold_cat": "admin", "pred": [32], "cat": "admin", "conf": 0.96, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 171, "line": "시민교육·[회계 처리]] 공통 예산안 짜기", "date": "2025-03-04", "gold": [31, 43], "gold_cat": "planning", "pred": [31, 43], "cat": "planning", "conf": 0.94, "ok": true, "modifiers": "multi;typo", "kind": "alias"}
+{"i": 172, "line": "명단 정리", "date": "2025-01-15", "gold": [7], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.65, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 173, "line": "[시설 점검]·2025 시스템 장애 처리 공통 정기 점검", "date": "2025-02-12", "gold": [29, 42], "gold_cat": "admin", "pred": [29, 42], "cat": "other", "conf": 0.87, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 174, "line": "견적 요청", "date": "2025-12-01", "gold": [49], "gold_cat": "admin", "pred": [49], "cat": "admin", "conf": 0.55, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 175, "line": "증빙 정리", "date": "2026-01-23", "gold": [58], "gold_cat": "admin", "pred": [58], "cat": "admin", "conf": 0.82, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 176, "line": "명단 정리", "date": "2025-01-14", "gold": [3], "gold_cat": "admin", "pred": [39], "cat": "admin", "conf": 0.36, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 177, "line": "20024 소장품 관리·2025소장품 관리 공통 결산", "date": "2025-01-07", "gold": [10, 34], "gold_cat": "admin", "pred": [10, 34], "cat": "admin", "conf": 0.97, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "official"}
+{"i": 178, "line": "지출 결의", "date": "2025-10-01", "gold": [31], "gold_cat": "admin", "pred": [31], "cat": "admin", "conf": 0.94, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 179, "line": "[뉴스레터 발행]·2026보도자료 발ㅎ 공통 결과보고 작성", "date": "2026-01-21", "gold": [40, 55], "gold_cat": "report", "pred": [40, 55], "cat": "report", "conf": 0.9, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "alias"}
+{"i": 180, "line": "명단 정리", "date": "2026-01-09", "gold": [36], "gold_cat": "admin", "pred": [63], "cat": "admin", "conf": 0.47, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 181, "line": "지출 결의", "date": "2025-12-17", "gold": [31], "gold_cat": "admin", "pred": [31], "cat": "admin", "conf": 0.9, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 182, "line": "준비 회의", "date": "2024-12-09", "gold": [23], "gold_cat": "meeting", "pred": [23], "cat": "meeting", "conf": 0.55, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 183, "line": "결과보고 작성", "date": "2025-01-21", "gold": [14], "gold_cat": "report", "pred": [], "cat": "report", "conf": 0.72, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 184, "line": "현장 세팅", "date": "2024-11-07", "gold": [23], "gold_cat": "event_ops", "pred": [23], "cat": "event_ops", "conf": 0.88, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 185, "line": "2025 AI 컨퍼런스·장비 관ㄹ 공통 포스터 디자인", "date": "2025-10-02", "gold": [30, 46], "gold_cat": "production", "pred": [30, 46], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "multi;typo", "kind": "official"}
+{"i": 186, "line": "이벤트 공지", "date": "2025-05-16", "gold": [43], "gold_cat": "promotion", "pred": [43], "cat": "promotion", "conf": 0.48, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 187, "line": "[회계 처리]·2026회계 처리 공통 결산", "date": "2026-01-20", "gold": [31, 58], "gold_cat": "admin", "pred": [58], "cat": "admin", "conf": 0.96, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 188, "line": "2026 시민 교육 과정·계약 관ㄹ 공통 기획안 작성", "date": "2026-06-03", "gold": [59, 69], "gold_cat": "planning", "pred": [59, 69], "cat": "planning", "conf": 0.98, "ok": true, "modifiers": "multi;typo", "kind": "official"}
+{"i": 189, "line": "참가자 안내", "date": "2026-09-15", "gold": [72], "gold_cat": "event_ops", "pred": [72], "cat": "event_ops", "conf": 0.92, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 190, "line": "결과보고 작성", "date": "2025-10-31", "gold": [48], "gold_cat": "report", "pred": [48], "cat": "report", "conf": 0.6, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 191, "line": "결과보고 작성", "date": "2025-01-15", "gold": [16], "gold_cat": "report", "pred": [16], "cat": "report", "conf": 0.65, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 192, "line": "[민원원 응대]·[민원 응대] 공통 결과보고 작성", "date": "2026-01-05", "gold": [41, 68], "gold_cat": "report", "pred": [41], "cat": "report", "conf": 0.88, "ok": false, "modifiers": "wrapup;multi;typo", "kind": "alias"}
+{"i": 193, "line": "명단 정리", "date": "2025-03-21", "gold": [42], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.55, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 194, "line": "명단 정리", "date": "2026-01-06", "gold": [30], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.76, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 195, "line": "결산", "date": "2026-07-14", "gold": [71], "gold_cat": "admin", "pred": [71], "cat": "admin", "conf": 0.78, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 196, "line": "장소 답사", "date": "2025-03-24", "gold": [43], "gold_cat": "event_ops", "pred": [43], "cat": "planning", "conf": 0.63, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 197, "line": "성과 관리·성과 관리 공통 결산", "date": "2025-01-17", "gold": [14, 38], "gold_cat": "admin", "pred": [14], "cat": "admin", "conf": 0.94, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 198, "line": "식순 확정", "date": "2026-06-16", "gold": [71], "gold_cat": "planning", "pred": [71], "cat": "planning", "conf": 0.9, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 199, "line": "강사 섭외", "date": "2024-10-21", "gold": [9], "gold_cat": "admin", "pred": [9], "cat": "admin", "conf": 0.97, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 200, "line": "견적 요청", "date": "2024-09-12", "gold": [18], "gold_cat": "admin", "pred": [18], "cat": "admin", "conf": 0.42, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 201, "line": "[회계 처리]·2025회계 처리 공통 결산", "date": "2025-01-01", "gold": [7, 31], "gold_cat": "admin", "pred": [31], "cat": "admin", "conf": 0.94, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 202, "line": "명단 확정", "date": "2025-12-25", "gold": [51], "gold_cat": "admin", "pred": [51], "cat": "admin", "conf": 0.55, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 203, "line": "2025회계 처리·2026 전직원 상반기 연수 공통 명단 정리", "date": "2026-01-15", "gold": [31, 51], "gold_cat": "admin", "pred": [31, 51], "cat": "admin", "conf": 0.92, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 204, "line": "재고 확인", "date": "2025-09-29", "gold": [30], "gold_cat": "admin", "pred": [30], "cat": "admin", "conf": 0.67, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 205, "line": "결산", "date": "2025-12-23", "gold": [50], "gold_cat": "admin", "pred": [31], "cat": "admin", "conf": 0.55, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 206, "line": "결산", "date": "2025-01-21", "gold": [6], "gold_cat": "admin", "pred": [6], "cat": "admin", "conf": 0.45, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 207, "line": "재고 확인", "date": "2026-04-09", "gold": [57], "gold_cat": "admin", "pred": [57], "cat": "admin", "conf": 0.69, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 208, "line": "처리 결과 보고", "date": "2025-12-11", "gold": [41], "gold_cat": "report", "pred": [41], "cat": "report", "conf": 0.58, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 209, "line": "장비 대여 처리", "date": "2026-10-02", "gold": [57], "gold_cat": "admin", "pred": [57], "cat": "admin", "conf": 0.97, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 210, "line": "협약 서류 정리", "date": "2026-08-20", "gold": [66], "gold_cat": "admin", "pred": [66], "cat": "admin", "conf": 0.84, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 211, "line": "결산", "date": "2025-01-17", "gold": [6], "gold_cat": "admin", "pred": [6], "cat": "admin", "conf": 0.55, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 212, "line": "기획안 작성", "date": "2026-11-13", "gold": [77], "gold_cat": "planning", "pred": [77], "cat": "planning", "conf": 0.55, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 213, "line": "2024 장비 관리·2025 상반기 전직원 워크숍 공통 명단 정리", "date": "2025-01-10", "gold": [6, 24], "gold_cat": "admin", "pred": [6, 24], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "official"}
+{"i": 214, "line": "결과보고 작성", "date": "2026-04-16", "gold": [70], "gold_cat": "report", "pred": [70], "cat": "report", "conf": 0.75, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 215, "line": "회계 처리·2025 에이아이 컨퍼런스 공통 증빙 정리", "date": "2025-08-01", "gold": [31, 46], "gold_cat": "admin", "pred": [31, 46], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 216, "line": "2024 SNS 운영·2025 에스엔에스 운영 공통 결과보고 작성", "date": "2025-01-10", "gold": [1, 25], "gold_cat": "report", "pred": [1, 25], "cat": "report", "conf": 0.99, "ok": true, "modifiers": "wrapup;multi", "kind": "official"}
+{"i": 217, "line": "결산", "date": "2026-01-08", "gold": [27], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.55, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 218, "line": "수해 복구 지지원·[대외 협력 관리] 공통 결산", "date": "2024-08-30", "gold": [15, 19], "gold_cat": "admin", "pred": [15, 19], "cat": "admin", "conf": 0.97, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "alias"}
+{"i": 219, "line": "2024 디자인 지원·2025디자인 원 공통 명단 정리", "date": "2025-01-13", "gold": [2, 26], "gold_cat": "admin", "pred": [2, 26], "cat": "admin", "conf": 0.94, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "official"}
+{"i": 220, "line": "결산", "date": "2025-01-13", "gold": [8], "gold_cat": "admin", "pred": [8], "cat": "admin", "conf": 0.55, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 221, "line": "명단 정리", "date": "2025-01-09", "gold": [6], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.7, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 222, "line": "결산", "date": "2026-01-16", "gold": [31], "gold_cat": "admin", "pred": [31], "cat": "admin", "conf": 0.78, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 223, "line": "결산", "date": "2026-01-14", "gold": [38], "gold_cat": "admin", "pred": [38], "cat": "admin", "conf": 0.55, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 224, "line": "결산", "date": "2025-01-13", "gold": [7], "gold_cat": "admin", "pred": [7], "cat": "admin", "conf": 0.85, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 225, "line": "결산", "date": "2025-01-10", "gold": [2], "gold_cat": "admin", "pred": [2], "cat": "admin", "conf": 0.48, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 226, "line": "회계 처리·2026회계 처리 공통 결산", "date": "2026-01-19", "gold": [31, 58], "gold_cat": "admin", "pred": [31, 58], "cat": "admin", "conf": 0.92, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 227, "line": "현장 세팅", "date": "2025-05-23", "gold": [44], "gold_cat": "event_ops", "pred": [44], "cat": "event_ops", "conf": 0.89, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 228, "line": "하반기워크·회계 처리 공통 결과보고 작성", "date": "2025-01-02", "gold": [23, 31], "gold_cat": "report", "pred": [7, 23], "cat": "report", "conf": 0.96, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 229, "line": "기획안 작성", "date": "2026-03-31", "gold": [69], "gold_cat": "planning", "pred": [69], "cat": "planning", "conf": 0.45, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 230, "line": "시민교육·[회계 처리] 공통 현장 세팅", "date": "2024-06-27", "gold": [7, 17], "gold_cat": "event_ops", "pred": [7, 17], "cat": "event_ops", "conf": 0.94, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 231, "line": "결과보고 작성", "date": "2026-01-21", "gold": [36], "gold_cat": "report", "pred": [], "cat": "report", "conf": 0.72, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 232, "line": "[대외 협력 관리]·AI컨 공통 협력 요청 처리", "date": "2026-09-03", "gold": [66, 72], "gold_cat": "admin", "pred": [66, 72], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 233, "line": "강사 섭외", "date": "2026-11-27", "gold": [60], "gold_cat": "admin", "pred": [60], "cat": "admin", "conf": 0.96, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 234, "line": "결과보고 작성", "date": "2026-07-01", "gold": [69], "gold_cat": "report", "pred": [69], "cat": "report", "conf": 0.85, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 235, "line": "명단 정리", "date": "2024-11-11", "gold": [20], "gold_cat": "admin", "pred": [20], "cat": "admin", "conf": 0.64, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 236, "line": "결산", "date": "2025-01-10", "gold": [12], "gold_cat": "admin", "pred": [12], "cat": "admin", "conf": 0.65, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 237, "line": "결산", "date": "2026-01-12", "gold": [41], "gold_cat": "admin", "pred": [41], "cat": "admin", "conf": 0.45, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 238, "line": "결산", "date": "2026-01-14", "gold": [28], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.65, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 239, "line": "결과보고 작성", "date": "2026-01-21", "gold": [33], "gold_cat": "report", "pred": [], "cat": "report", "conf": 0.85, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 240, "line": "202 수료 행사·[시설 점검] 공통 결산", "date": "2025-12-17", "gold": [29, 49], "gold_cat": "admin", "pred": [29, 49], "cat": "admin", "conf": 0.93, "ok": true, "modifiers": "wrapup;multi;typo", "kind": "alias"}
+{"i": 241, "line": "2025 40주년 기념 행사·시설 점검 공통 견적 요청", "date": "2025-04-08", "gold": [29, 44], "gold_cat": "admin", "pred": [29, 44], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 242, "line": "증빙 정리", "date": "2024-10-25", "gold": [7], "gold_cat": "admin", "pred": [7], "cat": "admin", "conf": 0.72, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 243, "line": "2024 정기 공연·2024 강사 교육 관리 공통 명단 정리", "date": "2024-11-04", "gold": [9, 20], "gold_cat": "admin", "pred": [9, 20], "cat": "admin", "conf": 0.97, "ok": true, "modifiers": "wrapup;multi", "kind": "official"}
+{"i": 244, "line": "소장품 점검", "date": "2025-11-06", "gold": [34], "gold_cat": "admin", "pred": [34], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 245, "line": "결산", "date": "2025-01-01", "gold": [13], "gold_cat": "admin", "pred": [13], "cat": "admin", "conf": 0.54, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 246, "line": "페이지 수정", "date": "2026-10-13", "gold": [54], "gold_cat": "production", "pred": [54], "cat": "production", "conf": 0.78, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 247, "line": "[장비 관리]·장비 관ㄹ 공통 명단 정리", "date": "2026-01-12", "gold": [30, 57], "gold_cat": "admin", "pred": [30], "cat": "admin", "conf": 0.87, "ok": false, "modifiers": "wrapup;multi;typo", "kind": "alias"}
+{"i": 248, "line": "증빙 정리", "date": "2024-11-07", "gold": [7], "gold_cat": "admin", "pred": [7], "cat": "admin", "conf": 0.72, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 249, "line": "요청 건 처리", "date": "2024-12-05", "gold": [2], "gold_cat": "admin", "pred": [2], "cat": "other", "conf": 0.4, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 250, "line": "장비 관리·[장비 관리] 공통 결산", "date": "2025-01-08", "gold": [6, 30], "gold_cat": "admin", "pred": [6], "cat": "admin", "conf": 0.95, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 251, "line": "장비 관리·2025장비 관리 공통 명단 정리", "date": "2025-01-17", "gold": [6, 30], "gold_cat": "admin", "pred": [6, 30], "cat": "admin", "conf": 0.78, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 252, "line": "포스터 디자인", "date": "2025-09-26", "gold": [46], "gold_cat": "production", "pred": [46], "cat": "production", "conf": 0.72, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 253, "line": "지출 결의", "date": "2025-12-02", "gold": [31], "gold_cat": "admin", "pred": [31], "cat": "admin", "conf": 0.95, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 254, "line": "결산", "date": "2025-01-02", "gold": [1], "gold_cat": "admin", "pred": [1], "cat": "admin", "conf": 0.48, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 255, "line": "증빙 정리", "date": "2025-05-14", "gold": [31], "gold_cat": "admin", "pred": [31], "cat": "admin", "conf": 0.7, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 256, "line": "결과보고 작성", "date": "2026-01-05", "gold": [40], "gold_cat": "report", "pred": [], "cat": "report", "conf": 0.9, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 257, "line": "결과보고 작성", "date": "2026-01-01", "gold": [29], "gold_cat": "report", "pred": [], "cat": "report", "conf": 0.9, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 258, "line": "2025수료식·2025장비 관ㄹ 공통 포스터 디자인", "date": "2025-12-02", "gold": [30, 49], "gold_cat": "production", "pred": [30, 49], "cat": "production", "conf": 0.98, "ok": true, "modifiers": "multi;typo", "kind": "alias"}
+{"i": 259, "line": "업체 미팅", "date": "2026-11-09", "gold": [76], "gold_cat": "meeting", "pred": [], "cat": "meeting", "conf": 0.4, "ok": false, "modifiers": "", "kind": "noname"}
+{"i": 260, "line": "전표 처리", "date": "2024-11-01", "gold": [7], "gold_cat": "admin", "pred": [7], "cat": "admin", "conf": 0.96, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 261, "line": "전시 해설 운영·2025 전시 해설 관리 공통 명단 정리", "date": "2025-01-06", "gold": [11, 35], "gold_cat": "admin", "pred": [35], "cat": "admin", "conf": 0.93, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 262, "line": "결산", "date": "2025-01-10", "gold": [4], "gold_cat": "admin", "pred": [4], "cat": "admin", "conf": 0.53, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 263, "line": "장비 관리·2025장비 관리 공통 명단 정리", "date": "2025-01-02", "gold": [6, 30], "gold_cat": "admin", "pred": [6, 30], "cat": "admin", "conf": 0.82, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 264, "line": "결과보고 작성", "date": "2024-12-13", "gold": [22], "gold_cat": "report", "pred": [22], "cat": "report", "conf": 0.88, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 265, "line": "결과보고 작성", "date": "2025-01-15", "gold": [13], "gold_cat": "report", "pred": [], "cat": "report", "conf": 0.88, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 266, "line": "현장 세팅", "date": "2026-06-17", "gold": [71], "gold_cat": "event_ops", "pred": [71], "cat": "event_ops", "conf": 0.93, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 267, "line": "결과보고 작성", "date": "2026-01-06", "gold": [27], "gold_cat": "report", "pred": [], "cat": "report", "conf": 0.96, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 268, "line": "2025 전직원 하반기 workshop·소장품 관리 공통 예산안 짜기", "date": "2025-11-05", "gold": [34, 50], "gold_cat": "planning", "pred": [34, 50], "cat": "planning", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 269, "line": "준비 회의", "date": "2024-12-11", "gold": [24], "gold_cat": "meeting", "pred": [24], "cat": "meeting", "conf": 0.76, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 270, "line": "결과보고 작성", "date": "2026-01-09", "gold": [25], "gold_cat": "report", "pred": [], "cat": "report", "conf": 0.82, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 271, "line": "포스터 디자인", "date": "2024-07-19", "gold": [18], "gold_cat": "production", "pred": [18], "cat": "production", "conf": 0.68, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 272, "line": "결과보고 작성", "date": "2026-12-10", "gold": [76], "gold_cat": "report", "pred": [76], "cat": "report", "conf": 0.93, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 273, "line": "결과보고 작성", "date": "2025-01-10", "gold": [3], "gold_cat": "report", "pred": [], "cat": "report", "conf": 0.8, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 274, "line": "AI컨·[회계 처리] 공통 명단 정리", "date": "2024-10-14", "gold": [7, 18], "gold_cat": "admin", "pred": [7, 18], "cat": "admin", "conf": 0.96, "ok": true, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 275, "line": "시민교육·2026계약 관리 공통 명단 확정", "date": "2026-04-29", "gold": [59, 69], "gold_cat": "admin", "pred": [59, 69], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 276, "line": "결과보고 작성", "date": "2025-01-16", "gold": [9], "gold_cat": "report", "pred": [9], "cat": "report", "conf": 0.55, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 277, "line": "재고 확인", "date": "2024-09-30", "gold": [6], "gold_cat": "admin", "pred": [6], "cat": "admin", "conf": 0.65, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 278, "line": "강사 교육 관리·정기 공연 공통 강사료 정산", "date": "2024-09-20", "gold": [9, 20], "gold_cat": "admin", "pred": [9, 20], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 279, "line": "콘텐츠 제작", "date": "2024-10-24", "gold": [1], "gold_cat": "production", "pred": [1], "cat": "production", "conf": 0.72, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 280, "line": "2026 수료 행사·2026회계 처리 공통 현장 세팅", "date": "2026-11-20", "gold": [58, 76], "gold_cat": "event_ops", "pred": [58, 76], "cat": "event_ops", "conf": 0.97, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 281, "line": "현장 세팅", "date": "2024-10-14", "gold": [20], "gold_cat": "event_ops", "pred": [20], "cat": "event_ops", "conf": 0.88, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 282, "line": "계약 검토", "date": "2025-08-15", "gold": [32], "gold_cat": "admin", "pred": [32], "cat": "admin", "conf": 0.92, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 283, "line": "결산", "date": "2025-01-02", "gold": [4], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.65, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 284, "line": "계약 서류 정리", "date": "2025-08-20", "gold": [32], "gold_cat": "admin", "pred": [32], "cat": "admin", "conf": 0.94, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 285, "line": "명단 정리", "date": "2025-11-04", "gold": [48], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.7, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 286, "line": "결과보고 작성", "date": "2026-01-20", "gold": [32], "gold_cat": "report", "pred": [], "cat": "report", "conf": 0.86, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 287, "line": "2026 시민 교육 과정·2026계약 관ㄹ 공통 명단 확정", "date": "2026-04-13", "gold": [59, 69], "gold_cat": "admin", "pred": [59, 69], "cat": "admin", "conf": 0.99, "ok": true, "modifiers": "multi;typo", "kind": "official"}
+{"i": 288, "line": "명단 정리", "date": "2026-01-19", "gold": [29], "gold_cat": "admin", "pred": [], "cat": "admin", "conf": 0.72, "ok": false, "modifiers": "wrapup", "kind": "noname"}
+{"i": 289, "line": "회계 처리·2026 교류 국제 포럼 공통 지출 결의", "date": "2026-06-12", "gold": [58, 71], "gold_cat": "admin", "pred": [58, 71], "cat": "admin", "conf": 0.98, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 290, "line": "2026 교류 국제 포럼·[교육 강사 관리] 공통 참가자 안내", "date": "2026-05-29", "gold": [60, 71], "gold_cat": "event_ops", "pred": [60, 71], "cat": "event_ops", "conf": 0.94, "ok": true, "modifiers": "multi", "kind": "alias"}
+{"i": 291, "line": "결과보고 작성", "date": "2025-01-17", "gold": [11], "gold_cat": "report", "pred": [11], "cat": "report", "conf": 0.72, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 292, "line": "결산", "date": "2026-01-20", "gold": [32], "gold_cat": "admin", "pred": [32], "cat": "admin", "conf": 0.62, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 293, "line": "[뉴스레터 발행]·2025뉴스레터 발행 공통 명단 정리", "date": "2025-01-13", "gold": [16, 40], "gold_cat": "admin", "pred": [40], "cat": "admin", "conf": 0.99, "ok": false, "modifiers": "wrapup;multi", "kind": "alias"}
+{"i": 294, "line": "장비 대여 처리", "date": "2025-06-25", "gold": [30], "gold_cat": "admin", "pred": [30], "cat": "admin", "conf": 0.97, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 295, "line": "명단 정리", "date": "2024-08-26", "gold": [19], "gold_cat": "admin", "pred": [19], "cat": "admin", "conf": 0.62, "ok": true, "modifiers": "wrapup", "kind": "noname"}
+{"i": 296, "line": "자료 취합", "date": "2025-10-15", "gold": [48], "gold_cat": "admin", "pred": [48], "cat": "admin", "conf": 0.68, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 297, "line": "보수 요청", "date": "2025-05-20", "gold": [29], "gold_cat": "admin", "pred": [29], "cat": "admin", "conf": 0.74, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 298, "line": "전표 처리", "date": "2024-09-03", "gold": [7], "gold_cat": "admin", "pred": [7], "cat": "admin", "conf": 0.95, "ok": true, "modifiers": "", "kind": "noname"}
+{"i": 299, "line": "물품 구매 요청", "date": "2024-12-02", "gold": [13], "gold_cat": "admin", "pred": [13], "cat": "admin", "conf": 0.88, "ok": true, "modifiers": "", "kind": "noname"}

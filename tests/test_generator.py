@@ -110,7 +110,7 @@ def full():
 
 
 @pytest.mark.parametrize("key, target, tol", [
-    ("kind:official", 0.10, 0.02), ("kind:alias", 0.35, 0.02),
+    ("kind:official", 0.015, 0.01), ("kind:alias", 0.43, 0.02),   # 상시 업무는 연도 없이 씀 (알려진 문제 1)
     ("kind:noname", 0.25, 0.02), ("kind:common", 0.30, 0.02),       # 명세 8장
     ("mod:typo", 0.05, 0.015), ("mod:multi", 0.05, 0.015),
     ("mod:wrapup", 0.05, 0.015), ("mod:relative", 0.03, 0.015),     # 명세 4장
@@ -118,3 +118,12 @@ def full():
 def test_ratios_close_to_spec(full, key, target, tol):
     _n, ratios = stats(full["answers"])
     assert abs(ratios.get(key, 0) - target) <= tol
+
+
+def test_routine_actions_do_not_contain_project_names():
+    # 동작 이름이 다른 프로젝트 이름과 같으면 매칭이 엉뚱한 프로젝트로 간다 ("민원 응대" 사고)
+    from data.generator import catalog as C
+    bases = set(C.ROUTINES) | {b for b, *_ in C.ANNUAL} | {b for b, *_ in C.ONE_OFF}
+    for tasks in C.ROUTINE_TASKS.values():
+        for task, _cat in tasks:
+            assert not any(b in task for b in bases), task

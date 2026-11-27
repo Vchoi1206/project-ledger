@@ -3,8 +3,8 @@
  "stages": [
   {
    "n": 20000,
-   "coverage": 0.3832,
-   "accuracy": 0.3832,
+   "coverage": 0.3098,
+   "accuracy": 0.3098,
    "precision_decided": 1.0,
    "stage": "exact",
    "by_bucket": {
@@ -15,41 +15,41 @@
     "multi": 0.0,
     "wrapup": 0.01,
     "relative": 0.0,
-    "typo": 0.018
+    "typo": 0.012
    }
   },
   {
    "n": 20000,
-   "coverage": 0.4667,
-   "accuracy": 0.4667,
+   "coverage": 0.3145,
+   "accuracy": 0.3145,
    "precision_decided": 1.0,
    "stage": "exact+normalize",
    "by_bucket": {
     "common": 1.0,
     "official": 1.0,
-    "alias": 0.307,
+    "alias": 0.001,
     "noname": 0.0,
-    "multi": 0.118,
+    "multi": 0.092,
     "wrapup": 0.081,
     "relative": 0.0,
-    "typo": 0.029
+    "typo": 0.019
    }
   },
   {
    "n": 20000,
-   "coverage": 0.468,
-   "accuracy": 0.468,
+   "coverage": 0.3154,
+   "accuracy": 0.3154,
    "precision_decided": 1.0,
    "stage": "exact+normalize+alias",
    "by_bucket": {
     "common": 1.0,
     "official": 1.0,
-    "alias": 0.308,
+    "alias": 0.002,
     "noname": 0.0,
-    "multi": 0.138,
+    "multi": 0.105,
     "wrapup": 0.091,
     "relative": 0.0,
-    "typo": 0.031
+    "typo": 0.021
    }
   },
   {
@@ -61,7 +61,7 @@
    "by_bucket": {
     "common": 1.0,
     "official": 1.0,
-    "alias": 0.938,
+    "alias": 0.952,
     "noname": 0.0,
     "multi": 0.54,
     "wrapup": 0.275,
@@ -98,5 +98,5 @@
   "못 정함: 기타 (이름 없음, 참여 2개)": 1,
   "못 정함: 사전에 없는 별칭 (영어·한글)": 1
  },
- "category_accuracy": 1.0
+ "category_accuracy": 0.8006
 }

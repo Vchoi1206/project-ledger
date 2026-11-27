@@ -1,0 +1,74 @@
+{
+ "n_lines": 300,
+ "k": 10,
+ "recall": {
+  "30|text@1": 0.3667,
+  "30|text@3": 0.9633,
+  "30|text@5": 0.9967,
+  "30|text@10": 1.0,
+  "30|text+date@1": 0.42,
+  "30|text+date@3": 1.0,
+  "30|text+date@5": 1.0,
+  "30|text+date@10": 1.0,
+  "30|all@1": 0.4233,
+  "30|all@3": 1.0,
+  "30|all@5": 1.0,
+  "30|all@10": 1.0,
+  "100|text@1": 0.3467,
+  "100|text@3": 0.8533,
+  "100|text@5": 0.9467,
+  "100|text@10": 1.0,
+  "100|text+date@1": 0.41,
+  "100|text+date@3": 0.9933,
+  "100|text+date@5": 1.0,
+  "100|text+date@10": 1.0,
+  "100|all@1": 0.4233,
+  "100|all@3": 1.0,
+  "100|all@5": 1.0,
+  "100|all@10": 1.0,
+  "300|text@1": 0.3267,
+  "300|text@3": 0.7167,
+  "300|text@5": 0.8567,
+  "300|text@10": 0.8767,
+  "300|text+date@1": 0.3567,
+  "300|text+date@3": 0.9567,
+  "300|text+date@5": 0.9967,
+  "300|text+date@10": 1.0,
+  "300|all@1": 0.4233,
+  "300|all@3": 1.0,
+  "300|all@5": 1.0,
+  "300|all@10": 1.0
+ },
+ "judge": {
+  "30_full": {
+   "accuracy": 0.7633,
+   "cost_krw": 349,
+   "avg_input_tokens": 1133
+  },
+  "30_rag": {
+   "accuracy": 0.7167,
+   "cost_krw": 245,
+   "avg_input_tokens": 600
+  },
+  "100_full": {
+   "accuracy": 0.7867,
+   "cost_krw": 739,
+   "avg_input_tokens": 2985
+  },
+  "100_rag": {
+   "accuracy": 0.72,
+   "cost_krw": 247,
+   "avg_input_tokens": 595
+  },
+  "300_full": {
+   "accuracy": 0.7933,
+   "cost_krw": 1841,
+   "avg_input_tokens": 8279
+  },
+  "300_rag": {
+   "accuracy": 0.73,
+   "cost_krw": 246,
+   "avg_input_tokens": 592
+  }
+ }
+}

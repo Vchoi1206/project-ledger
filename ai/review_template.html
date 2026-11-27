@@ -21,6 +21,7 @@ main{max-width:860px;margin:0 auto;padding:16px}
 button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:7px 14px;cursor:pointer}
 button.ok.on{background:var(--ok);color:#fff;border-color:var(--ok)}
 button.bad.on{background:var(--bad);color:#fff;border-color:var(--bad)}
+button.anom.on{background:#6b6b66;color:#fff;border-color:#6b6b66}
 button.edit.on{background:var(--edit);color:#fff;border-color:var(--edit)}
 .primary{background:var(--acc);color:#fff;border-color:var(--acc)}
 .form{display:none;gap:8px;margin-top:10px;flex-wrap:wrap}
@@ -29,7 +30,7 @@ input,select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-ra
 input.ids{width:140px}input.note{flex:1;min-width:180px}
 </style></head><body>
 <header><h1>라벨 검수 v1</h1><span id="prog"></span>
-<select id="filter"><option value="all">전체</option><option value="todo">남은 것</option><option value="diff">AI·생성기 다름</option></select>
+<select id="filter"><option value="all">전체</option><option value="todo">남은 것</option><option value="diff">AI·생성기 다름</option><option value="anom">데이터 이상</option></select>
 <button class="primary" id="export">결과 내보내기</button></header>
 <main id="list"></main>
 <script>
@@ -46,7 +47,7 @@ function render() {
   const done = ROWS.filter(r => state[r.label_id]?.verdict).length;
   document.getElementById("prog").textContent = `${done} / ${ROWS.length} 검수`;
   document.getElementById("list").innerHTML = ROWS.filter(r =>
-    f === "all" || (f === "todo" && !state[r.label_id]?.verdict) || (f === "diff" && r.differs)
+    f === "all" || (f === "todo" && !state[r.label_id]?.verdict) || (f === "diff" && r.differs) || (f === "anom" && state[r.label_id]?.verdict === "anomaly")
   ).map(r => {
     const s = state[r.label_id] || {};
     const opts = CATS.map(c => `<option ${c === (s.final_category) ? "selected" : ""}>${c}</option>`).join("");
@@ -63,7 +64,11 @@ function render() {
       <button class="ok ${s.verdict === "correct" ? "on" : ""}" data-id="${r.label_id}" data-v="correct">맞음</button>
       <button class="bad ${s.verdict === "wrong" ? "on" : ""}" data-id="${r.label_id}" data-v="wrong">틀림</button>
       <button class="edit ${s.verdict === "edit" ? "on" : ""}" data-id="${r.label_id}" data-v="edit">수정</button>
-      <div class="form ${s.verdict && s.verdict !== "correct" ? "show" : ""}">
+      <button class="anom ${s.verdict === "anomaly" ? "on" : ""}" data-id="${r.label_id}" data-v="anomaly">데이터 이상</button>
+      <div class="form ${s.verdict === "anomaly" ? "show" : ""}">
+        <input class="note" data-id="${r.label_id}" data-k="anomaly_reason" value="${esc(s.anomaly_reason)}" placeholder="이상한 이유 (예: 회계 처리에 컨텐츠 제작)">
+      </div>
+      <div class="form ${s.verdict && !["correct", "anomaly"].includes(s.verdict) ? "show" : ""}">
         <input class="ids" data-id="${r.label_id}" data-k="final_project_ids" value="${esc(s.final_project_ids)}" placeholder="3;7 또는 none">
         <select data-id="${r.label_id}" data-k="final_category">${opts}</select>
         <input class="note" data-id="${r.label_id}" data-k="note" value="${esc(s.note)}" placeholder="이유 (라벨링 가이드에 남길 것)">
@@ -78,6 +83,10 @@ document.addEventListener("click", e => {
   const v = b.dataset.v;
   // 맞음: AI 답을 정답으로. 틀림: 생성기 답을 채워 두고 고치게. 수정: AI 답을 채워 두고 고치게
   const src = v === "wrong" ? [r.suggested_project_ids, r.suggested_category] : [r.ai_project_ids, r.ai_category];
+  if (v === "anomaly") {  // 데이터 이상: 정답 라벨로 쓰지 않음 → 프로젝트·분류 칸을 비운다
+    state[r.label_id] = { ...(state[r.label_id] || {}), verdict: v, final_project_ids: "", final_category: "" };
+    return save();
+  }
   state[r.label_id] = { ...(state[r.label_id] || {}), verdict: v,
     final_project_ids: src[0] || "none", final_category: src[1] || "other" };
   save();

@@ -1,6 +1,7 @@
 # AI 초안, 검토: 최다정 (2026-11-26)
 # 사람마다 근무일 업무 기록을 만들고, 줄마다 정답을 같이 남긴다 (명세 2·4·5·8장).
 import random
+import re
 from collections import defaultdict
 from datetime import timedelta
 
@@ -63,6 +64,39 @@ def make_line(rng, active, siblings):
     return f"{name} {task}", answer, cat, kind, pattern, mods
 
 
+ALL_TASKS = sorted({t for v in C.PROJECT_TASKS.values() for t, _ in v}
+                   | {t for v in C.ROUTINE_TASKS.values() for t, _ in v}, key=len, reverse=True)
+
+
+def fix_routine(line, by_id, key):
+    """상시 업무 줄 보정 (2026-11-27, 명세 '알려진 문제' 1번)
+    - 동작: 그 상시 업무에 어울리는 동작으로 바꾼다 ('회계 처리 콘텐츠 제작' → '회계 처리 전표 처리')
+    - 연도: 상시 업무 이름 앞의 연도를 지운다 ('2026 회계 처리' → '회계 처리')
+    key로 만든 별도 난수를 써서 다른 줄의 난수 흐름은 그대로 둔다 → 이 줄만 바뀜"""
+    text, ids, cat, kind, pattern, mods = line
+    if not ids or by_id[ids[0]]["type"] != "routine" or "wrapup" in mods or "relative" in mods:
+        return line
+    p = by_id[ids[0]]
+    task = next((t for t in ALL_TASKS if text.endswith(t)), None)
+    if task is None:
+        return line
+    head = text[: len(text) - len(task)]
+    ok = {t for t, _ in C.ROUTINE_TASKS[p["base"]]}
+    if task not in ok:
+        prefix = "공통 " if head.endswith("공통 ") else ""
+        new_task, cat = random.Random(key).choice(C.ROUTINE_TASKS[p["base"]])
+        head = head[: len(head) - len(prefix)] + prefix if prefix else head
+        task = new_task
+    segs = head.split("·")
+    for i, sid in enumerate(ids[: len(segs)]):
+        if by_id[sid]["type"] == "routine":
+            segs[i] = re.sub(r"^(\[?)20\d\d ?", r"\1", segs[i])
+    head = "·".join(segs)
+    if kind == "official":
+        kind, pattern = "alias", 1            # 연도를 지우면 정식 명칭이 아니라 연도 생략 별칭
+    return head + task, ids, cat, kind, pattern, mods
+
+
 def join_lines(lines, rng):
     """명세 2장: 쉼표 60%, 줄바꿈 30%, 번호 10%"""
     style = rng.choices(["comma", "newline", "number"], weights=[60, 30, 10])[0]
@@ -91,6 +125,7 @@ def build_logs(persons, projects, members, start, end, rng: random.Random):
                 active = active_projects(person_id, day, by_person, by_id)
                 lines = [make_line(rng, active, siblings) for _ in range(rng.randint(1, 5))]
                 log_id = len(logs) + 1
+                lines = [fix_routine(ln, by_id, f"{log_id}-{no}") for no, ln in enumerate(lines, 1)]
                 logs.append((log_id, person_id, day.isoformat(),
                              join_lines([t for t, *_ in lines], rng)))
                 for no, (text, ids, cat, kind, pat, mods) in enumerate(lines, 1):
