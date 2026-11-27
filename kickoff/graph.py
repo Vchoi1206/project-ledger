@@ -22,6 +22,7 @@ class State(TypedDict, total=False):
     retries: int
     feedback: list       # 초안이 고칠 점 (검사 실패 + 사람 의견)
     decision: str        # 사람 검토 결과: confirm / revise
+    reviewer: int        # 확정한 사람 person_id → projects.created_by
     project_id: int
 
 
@@ -58,7 +59,9 @@ def build(server, register_db, draft_fn=dr.fake_drafter, checkpointer=None):
     def review(s):
         ans = interrupt({"draft": s["draft"], "check": s["check"]})   # 여기서 멈추고 저장
         if ans["decision"] == "confirm" and s["check"]["ok"]:
-            return {"decision": "confirm"}
+            if not isinstance(ans.get("reviewer"), int):
+                raise ValueError("확정에는 reviewer(person_id)가 필요")   # 누가 확정했는지 없이 등록하지 않는다
+            return {"decision": "confirm", "reviewer": ans["reviewer"]}
         note = ans.get("comment") or "검사 실패가 남아 확정할 수 없음"   # 실패 초안은 확정 불가
         return {"decision": "revise", "feedback": s["feedback"] + [f"검토 의견: {note}"], "retries": 0}
 
@@ -69,7 +72,7 @@ def build(server, register_db, draft_fn=dr.fake_drafter, checkpointer=None):
         d, r = s["draft"], s["request"]
         with sqlite3.connect(register_db) as c:
             pid = c.execute("INSERT INTO projects (official_name, type_code, start_date, end_date, created_by)"
-                            " VALUES (?,?,?,?,3)", (d["name"], r["type_code"], r["start"], r["end"])).lastrowid
+                            " VALUES (?,?,?,?,?)", (d["name"], r["type_code"], r["start"], r["end"], s["reviewer"])).lastrowid
             c.executemany("INSERT INTO project_members VALUES (?,?,?,?,NULL)",
                           [(pid, m["person_id"], m["role"], r["start"]) for m in d["members"]])
         return {"project_id": pid}

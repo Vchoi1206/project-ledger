@@ -25,6 +25,7 @@ def show(step):
 def main():
     a = argparse.ArgumentParser()
     a.add_argument("--thread", default="demo1"); a.add_argument("--llm", action="store_true")
+    a.add_argument("--reviewer", type=int, default=3)   # 검토·확정하는 사람
     args = a.parse_args()
     saver = SqliteSaver(sqlite3.connect(CK, check_same_thread=False))
     g = build(stdio_server(DB), DB, dr.llm_drafter() if args.llm else dr.fake_drafter, saver)
@@ -41,7 +42,7 @@ def main():
         ans = input("검토 [y=확정 / 수정 의견 입력 / q=끄기]: ").strip()
         if ans == "q":
             print("저장하고 끔. 같은 --thread로 다시 실행하세요."); return
-        nxt = Command(resume={"decision": "confirm"} if ans == "y" else {"decision": "revise", "comment": ans})
+        nxt = Command(resume={"decision": "confirm", "reviewer": args.reviewer} if ans == "y" else {"decision": "revise", "comment": ans})
 
 
 if __name__ == "__main__":
