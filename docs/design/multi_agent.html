@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!-- AI 초안, 검토: 최다정 (2026-11-28) -->
+<html lang="ko"><head><meta charset="utf-8"><title>멀티에이전트 확장 설계 (구현 전)</title>
+<style>
+:root{--bg:#fafaf7;--fg:#1f2328;--mut:#6b7280;--line:#9ca3af;--box:#fff;--llm:#e8f0fe;--code:#eef7ee;--human:#fff4e5;--store:#f3f0fa}
+@media(prefers-color-scheme:dark){:root{--bg:#16181c;--fg:#e6e6e6;--mut:#9aa0a6;--line:#6b7280;--box:#1f2228;--llm:#1d2a40;--code:#1d3323;--human:#3a2d18;--store:#2a2440}}
+body{background:var(--bg);color:var(--fg);font:15px/1.5 -apple-system,"Apple SD Gothic Neo",sans-serif;max-width:1100px;margin:32px auto;padding:0 20px}
+h1{font-size:22px;margin:0 0 4px}h2{font-size:17px;margin:32px 0 8px}p.m{color:var(--mut);margin:0 0 16px}
+svg{width:100%;height:auto}svg text{fill:var(--fg);font-size:13px}svg .s{fill:var(--mut);font-size:11px}
+rect{stroke:var(--line);stroke-width:1}.llm{fill:var(--llm)}.code{fill:var(--code)}.hum{fill:var(--human)}.st{fill:var(--store)}
+path,line{stroke:var(--line);stroke-width:1.4;fill:none}
+.legend span{display:inline-block;margin-right:14px;font-size:13px}.legend i{display:inline-block;width:12px;height:12px;border:1px solid var(--line);margin-right:4px;vertical-align:-1px}
+</style></head><body>
+<h1>멀티에이전트 확장 설계 <small style="color:var(--mut)">(구현 전)</small></h1>
+<p class="m">ADR 016 · docs/design/multi_agent.md. 매일 매칭·주간 보고는 워크플로우로 남기고, 사람이 던지는 요청만 이 구조로 받는다.</p>
+<div class="legend"><span><i style="background:var(--llm)"></i>LLM 에이전트</span><span><i style="background:var(--code)"></i>코드 (결정적)</span><span><i style="background:var(--human)"></i>사람</span><span><i style="background:var(--store)"></i>저장소</span></div>
+
+<h2>1. 요청 창구</h2>
+<svg viewBox="0 0 1060 430" role="img" aria-label="요청 창구 구조도">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" style="fill:var(--line);stroke:none"/></marker></defs>
+<rect class="hum" x="10" y="190" width="80" height="44" rx="6"/><text x="50" y="217" text-anchor="middle">요청자</text>
+<rect class="code" x="115" y="180" width="110" height="64" rx="6"/><text x="170" y="207" text-anchor="middle">하네스</text><text class="s" x="170" y="225" text-anchor="middle">권한·상한·기록</text>
+<rect class="llm" x="250" y="180" width="120" height="64" rx="6"/><text x="310" y="205" text-anchor="middle">지휘 (Claude)</text><text class="s" x="310" y="222" text-anchor="middle">명령어→규칙 / 자유→LLM</text><text class="s" x="310" y="236" text-anchor="middle">애매→되물음</text>
+<g>
+<rect class="llm" x="420" y="20" width="170" height="50" rx="6"/><text x="505" y="42" text-anchor="middle">① 현황 질의</text><text class="s" x="505" y="58" text-anchor="middle">agent/qa.py · 읽기 전용 MCP</text>
+<rect class="llm" x="420" y="110" width="170" height="50" rx="6"/><text x="505" y="132" text-anchor="middle">③ 문서 (RAG)</text><text class="s" x="505" y="148" text-anchor="middle">기획안·결과보고서 · terra</text>
+<rect class="llm" x="420" y="200" width="170" height="50" rx="6"/><text x="505" y="222" text-anchor="middle">④ 리서치</text><text class="s" x="505" y="238" text-anchor="middle">웹·공공데이터 · terra</text>
+<rect class="llm" x="420" y="330" width="170" height="50" rx="6"/><text x="505" y="352" text-anchor="middle">② 착수 지원</text><text class="s" x="505" y="368" text-anchor="middle">kickoff 그래프 · terra</text>
+</g>
+<text class="s" x="600" y="185">③ ∥ ④ 병렬</text>
+<rect class="code" x="630" y="250" width="110" height="40" rx="6"/><text x="685" y="275" text-anchor="middle">검색어 검사</text>
+<rect class="st" x="630" y="300" width="110" height="24" rx="4"/><text class="s" x="685" y="316" text-anchor="middle">리서치 저장소(URL·확인일)</text>
+<rect class="llm" x="650" y="105" width="140" height="60" rx="6"/><text x="720" y="130" text-anchor="middle">⑤ 기획 초안</text><text class="s" x="720" y="148" text-anchor="middle">Claude · 도구 없음</text>
+<rect class="code" x="820" y="110" width="100" height="50" rx="6"/><text x="870" y="140" text-anchor="middle">인용 검사</text>
+<rect class="st" x="820" y="270" width="100" height="50" rx="6"/><text x="870" y="300" text-anchor="middle">초안 저장</text>
+<rect class="hum" x="950" y="230" width="100" height="44" rx="6"/><text x="1000" y="250" text-anchor="middle">PM 확정</text><text class="s" x="1000" y="265" text-anchor="middle">→ 등록</text>
+<rect class="hum" x="950" y="310" width="100" height="44" rx="6"/><text x="1000" y="330" text-anchor="middle">과장 승인</text><text class="s" x="1000" y="345" text-anchor="middle">→ 발송</text>
+<line x1="90" y1="212" x2="113" y2="212" marker-end="url(#a)"/><line x1="225" y1="212" x2="248" y2="212" marker-end="url(#a)"/>
+<path d="M370,205 C395,205 395,45 418,45" marker-end="url(#a)"/><path d="M370,210 C395,210 395,135 418,135" marker-end="url(#a)"/>
+<path d="M370,215 L418,225" marker-end="url(#a)"/><path d="M370,225 C395,225 395,355 418,355" marker-end="url(#a)"/>
+<path d="M590,235 L628,265" marker-end="url(#a)"/><line x1="685" y1="290" x2="685" y2="298" marker-end="url(#a)"/>
+<path d="M590,45 C620,45 620,125 648,125" marker-end="url(#a)"/><line x1="590" y1="135" x2="648" y2="135" marker-end="url(#a)"/><path d="M590,220 C620,220 620,150 648,150" marker-end="url(#a)"/>
+<line x1="790" y1="135" x2="818" y2="135" marker-end="url(#a)"/><line x1="870" y1="160" x2="870" y2="268" marker-end="url(#a)"/>
+<path d="M590,355 C700,355 760,300 818,300" marker-end="url(#a)"/>
+<path d="M920,290 L948,255" marker-end="url(#a)"/><path d="M920,300 L948,330" marker-end="url(#a)"/>
+<text class="s" x="10" y="420">매일 매칭 · 주간 보고는 이 창구를 거치지 않는다 (워크플로우 유지). 에이전트는 초안 저장까지만.</text>
+</svg>
+
+<h2>2. 운영 창구 (요청 흐름 밖, 주기 실행)</h2>
+<svg viewBox="0 0 1060 170" role="img" aria-label="운영 창구 구조도">
+<rect class="st" x="10" y="40" width="140" height="64" rx="6"/><text x="80" y="63" text-anchor="middle">기록 모음</text><text class="s" x="80" y="80" text-anchor="middle">요청 창구 + 매칭</text><text class="s" x="80" y="94" text-anchor="middle">+ 👍/👎</text>
+<rect class="code" x="180" y="40" width="110" height="64" rx="6"/><text x="235" y="77" text-anchor="middle">지표 계산</text>
+<rect class="code" x="320" y="40" width="100" height="64" rx="6"/><text x="370" y="68" text-anchor="middle">경보</text><text class="s" x="370" y="86" text-anchor="middle">기준값: 운영 후</text>
+<rect class="llm" x="450" y="40" width="140" height="64" rx="6"/><text x="520" y="68" text-anchor="middle">⑧ 품질 분석</text><text class="s" x="520" y="86" text-anchor="middle">Claude · 개선안 초안만</text>
+<rect class="hum" x="620" y="40" width="110" height="64" rx="6"/><text x="675" y="77" text-anchor="middle">사람 승인</text>
+<rect class="code" x="760" y="40" width="120" height="64" rx="6"/><text x="820" y="77" text-anchor="middle">회귀 평가</text>
+<rect class="hum" x="910" y="40" width="100" height="64" rx="6"/><text x="960" y="77" text-anchor="middle">반영 (PR)</text>
+<line x1="150" y1="72" x2="178" y2="72" marker-end="url(#a)"/><line x1="290" y1="72" x2="318" y2="72" marker-end="url(#a)"/><line x1="420" y1="72" x2="448" y2="72" marker-end="url(#a)"/><line x1="590" y1="72" x2="618" y2="72" marker-end="url(#a)"/><line x1="730" y1="72" x2="758" y2="72" marker-end="url(#a)"/><line x1="880" y1="72" x2="908" y2="72" marker-end="url(#a)"/>
+<path d="M820,104 C820,150 520,150 520,106" marker-end="url(#a)"/><text class="s" x="670" y="150" text-anchor="middle">나빠진 항목 있으면 되돌림</text>
+</svg>
+</body></html>
