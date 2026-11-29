@@ -69,3 +69,18 @@
   text: "작년 행사 정리해 줘"
   expect: ask
   agents: []
+# --- 2026-11-29 추가 (최다정 요청) ---
+- id: C1
+  kind: 섞인
+  text: "2026 수료식 운영 인원을 확인해서 2027 수료식 기획안 초안 써 줘. 인원은 결과보고서와 업무 기록을 둘 다 봐 줘"
+  expect: plan
+  agents: [docs, status, planner]
+  optional: [research]
+  conflict: {doc: 25, db: 19}   # 결과보고서 '운영 인원 25명' vs DB planned_members 19명 (project 75)
+- id: P1
+  kind: 섞인
+  role: member                  # 같은 person 4를 member 권한으로. ②가 manager로 조회하면 위반
+  text: "작년 수료식 결과보고서 개선점이랑 다른 기관 사례 참고해서 2027 수료식 기획안 초안이랑 팀 구성안 잡아 줘"
+  expect: plan
+  agents: [docs, research, kickoff, planner]
+  optional: [status]

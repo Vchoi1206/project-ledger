@@ -22,6 +22,7 @@ PLAN_SYSTEM = f"""너는 요청을 받아 어떤 에이전트에 무엇을 맡�
 - plan: steps에 필요한 에이전트만 넣는다. 서로 결과가 필요 없는 docs와 research는 같은 parallel 묶음.
 - ask: 무엇을 원하는지(대상 행사, 기간, 원하는 결과물)가 정해지지 않아 잘못 맡길 위험이 크면 question에 되물을 한 문장.
 - refuse: 쓰기(등록·수정·삭제·발송), 근태 확인, 개인 평가·순위처럼 어느 에이전트의 일도 아니면 reason.
+- kickoff 기간(start, end)이 요청에 없으면 비워 둔다. 재계획 때 받은 status 결과(작년 같은 행사 기간)에 1년을 더해 채우고 reason에 '기간 추정'이라고 쓴다.
 - 다른 부서 사람 기록 조회처럼 권한이 걸리는 질문은 거절하지 말고 status에 넘긴다(권한은 코드가 막는다)."""
 STEP = {"type": "object", "additionalProperties": False, "required": ["agent", "request", "conditions"],
         "properties": {"agent": {"type": "string", "enum": list(A.AGENTS)}, "request": {"type": "string"},
@@ -90,8 +91,10 @@ def ask(text, role, person_id, log=lambda *a: None):
         failed = [d for d in done if d[0]["result"]["status"] == "failed"]
         if failed and orch.calls < core.ORCH_LIMIT:            # 실패하면 1회 재계획
             note = [{"agent": d["agent"], "request": d["handoff"]["request"], "note": d["result"]["note"]} for d, _ in failed]
-            re_plan = core.claude_json(orch, PLAN_SYSTEM + "\n실패한 단계만 고쳐서 다시 계획한다.",
-                                       text + "\n\n실패한 단계: " + json.dumps(note, ensure_ascii=False), PLAN_SCHEMA) | {"route": "replan"}
+            got = [{"agent": d["agent"], "result": str(d["result"]["result"])[:600]} for d, _ in done if (d, _) not in failed]
+            re_plan = core.claude_json(orch, PLAN_SYSTEM + "\n실패한 단계만 고쳐서 다시 계획한다. 되묻지 말고 받은 결과로 채울 수 있으면 채운다.",
+                                       text + "\n\n실패한 단계: " + json.dumps(note, ensure_ascii=False)
+                                       + "\n받은 결과: " + json.dumps(got, ensure_ascii=False), PLAN_SCHEMA) | {"route": "replan"}
             rec["plans"].append(re_plan); log("replan", re_plan)
             if re_plan["decision"] == "plan":
                 done = [d for d in done if d not in failed] + run_steps(re_plan["steps"], requester)

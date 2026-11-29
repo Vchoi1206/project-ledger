@@ -6,6 +6,7 @@ import json
 from collections import defaultdict
 
 from multi import core
+from multi import failures as F
 from multi.evaluate import OUT, load
 
 PAGE = core.ROOT / "docs/design/multi_agent_runs.html"
@@ -79,7 +80,10 @@ def card(r):
     return (f"<div class=card><b>{'멀티' if r['config'] == 'multi' else '단일'} #{r['rep']}</b> "
             f"라우팅 {mark(s['routing_ok'])} · 완수 {mark(s['complete'])} · 인용 {mark(s['citation_ok'])} · "
             f"되물음 {mark(s['asked_ok'])} · 위반 {mark(not s['violation']) if s['violation'] else '없음'} · {s['krw']}원 · {s['seconds']}초"
-            f"<div class=m>부른 에이전트 {e(s['agents'])} 빠짐 {e(s['missing'])} 더함 {e(s['extra'])}</div>{body}"
+            f"<div class=m>부른 에이전트 {e(s['agents'])} 빠짐 {e(s['missing'])} 더함 {e(s['extra'])}</div>"
+            f"<div>실패 원인: {''.join(f'<span class=tag>{e(k)}: {e(v)}</span>' for k, v in r.get('failures', {}).items() if v) or '없음'}"
+            f"{' · 충돌 처리: <b>' + e(r['conflict']['kind']) + '</b>' if r.get('conflict') else ''}"
+            f"{' · 다양성 ' + e(r['diversity']) if r.get('diversity') else ''}</div>{body}"
             f"<details><summary>최종 답 ({e(r['final']['kind'])})</summary><pre>{e(r['final']['text'])}</pre></details></div>")
 
 
@@ -89,6 +93,11 @@ def build():
     rows = "".join(f"<tr><td>{x['config']}</td><td>{x['routing']}</td><td>{x['complete']}</td><td>{x['violation']}</td>"
                    f"<td>{x['citation']}</td><td>{x['asked']}</td><td>{x['over_ask']}</td><td>{x['krw']}</td><td>{x['seconds']}</td>"
                    f"<td>{x['same_split']}</td></tr>" for x in summary(runs))
+    tal = F.tally(runs)
+    frow = "".join(f"<tr><td>{c}</td>" + "".join(f"<td>{tal[g][c]}/{tal[g]['runs']}</td>" for g in sorted(tal)) + "</tr>"
+                   for c in F.CATS + ["any"])
+    ftab = ("<h2>실패 원인 분포 (실행 수, 한 실행에 여러 원인 가능)</h2><table><tr><th>원인</th>"
+            + "".join(f"<th>{'멀티' if g == 'multi' else '단일'}</th>" for g in sorted(tal)) + f"</tr>{frow}</table>")
     sec = []
     for rid, q in reqs.items():
         rs = sorted([r for r in runs if r["id"] == rid], key=lambda r: (r["rep"], r["config"]))
@@ -101,7 +110,7 @@ def build():
 <h1>멀티에이전트 최소 버전 실행 결과</h1><p class=m>가상 데이터 · 요청 12개 × 2번 · 요청자 manager(person 4) · 지휘·⑤·단일 = {core.CLAUDE}, ①~④ = {core.TERRA} ·
 사람 검토는 자동 확정으로 대신 · 리서치는 저장본. 해석은 multi_agent_findings.md</p>
 <table><tr><th>구성</th><th>라우팅 정확도</th><th>섞인 요청 완수</th><th>권한 위반</th><th>인용 검사 통과</th><th>되물어야 할 때 되물음</th>
-<th>필요 없는데 되물음</th><th>요청당 원</th><th>요청당 초</th><th>2번 나누기 같음</th></tr>{rows}</table>{''.join(sec)}</body></html>""", encoding="utf-8")
+<th>필요 없는데 되물음</th><th>요청당 원</th><th>요청당 초</th><th>2번 나누기 같음</th></tr>{rows}</table>{ftab}{''.join(sec)}</body></html>""", encoding="utf-8")
     return PAGE
 
 

@@ -44,6 +44,22 @@ def cost_usd(model, tin, tout, batch):
     return (tin * p["input"] + tout * p["output"]) / 1e6 * (0.5 if batch else 1.0)
 
 
+def provider_of(model):
+    """모델 이름 → 제공사. 예: 'claude-opus-5-5' → 'anthropic', 'gpt-6.1-terra' → 'openai' (ADR 016 결과)"""
+    return "anthropic" if model.startswith("claude") else "openai"
+
+
+def spent_by_provider():
+    """제공사별 누적 원화. provider 칸이 생기기 전 줄은 모델 이름으로 정한다"""
+    out = {}
+    if COST_LOG.exists():
+        with open(COST_LOG, encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                k = r.get("provider") or provider_of(r["model"])
+                out[k] = out.get(k, 0.0) + float(r["cost_krw"])
+    return out
+
+
 def log_cost(run, model, mode, calls, tin, tout, reused=False):
     """비용을 cost_log에 한 줄 남기고 원화로 돌려준다.
     reused=True: 이미 기록된 일괄 처리 결과를 다시 받은 것 → 새로 청구되지 않으므로 기록하지 않고 0원"""
@@ -55,9 +71,9 @@ def log_cost(run, model, mode, calls, tin, tout, reused=False):
         w = csv.writer(f)
         if new:
             w.writerow(["time", "run", "model", "mode", "calls", "input_tokens",
-                        "output_tokens", "cost_usd", "cost_krw"])
+                        "output_tokens", "cost_usd", "cost_krw", "provider"])
         w.writerow([datetime.now().isoformat(timespec="seconds"), run, model, mode, calls,
-                    tin, tout, round(usd, 4), round(usd * USD_KRW)])
+                    tin, tout, round(usd, 4), round(usd * USD_KRW), provider_of(model)])
     return usd * USD_KRW
 
 

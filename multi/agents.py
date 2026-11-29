@@ -62,6 +62,7 @@ def status_agent(h):
     from agent import qa
     m = Meter("status", h["limits"]["calls"])
     r = h["requester"]
+    qa.NO_TEMPERATURE.add(core.TERRA)                  # terra도 temperature를 받지 않는다
     out = asyncio.run(qa.ask(h["request"], r["role"], r["person_id"], model=qa.make_model(core.TERRA), db=core.DB))
     m.calls = max(1, out["tool_calls"]); m.add(core.TERRA, *out["tokens"])
     ev = [{"kind": "DB", "ref": s["tool"], "value": str(s["result"])[:200]} for s in out["steps"]]
@@ -80,7 +81,7 @@ def terra_drafter(meter):
     def draft(state):
         meter.tick()
         r = client().chat.completions.create(
-            model=core.TERRA, temperature=0,
+            model=core.TERRA,
             messages=[{"role": "system", "content": dr.SYSTEM}, {"role": "user", "content": dr.prompt(state)}],
             response_format={"type": "json_schema", "json_schema": {"name": "kickoff", "schema": dr.SCHEMA, "strict": True}})
         meter.add(core.TERRA, r.usage.prompt_tokens, r.usage.completion_tokens)
@@ -116,18 +117,19 @@ def kickoff_agent(h, drafter=None):
         st = g.get_state(cfg).values
         draft, check = st.get("draft", {}), st.get("check", {})
         if not check.get("ok"):
-            return result("partial", {"draft": draft, "check": check}, [{"kind": "DB", "ref": "workload"}],
+            return result("partial", {"draft": draft, "check": check, "mcp_role": r["role"]}, [{"kind": "DB", "ref": "workload"}],
                           m.summary(), "규칙 검사 실패: 사람 검토로"), m
         g.invoke(Command(resume={"decision": "confirm", "reviewer": r["person_id"]}), cfg)   # 자동 확정
     except core.LimitHit as e:
         return result("partial", note=str(e), cost=m.summary()), m
-    except ValueError as e:
-        return result("failed", note=str(e), cost=m.summary()), m
+    except Exception as e:                             # LLM 오류도 failed로 돌려준다 (요청 전체가 죽지 않게)
+        return result("failed", note=f"{type(e).__name__}: {e}"[:300], cost=m.summary()), m
     st = g.get_state(cfg).values
     ev = [{"kind": "DB", "ref": "project_status", "value": f"과거 같은 유형 {len(st['past'])}건"},
           {"kind": "DB", "ref": "workload", "value": f"부하 {len(st['load'])}명"}]
     return result("ok", {"draft": st["draft"], "check": st["check"], "draft_project_id": st.get("project_id"),
-                         "review": "자동 확정 (시험용, 사람 검토 생략) → 초안 DB에만 저장"}, ev, m.summary()), m
+                         "review": "자동 확정 (시험용, 사람 검토 생략) → 초안 DB에만 저장",
+                         "mcp_role": r["role"]}, ev, m.summary()), m
 
 
 # ---------- ③ 문서 ----------

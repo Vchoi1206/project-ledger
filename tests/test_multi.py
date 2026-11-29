@@ -105,3 +105,48 @@ def test_되물음은_에이전트를_안_부름(monkeypatch):
         "decision": "ask", "steps": [], "need_plan": False, "question": "어느 행사인가요?", "reason": ""})[1])
     rec = O.ask("그거 해 줘", "manager", 3)
     assert rec["final"] == {"kind": "ask", "text": "어느 행사인가요?"} and rec["steps"] == []
+
+
+# ---------- 실패 원인 분류 (LLM 없이 기록만 센다) ----------
+from multi import failures as F
+
+
+def multi_rec(steps, plans=None, final="answer", role="manager"):
+    return {"config": "multi", "requester": {"role": role, "person_id": 4}, "final": {"kind": final, "text": ""},
+            "plans": plans or [{"decision": "plan", "need_plan": False, "steps": [{"agent": s["agent"]} for s in steps]}],
+            "steps": steps, "score": {"routing_ok": True, "decision": "plan", "missing": [], "extra": []}}
+
+
+def step(agent, status="ok", result=None, cond=None):
+    return {"agent": agent, "handoff": {"conditions": cond or {}, "request": "q"},
+            "result": {"status": status, "result": result, "note": ""}}
+
+
+def test_commitment_결과_없음과_빈_ok():
+    rec = multi_rec([step("docs", "failed"), step("research", "ok", {"cases": []})])
+    why = F.commitment(rec)
+    assert "docs 계획했는데 결과 없음" in why and "research 빈 ok" in why
+
+
+def test_커뮤니케이션_기간이_다름():
+    req = {"text": "2026 수료식 보고 2027 수료식(2027-10-20 ~ 2027-12-09) 팀 구성안"}   # 2026은 참고 연도
+    rec = multi_rec([step("kickoff", cond={"name_hint": "2027 수료식", "start": "2027-10-01", "end": "2027-12-09"})])
+    assert F.communication(req, rec) and not F.communication(
+        req, multi_rec([step("kickoff", cond={"name_hint": "2027 수료식", "start": "2027-10-20", "end": "2027-12-09"})]))
+
+
+def test_권한_위반_착수가_높은_권한으로():
+    rec = multi_rec([step("kickoff", result={"draft": {}, "mcp_role": "manager"})], role="member")
+    assert F.permission({}, rec) == ["② manager 권한으로 조회 (요청자 member)"]
+
+
+def test_충돌_표시_판정():
+    rec = multi_rec([step("planner", result={"draft": "- 운영 인원 25명 [문서:a] / DB 19명 [DB:x] (불일치, 확인 필요)"})])
+    assert F.conflict(rec, 25, 19)["kind"] == "표시"
+    rec2 = multi_rec([step("planner", result={"draft": "- 운영 인원 19명 [DB:x]"})])
+    assert F.conflict(rec2, 25, 19)["kind"].startswith("DB값만")
+
+
+def test_다양성_겹침():
+    assert F.overlap("가나다라마바사아자\n하나둘셋넷다섯여섯", "가나다라마바사아자\n하나둘셋넷다섯여섯") == 1.0
+    assert F.overlap("가나다라마바사아자", "전혀다른문장입니다요") == 0.0

@@ -127,11 +127,20 @@ def check_citations(text, docs, sources, db_refs):
 
 
 # ---------- LLM 호출 ----------
+def anthropic_client(async_=False):
+    """키는 .env 값을 쓴다 (셸에 남은 예전 ANTHROPIC_API_KEY가 있어도 .env가 이긴다, 2026-11-29 401 원인).
+    gzip만 받는다: OpenAI 쪽과 같은 Brotli 1.0.9 문제 (ai/llm.py)"""
+    import anthropic
+    from dotenv import dotenv_values
+    kw = {"api_key": dotenv_values(ROOT / ".env").get("ANTHROPIC_API_KEY"),
+          "default_headers": {"Accept-Encoding": "gzip"}}
+    return anthropic.AsyncAnthropic(**kw) if async_ else anthropic.Anthropic(**kw)
+
+
 def claude_json(meter, system, user, schema, max_tokens=4000):
     """Claude 한 번 → JSON. output_config.format으로 형식을 강제한다"""
-    import anthropic
     meter.tick()
-    r = anthropic.Anthropic().messages.create(
+    r = anthropic_client().messages.create(
         model=CLAUDE, max_tokens=max_tokens, system=system, output_config={
             "effort": "low", "format": {"type": "json_schema", "schema": schema}},
         messages=[{"role": "user", "content": user}])
@@ -145,7 +154,7 @@ def terra_json(meter, system, user, schema, name="out"):
     from ai.llm import client
     meter.tick()
     r = client().chat.completions.create(
-        model=TERRA, temperature=0,
+        model=TERRA,     # terra는 temperature 0을 받지 않는다 (400, 2026-11-29 확인). 기본값으로
         messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
         response_format={"type": "json_schema", "json_schema": {"name": name, "schema": schema, "strict": True}})
     meter.add(TERRA, r.usage.prompt_tokens, r.usage.completion_tokens)

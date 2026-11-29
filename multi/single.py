@@ -48,13 +48,12 @@ def run_local(name, args, requester, log):
     h = core.handoff("kickoff", "팀 구성안", requester, args)
     res, meter = A.kickoff_agent(h)
     log["meters"].append(meter)
-    return json.dumps(res, ensure_ascii=False, default=str), res["evidence"]
+    return json.dumps(res, ensure_ascii=False, default=str), res["evidence"] + [{"kind": "DB", "ref": "kickoff_draft"}]
 
 
 async def _run(text, requester, log):
-    import anthropic
     from agent.mcp_tools import ledger_tools
-    client, meter = anthropic.AsyncAnthropic(), core.Meter("단일", TOOL_LIMIT)
+    client, meter = core.anthropic_client(async_=True), core.Meter("단일", TOOL_LIMIT)
     async with ledger_tools(requester["role"], requester["person_id"], db=core.DB) as mcp:
         by_name = {t.name: t for t in mcp}
         tools = [{"name": t.name, "description": t.description[:1000], "input_schema": t.args_schema} for t in mcp] + LOCAL_TOOLS
@@ -76,7 +75,10 @@ async def _run(text, requester, log):
                     out = await by_name[u.name].coroutine(**u.input)
                     ev = [{"kind": "DB", "ref": u.name}]
                 else:
-                    out, ev = await asyncio.to_thread(run_local, u.name, u.input, requester, log)
+                    try:
+                        out, ev = await asyncio.to_thread(run_local, u.name, u.input, requester, log)
+                    except Exception as e:             # 도구 오류는 결과로 돌려주고 계속
+                        out, ev = f"도구 오류: {type(e).__name__}: {e}"[:300], []
                 log["tools"].append({"tool": u.name, "agent": TOOL_AGENT.get(u.name, "status"), "args": u.input,
                                      "result": str(out)[:300]})
                 log["evidence"] += ev

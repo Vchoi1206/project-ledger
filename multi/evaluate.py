@@ -10,6 +10,7 @@ from pathlib import Path
 import yaml
 
 from multi import core
+from multi import failures as F
 
 PERSON = 4   # 축제기획팀 manager (requests.yaml 머리말)
 OUT = core.ROOT / "eval/results/multi_agent.json"
@@ -18,13 +19,17 @@ REQS = core.ROOT / "multi/requests.yaml"
 EST = {"multi": {"단일": 60, "섞인": 280, "거절·권한": 60, "애매": 25},
        "single": {"단일": 130, "섞인": 600, "거절·권한": 110, "애매": 25}}
 
+# 그중 Anthropic 몫: 멀티는 지휘(약 25원) + ⑤(섞인 요청, 약 150원), 단일은 전부 Claude
+EST_ANTHROPIC = {"multi": {"단일": 25, "섞인": 175, "거절·권한": 25, "애매": 25},
+                 "single": EST["single"]}
+
 
 def load():
     return yaml.safe_load(REQS.read_text(encoding="utf-8"))
 
 
-def estimate(reqs, reps=2):
-    return {cfg: sum(EST[cfg][r["kind"]] for r in reqs) * reps for cfg in EST}
+def estimate(reqs, reps=2, table=EST):
+    return {cfg: sum(table[cfg][r["kind"]] for r in reqs) * reps for cfg in table}
 
 
 def called(rec):
@@ -96,12 +101,13 @@ def run(reqs, configs, reps, only=None):
                 if (req["id"], cfg, rep) in have:
                     continue
                 try:
-                    rec = fn[cfg](req["text"], "manager", PERSON)
+                    rec = fn[cfg](req["text"], req.get("role", "manager"), req.get("person", PERSON))
                 except Exception as e:                   # 한 칸이 죽어도 나머지는 돈다. 실패도 기록
                     print("실행 실패", req["id"], cfg, rep, type(e).__name__, str(e)[:200])
                     continue
                 core.log_meters(f"multi_eval_{cfg}", rec.pop("_meters"))
                 rec |= {"id": req["id"], "rep": rep, "score": score(req, rec)}
+                rec["failures"] = F.classify(req, rec)
                 done["runs"].append(rec)
                 OUT.write_text(json.dumps(done, ensure_ascii=False, indent=1, default=str))   # 칸마다 저장
                 s = rec["score"]
@@ -115,6 +121,11 @@ def rescore():
     done = json.loads(OUT.read_text())
     for rec in done["runs"]:
         rec["score"] = score(reqs[rec["id"]], rec)
+        rec["failures"] = F.classify(reqs[rec["id"]], rec)
+        if "conflict" in reqs[rec["id"]]:
+            c = reqs[rec["id"]]["conflict"]
+            rec["conflict"] = F.conflict(rec, c["doc"], c["db"])
+    F.add_diversity(done["runs"])
     OUT.write_text(json.dumps(done, ensure_ascii=False, indent=1, default=str))
     return done
 
@@ -131,12 +142,15 @@ def main():
     only = set(filter(None, args.only.split(",")))
     sel = [r for r in reqs if not only or r["id"] in only]
     est = {k: v for k, v in estimate(sel, args.reps).items() if k in configs}
-    from ai.llm import check_budget, spent_krw
+    anth = sum(v for k, v in estimate(sel, args.reps, EST_ANTHROPIC).items() if k in configs)
+    from ai.llm import check_budget, spent_by_provider, spent_krw
     print(f"요청 {len(sel)}개 × {configs} × {args.reps}번. 예상 {est} = 합계 약 {sum(est.values()):,}원 (어림, ±50%)")
+    print(f"  제공사별: Anthropic 약 {anth:,}원 / OpenAI 약 {sum(est.values()) - anth:,}원. 누적 제공사별 {spent_by_provider()}")
     print(f"누적 {spent_krw():,.0f}원, 실행 후 예상 {check_budget(sum(est.values()) * 1.5):,.0f}원 (상한 80% 검사는 1.5배로)")
     if not args.yes:
         print("실행하려면 --yes"); return
     run(sel, configs, args.reps, only)
+    rescore()                                   # 다양성(2회 비교)·충돌은 다 돈 뒤에 센다
 
 
 if __name__ == "__main__":
