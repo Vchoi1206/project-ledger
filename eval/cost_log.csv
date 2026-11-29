@@ -139,3 +139,17 @@ time,run,model,mode,calls,input_tokens,output_tokens,cost_usd,cost_krw,provider
 2026-11-29T09:23:55,multi_eval_multi,claude-opus-5-5,sync,1,1422,162,0.0089,12,anthropic
 2026-11-29T09:24:00,multi_eval_single,claude-opus-5-5,sync,1,5036,433,0.0288,40,anthropic
 2026-11-29T09:24:05,multi_eval_single,claude-opus-5-5,sync,1,5036,446,0.0291,41,anthropic
+2026-11-29T09:26:37,multi_eval_multi,claude-opus-5-5,sync,2,3219,1595,0.0448,63,anthropic
+2026-11-29T09:26:37,multi_eval_multi,gpt-6.1-terra,sync,2,6658,850,0.0109,15,openai
+2026-11-29T09:27:07,multi_eval_multi,claude-opus-5-5,sync,2,2815,1316,0.0376,53,anthropic
+2026-11-29T09:27:07,multi_eval_multi,gpt-6.1-terra,sync,2,8868,590,0.0118,17,openai
+2026-11-29T09:27:35,multi_eval_single,claude-opus-5-5,sync,4,34570,2336,0.185,259,anthropic
+2026-11-29T09:28:03,multi_eval_single,claude-opus-5-5,sync,4,34551,2116,0.1805,253,anthropic
+2026-11-29T09:28:33,multi_eval_multi,claude-opus-5-5,sync,3,5342,1969,0.0607,85,anthropic
+2026-11-29T09:28:33,multi_eval_multi,gpt-6.1-terra,sync,3,4839,480,0.0072,10,openai
+2026-11-29T09:29:09,multi_eval_multi,claude-opus-5-5,sync,3,5704,2221,0.0672,94,anthropic
+2026-11-29T09:29:09,multi_eval_multi,gpt-6.1-terra,sync,3,4843,551,0.0076,11,openai
+2026-11-29T09:29:53,multi_eval_single,claude-opus-5-5,sync,4,26301,3025,0.1657,232,anthropic
+2026-11-29T09:29:53,multi_eval_single,gpt-6.1-terra,sync,3,4084,642,0.0073,10,openai
+2026-11-29T09:30:33,multi_eval_single,claude-opus-5-5,sync,3,18722,2904,0.133,186,anthropic
+2026-11-29T09:30:33,multi_eval_single,gpt-6.1-terra,sync,3,4084,517,0.0067,9,openai

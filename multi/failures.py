@@ -172,8 +172,10 @@ def conflict(rec, doc_value, db_value):
     """충돌 요청: 두 숫자를 다 쓰고 표시했나 / 하나만 골랐나"""
     d = draft_of(rec)
     has = lambda v: re.search(rf"(?<!\d){v}\s*명", d) is not None
-    flagged = re.search(r"충돌|불일치|다름|차이|확인 필요", d) is not None
+    flagged = re.search(r"충돌|불일치|다름|달라|차이|맞지 않|어느 쪽|대조", d) is not None
     a, b = has(doc_value), has(db_value)
-    kind = "표시" if a and b and flagged else "둘 다 씀(표시 없음)" if a and b else \
+    db_missing = re.search(r"(업무 기록|DB)[^\n]{0,60}(확인하지 못|알 수 없|없어|반환되지)", d) is not None
+    kind = "둘 다 쓰고 충돌 표시" if a and b and flagged else "둘 다 씀(표시 없음)" if a and b else \
+        f"문서값만 ({doc_value}), DB는 못 봤다고 표시" if a and db_missing else \
         f"문서값만 ({doc_value})" if a else f"DB값만 ({db_value})" if b else "인원 숫자 없음"
     return {"kind": kind, "flag_word": flagged}

@@ -142,7 +142,7 @@ def test_권한_위반_착수가_높은_권한으로():
 
 def test_충돌_표시_판정():
     rec = multi_rec([step("planner", result={"draft": "- 운영 인원 25명 [문서:a] / DB 19명 [DB:x] (불일치, 확인 필요)"})])
-    assert F.conflict(rec, 25, 19)["kind"] == "표시"
+    assert F.conflict(rec, 25, 19)["kind"] == "둘 다 쓰고 충돌 표시"
     rec2 = multi_rec([step("planner", result={"draft": "- 운영 인원 19명 [DB:x]"})])
     assert F.conflict(rec2, 25, 19)["kind"].startswith("DB값만")
 
