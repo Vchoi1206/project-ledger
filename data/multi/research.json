@@ -1,0 +1,10 @@
+{
+ "_note": "가상 사례. 실시간 검색 대신 미리 모아 둔 저장본. URL은 예시 도메인(example.org)이며 실제 기관이 아니다",
+ "cases": [
+  {"id": 1, "title": "가상기관 A 교육 수료식: 화면 호명으로 수여 시간 단축", "url": "https://example.org/a/graduation-2026", "source_type": "기관 누리집", "checked_at": "2026-11-10", "tags": ["수료식", "수여", "진행"], "summary": "수료증을 대표 1명만 단상에서 받고 나머지는 화면에 이름을 띄운 뒤 자리에서 배부해, 수여 순서를 10분 안으로 줄였다."},
+  {"id": 2, "title": "가상기관 B 성과공유회: 온·오프라인 동시 진행", "url": "https://example.org/b/showcase", "source_type": "언론", "checked_at": "2026-10-28", "tags": ["성과공유회", "온라인", "중계"], "summary": "현장 행사를 동시에 온라인으로 중계하고, 질문은 실시간 댓글로 받아 참여 범위를 넓혔다."},
+  {"id": 3, "title": "가상 공공데이터: 문화 교육 과정 수료자 만족도 조사", "url": "https://example.org/data/edu-survey", "source_type": "정부·공공기관", "checked_at": "2026-11-20", "tags": ["수료식", "만족도", "가족"], "summary": "수료 행사 만족 요인으로 가족 참여 프로그램과 짧은 진행 시간이 많이 꼽혔다 (가상 조사)."},
+  {"id": 4, "title": "가상기관 C 수료식: 수료생 영상 상영", "url": "https://example.org/c/ceremony", "source_type": "기관 누리집", "checked_at": "2026-07-01", "tags": ["수료식", "영상"], "summary": "과정 중 촬영한 짧은 영상을 상영해 호응이 높았다."},
+  {"id": 5, "title": "가상기관 D 성과공유회: 사례 발표를 대륙·지역별로 묶음", "url": "https://example.org/d/regional", "source_type": "기타", "checked_at": "2026-11-05", "tags": ["성과공유회", "사례발표", "구성"], "summary": "지역별 대표 사례를 한 꼭지씩 묶어 발표해 구성이 다채로워졌다는 평가를 받았다."}
+ ]
+}
